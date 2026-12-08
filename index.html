@@ -18,8 +18,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preload" as="image" href="assets/img/altan-entretak-1600.webp" imagesrcset="assets/img/altan-entretak-800.webp 800w, assets/img/altan-entretak-1600.webp 1600w" imagesizes="100vw">
-<link rel="stylesheet" href="assets/css/tokens.css?v=6">
-<link rel="stylesheet" href="assets/css/site.css?v=6">
+<link rel="stylesheet" href="assets/css/tokens.css?v=7">
+<link rel="stylesheet" href="assets/css/site.css?v=7">
 <script type="application/ld+json">
 {
   "@context":"https://schema.org",
@@ -46,6 +46,9 @@
   ]
 }
 </script>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Vilka områden jobbar ni i?", "acceptedAnswer": {"@type": "Answer", "text": "Vi tar jobb i Göteborg med omnejd. Bor ni utanför stan är ni välkomna att ringa och fråga."}}, {"@type": "Question", "name": "Vad kan ni hjälpa till med?", "acceptedAnswer": {"@type": "Answer", "text": "Takbyte och takrenovering, kolonistugor och fritidshus, altaner och trall, trappor och snickeri, badrum, toalett och VVS samt måleri och fasad. Ofta gör vi flera delar i samma projekt."}}, {"@type": "Question", "name": "Renoverar ni kolonistugor?", "acceptedAnswer": {"@type": "Answer", "text": "Ja, kolonistugor och fritidshus är en stor del av det vi gör. Det kan vara allt från en ny toalett till tak, veranda, trappor och trall."}}, {"@type": "Question", "name": "Hur får jag en offert?", "acceptedAnswer": {"@type": "Answer", "text": "Ring 072-447 47 47 eller skicka formuläret längre ner. Beskriv vad som ska göras och bifoga gärna bilder, så hör vi av oss."}}, {"@type": "Question", "name": "Har ni F-skatt?", "acceptedAnswer": {"@type": "Answer", "text": "Ja. VDL Bygg AB, org.nr 559207-6110, har F-skatt och är momsregistrerat."}}, {"@type": "Question", "name": "När har ni öppet?", "acceptedAnswer": {"@type": "Answer", "text": "Måndag till lördag klockan 07–17:30."}}]}
+</script>
 </head>
 <body>
 <a class="skip" href="#main">Hoppa till innehållet</a>
@@ -56,7 +59,9 @@
     <nav class="nav__links" aria-label="Huvudmeny">
       <a href="#tjanster">Tjänster</a>
       <a href="#sa-gar-det-till">Så går det till</a>
+      <a href="#om-oss">Om oss</a>
       <a href="#projekt">Projekt</a>
+      <a href="#fragor">Frågor</a>
       <a href="#kontakt">Kontakt</a>
     </nav>
     <a class="nav__phone" href="tel:+46724474747">072-447 47 47</a>
@@ -65,7 +70,9 @@
   <div class="nav__panel" id="meny" hidden data-panel>
     <a href="#tjanster">Tjänster</a>
     <a href="#sa-gar-det-till">Så går det till</a>
+    <a href="#om-oss">Om oss</a>
     <a href="#projekt">Projekt</a>
+    <a href="#fragor">Frågor</a>
     <a href="#kontakt">Kontakt</a>
     <a class="nav__panel-phone" href="tel:+46724474747">072-447 47 47</a>
   </div>
@@ -144,7 +151,7 @@
     </div>
   </section>
 
-  <!-- 4. Så går det till (MJC-upplägget, kortare) -->
+  <!-- 4. Så går det till (MJC-upplägget) -->
   <section class="cprocess" id="sa-gar-det-till" aria-labelledby="process-title">
     <div class="wrap">
       <div class="cprocess__head">
@@ -163,14 +170,35 @@
         </li>
         <li class="cstep cstep--r">
           <span class="cstep__node" aria-hidden="true"><svg class="ring" viewBox="0 0 80 80"><circle class="ring__bg" cx="40" cy="40" r="36"/><circle class="ring__fg" cx="40" cy="40" r="36"/></svg><svg class="cstep__icon" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="6.5" width="17" height="8" rx="1.6"/><path d="M12 6.5v8"/><rect x="13.3" y="14.5" width="4.4" height="20" rx="2.2"/><path d="M27 21l6-6M29.5 26.5H35M27.5 31.5l4 3"/></svg></span>
-          <div class="cstep__bubble"><div><span class="cstep__num" aria-label="Steg 3">03</span><h3 class="cstep__title">Vi bygger</h3><p class="cstep__text">Arbetet görs enligt det vi kommit överens om. Dyker något upp stämmer vi av med er först.</p></div></div>
+          <div class="cstep__bubble"><div><span class="cstep__num" aria-label="Steg 3">03</span><h3 class="cstep__title">Vi bygger</h3><p class="cstep__text">Arbetet görs enligt det vi kommit överens om. Dyker något upp under jobbet stämmer vi av med er först.</p></div></div>
         </li>
         <li class="cstep cstep--l">
           <span class="cstep__node" aria-hidden="true"><svg class="ring" viewBox="0 0 80 80"><circle class="ring__bg" cx="40" cy="40" r="36"/><circle class="ring__fg" cx="40" cy="40" r="36"/></svg><svg class="cstep__icon" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 21l8 8 16-17"/></svg></span>
-          <div class="cstep__bubble"><div><span class="cstep__num" aria-label="Steg 4">04</span><h3 class="cstep__title">Genomgång och överlämning</h3><p class="cstep__text">Vi går igenom resultatet tillsammans och åtgärdar det ni vill ha ändrat.</p></div></div>
+          <div class="cstep__bubble"><div><span class="cstep__num" aria-label="Steg 4">04</span><h3 class="cstep__title">Genomgång och överlämning</h3><p class="cstep__text">Vi går igenom resultatet tillsammans på plats och åtgärdar det ni vill ha ändrat innan vi lämnar över.</p></div></div>
         </li>
       </ol>
       <div class="cprocess__end"><a class="btn-dark" href="#kontakt">Börja med steg 1 <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></a></div>
+    </div>
+  </section>
+
+  <!-- 5. Om oss -->
+  <section class="about" id="om-oss" aria-labelledby="about-title">
+    <div class="wrap about__in">
+      <div class="about__txt">
+        <span class="eyebrow">Om oss</span>
+        <h2 class="h-xl" id="about-title">Ett personligt byggföretag i Göteborg</h2>
+        <p>VDL Bygg startades 2019 av Ionut Negrean. Vi renoverar framför allt småhus, kolonistugor och fritidshus, och ofta blir det flera delar i samma projekt: tak, trall, trappor och badrum.</p>
+        <p>Tider och material går vi igenom med er innan vi börjar. Företaget har F-skatt och inga anmärkningar.</p>
+        <blockquote class="about__q"><p>Vi renoverar ofta småhus och fritidshus och målet är att i framtiden kunna erbjuda dessa kunder solcellsmontering i samband med takrenoveringar.</p><footer>Ionut Negrean, vd</footer></blockquote>
+      </div>
+      <figure class="about__media">
+        <img src="assets/img/trall-solfjader-1600.webp" srcset="assets/img/trall-solfjader-800.webp 800w, assets/img/trall-solfjader-1600.webp 1600w" sizes="(min-width:1024px) 55vw, 100vw" width="1600" height="1200" alt="Trädäck med solfjädersmönster byggt av VDL Bygg" loading="lazy">
+        <div class="about__stat"><b data-count="2019" data-from="2000">2019</b><span>Grundat i Göteborg</span></div>
+        <div class="about__proof">
+          <span class="about__faces" aria-hidden="true"><img src="assets/img/google-recensent-1.webp" width="48" height="48" alt="" loading="lazy"><img src="assets/img/google-recensent-2.webp" width="48" height="48" alt="" loading="lazy"><img src="assets/img/google-recensent-3.webp" width="48" height="48" alt="" loading="lazy"></span>
+          <span class="about__ptxt"><span class="stars" aria-hidden="true">★★★★★</span><span>5,0 från 28 omdömen på Google</span></span>
+        </div>
+      </figure>
     </div>
   </section>
 
@@ -198,10 +226,36 @@
     </div>
   </section>
   <!-- 7. Kontakt -->
+  <!-- 7. Vanliga frågor -->
+  <section class="faq" id="fragor" aria-labelledby="faq-title">
+    <div class="wrap faq__in">
+      <div class="faq__head">
+        <span class="eyebrow">Vanliga frågor</span>
+        <h2 class="h-xl" id="faq-title">Bra att veta innan ni hör av er</h2>
+        <p class="muted">Hittar ni inte svaret? Ring oss på <a class="link nw" href="tel:+46724474747">072-447 47 47</a>.</p>
+      </div>
+      <div class="faq__box" data-faq>
+        <div class="faq__search">
+          <input type="search" placeholder="Sök bland frågorna" aria-label="Sök bland frågorna" autocomplete="off">
+          <button class="faq__clear" type="button" aria-label="Rensa sökningen" hidden><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 4l8 8M12 4l-8 8" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></button>
+        </div>
+        <div class="faq__list">
+          <div class="faq__item"><button class="faq__q" type="button" id="faq-q1" aria-controls="faq-a1" aria-expanded="false"><span>Vilka områden jobbar ni i?</span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 6l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="faq__a" id="faq-a1" role="region" aria-labelledby="faq-q1"><div class="faq__a-in"><p>Vi tar jobb i Göteborg med omnejd. Bor ni utanför stan är ni välkomna att ringa och fråga.</p></div></div></div>
+          <div class="faq__item"><button class="faq__q" type="button" id="faq-q2" aria-controls="faq-a2" aria-expanded="false"><span>Vad kan ni hjälpa till med?</span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 6l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="faq__a" id="faq-a2" role="region" aria-labelledby="faq-q2"><div class="faq__a-in"><p>Takbyte och takrenovering, kolonistugor och fritidshus, altaner och trall, trappor och snickeri, badrum, toalett och VVS samt måleri och fasad. Ofta gör vi flera delar i samma projekt.</p></div></div></div>
+          <div class="faq__item"><button class="faq__q" type="button" id="faq-q3" aria-controls="faq-a3" aria-expanded="false"><span>Renoverar ni kolonistugor?</span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 6l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="faq__a" id="faq-a3" role="region" aria-labelledby="faq-q3"><div class="faq__a-in"><p>Ja, kolonistugor och fritidshus är en stor del av det vi gör. Det kan vara allt från en ny toalett till tak, veranda, trappor och trall.</p></div></div></div>
+          <div class="faq__item"><button class="faq__q" type="button" id="faq-q4" aria-controls="faq-a4" aria-expanded="false"><span>Hur får jag en offert?</span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 6l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="faq__a" id="faq-a4" role="region" aria-labelledby="faq-q4"><div class="faq__a-in"><p>Ring 072-447 47 47 eller skicka formuläret längre ner. Beskriv vad som ska göras och bifoga gärna bilder, så hör vi av oss.</p></div></div></div>
+          <div class="faq__item"><button class="faq__q" type="button" id="faq-q5" aria-controls="faq-a5" aria-expanded="false"><span>Har ni F-skatt?</span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 6l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="faq__a" id="faq-a5" role="region" aria-labelledby="faq-q5"><div class="faq__a-in"><p>Ja. VDL Bygg AB, org.nr 559207-6110, har F-skatt och är momsregistrerat.</p></div></div></div>
+          <div class="faq__item"><button class="faq__q" type="button" id="faq-q6" aria-controls="faq-a6" aria-expanded="false"><span>När har ni öppet?</span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 6l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="faq__a" id="faq-a6" role="region" aria-labelledby="faq-q6"><div class="faq__a-in"><p>Måndag till lördag klockan 07–17:30.</p></div></div></div>
+        </div>
+        <p class="faq__empty" hidden>Inga frågor matchar sökningen.</p>
+      </div>
+    </div>
+  </section>
+
   <section class="contact" id="kontakt" aria-labelledby="contact-title">
     <div class="wrap contact__in">
       <div class="contact__info">
-        <span class="eyebrow eyebrow--dark">Kostnadsfri offert</span>
+        <span class="eyebrow eyebrow--dark">Offert</span>
         <h2 class="h-xl" id="contact-title">Berätta vad ni vill bygga</h2>
         <a class="contact__phone" href="tel:+46724474747">072-447 47 47</a>
         <dl class="contact__facts">
@@ -272,6 +326,6 @@
   <div class="wrap foot__bottom"><span>© 2026 VDL Bygg AB</span><span>Karta: © OpenStreetMap-bidragsgivare</span></div>
 </footer>
 
-<script src="assets/js/site.js?v=6" defer></script>
+<script src="assets/js/site.js?v=7" defer></script>
 </body>
 </html>
