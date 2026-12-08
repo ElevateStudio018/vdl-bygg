@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>10 förslag: tjänstekort – VDL Bygg</title>
+<link rel="stylesheet" href="../assets/css/tokens.css">
+<link rel="stylesheet" href="../assets/css/site.css">
+<style>
+.dz{padding-block:var(--s-9);border-top:1px solid var(--c-line)}
+.dz:nth-of-type(even){background:var(--c-white)}
+.dz__tag{display:inline-flex;gap:var(--s-2);align-items:center;font-size:var(--fs-xs);font-weight:700;letter-spacing:var(--ls-label);text-transform:uppercase;color:var(--c-green);margin-bottom:var(--s-3)}
+.dz__tag b{display:inline-grid;place-items:center;width:28px;height:28px;border-radius:50%;background:var(--c-ink);color:var(--c-mint)}
+.dz__h{font-size:var(--fs-xl);margin-bottom:var(--s-2)}
+.dz__note{color:var(--c-muted);font-size:var(--fs-sm);margin-bottom:var(--s-7);max-width:60ch}
+.ar{width:16px;height:16px;flex:none}
+a{text-decoration:none}
+
+/* 1. Kort med mintlist, flik bara vid hover */
+.v1{display:grid;gap:var(--s-5)}@media(min-width:640px){.v1{grid-template-columns:repeat(2,1fr)}}@media(min-width:1024px){.v1{grid-template-columns:repeat(3,1fr)}}
+.v1 a{display:flex;flex-direction:column;background:var(--c-mint-soft);border-radius:var(--r-card) 0 var(--r-card) 0;overflow:hidden;transition:background var(--t-fast)}
+.v1 img{aspect-ratio:16/11;width:100%;object-fit:cover}
+.v1 h3{display:flex;justify-content:space-between;align-items:center;padding:var(--s-4) var(--s-5);font-size:var(--fs-md)}
+.v1 p{padding:0 var(--s-5) var(--s-6);font-size:var(--fs-sm);color:var(--c-muted)}
+.v1 a:hover{background:var(--c-mint)}.v1 a:hover .ar{transform:translateX(4px)}.v1 .ar{transition:transform var(--t-fast)}
+
+/* 2. Bild med text ovanpå, beskrivning glider upp */
+.v2{display:grid;gap:var(--s-3)}@media(min-width:640px){.v2{grid-template-columns:repeat(2,1fr)}}@media(min-width:1024px){.v2{grid-template-columns:repeat(3,1fr)}}
+.v2 a{position:relative;display:block;aspect-ratio:4/5;overflow:hidden;border-radius:var(--r-img);color:#fff}
+.v2 img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.v2 a::after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 35%,rgba(11,30,26,.85))}
+.v2 .t{position:absolute;left:0;right:0;bottom:0;z-index:1;padding:var(--s-5)}
+.v2 h3{font-size:var(--fs-lg);font-weight:700}
+.v2 p{font-size:var(--fs-sm);color:var(--c-on-dark);max-height:0;opacity:0;overflow:hidden;transition:max-height .4s,opacity .4s,margin .4s}
+.v2 a:hover p,.v2 a:focus-visible p{max-height:6em;opacity:1;margin-top:var(--s-2)}.v2 a:hover img{transform:scale(1.05)}
+@media(hover:none){.v2 p{max-height:none;opacity:1;margin-top:var(--s-2)}}
+
+/* 3. Redaktionell lista med hårlinjer */
+.v3 a{display:grid;grid-template-columns:3rem 1fr auto;gap:var(--s-4);align-items:center;padding:var(--s-5) 0;border-top:1px solid var(--c-line);position:relative}
+.v3 li:last-child a{border-bottom:1px solid var(--c-line)}
+.v3 .n{font-size:var(--fs-sm);color:var(--c-muted);font-variant-numeric:tabular-nums}
+.v3 h3{font-size:var(--fs-xl);font-weight:500;transition:transform var(--t-fast)}
+.v3 p{display:none}
+.v3 img{display:none}
+.v3 .go{display:grid;place-items:center;width:48px;height:48px;border-radius:50%;box-shadow:inset 0 0 0 1px var(--c-line);transition:background var(--t-fast)}
+.v3 a:hover h3{transform:translateX(8px)}.v3 a:hover .go{background:var(--c-mint);box-shadow:none}
+@media(min-width:900px){.v3 a{grid-template-columns:3rem 1.2fr 1fr auto}.v3 p{display:block;font-size:var(--fs-sm);color:var(--c-muted)}
+ .v3 img{display:block;position:absolute;right:120px;top:50%;width:220px;aspect-ratio:4/3;object-fit:cover;border-radius:var(--r-img);transform:translateY(-50%) scale(.9) rotate(-3deg);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:2}
+ .v3 a:hover img{opacity:1;transform:translateY(-50%) scale(1) rotate(-3deg)}}
+
+/* 4. Lista vänster, bild byts till höger */
+.v4{display:grid;gap:var(--s-6)}@media(min-width:900px){.v4{grid-template-columns:1fr 1.1fr;align-items:start}}
+.v4 ul{display:grid}
+.v4 button{all:unset;box-sizing:border-box;cursor:pointer;display:flex;justify-content:space-between;align-items:center;width:100%;padding:var(--s-4) var(--s-5);border-radius:var(--r-pill);font-size:var(--fs-lg);font-weight:500;color:var(--c-muted);transition:background var(--t-fast),color var(--t-fast)}
+.v4 button[aria-selected="true"]{background:var(--c-ink);color:var(--c-mint)}
+.v4 button:focus-visible{outline:3px solid var(--c-green)}
+.v4 .pane{position:relative;border-radius:var(--r-card) 0 var(--r-card) 0;overflow:hidden;background:var(--c-mint-soft)}
+.v4 .pane img{aspect-ratio:4/3;width:100%;object-fit:cover}
+.v4 .pane div{padding:var(--s-5) var(--s-6) var(--s-6)}
+.v4 .pane p{color:var(--c-muted);margin-bottom:var(--s-4)}
+
+/* 5. Bento: en stor och fem små */
+.v5{display:grid;gap:var(--s-3)}
+@media(min-width:900px){.v5{grid-template-columns:repeat(4,1fr);grid-auto-rows:220px}.v5 li:first-child{grid-column:span 2;grid-row:span 2}.v5 li:nth-child(2),.v5 li:nth-child(5),.v5 li:nth-child(6){grid-column:span 2}}
+.v5 a{position:relative;display:block;height:100%;min-height:220px;border-radius:var(--r-img);overflow:hidden;color:#fff}
+.v5 img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.v5 a::after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 45%,rgba(11,30,26,.8))}
+.v5 .t{position:absolute;inset:auto var(--s-5) var(--s-5);z-index:1;display:flex;justify-content:space-between;align-items:end;gap:var(--s-3)}
+.v5 h3{font-size:var(--fs-md);font-weight:700}.v5 li:first-child h3{font-size:var(--fs-xl)}
+.v5 .go{display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:var(--c-mint);color:var(--c-ink);flex:none}
+.v5 a:hover img{transform:scale(1.05)}
+
+/* 6. Höga kort i sidled med nummer */
+.v6{display:grid;grid-auto-flow:column;grid-auto-columns:78%;gap:var(--s-4);overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:var(--s-3)}
+@media(min-width:768px){.v6{grid-auto-columns:40%}}@media(min-width:1200px){.v6{grid-auto-columns:calc((100% - 3*var(--s-4))/4)}}
+.v6 a{scroll-snap-align:start;display:flex;flex-direction:column;height:100%;background:var(--c-ink);color:var(--c-on-dark);border-radius:var(--r-img);overflow:hidden}
+.v6 img{aspect-ratio:3/4;width:100%;object-fit:cover;opacity:.92}
+.v6 .t{padding:var(--s-5)}
+.v6 .n{font-size:var(--fs-xs);color:var(--c-mint);font-weight:700;letter-spacing:var(--ls-label)}
+.v6 h3{font-size:var(--fs-md);margin-top:var(--s-1)}
+
+/* 7. Tabell med miniatyr */
+.v7 table{width:100%;border-collapse:collapse}
+.v7 td{padding:var(--s-4) var(--s-3);border-top:1px solid var(--c-line);vertical-align:middle}
+.v7 tr:last-child td{border-bottom:1px solid var(--c-line)}
+.v7 img{width:88px;height:64px;object-fit:cover;border-radius:10px}
+.v7 .n{color:var(--c-muted);font-size:var(--fs-sm);width:3rem}
+.v7 h3{font-size:var(--fs-md)}
+.v7 .d{color:var(--c-muted);font-size:var(--fs-sm)}
+.v7 a{display:inline-flex;gap:var(--s-2);align-items:center;font-weight:500;font-size:var(--fs-sm);white-space:nowrap}
+.v7 tr:hover td{background:var(--c-mint-soft)}
+@media(max-width:767px){.v7 .d,.v7 .n{display:none}}
+
+/* 8. Flikar med detaljpanel */
+.v8 [role=tablist]{display:flex;flex-wrap:wrap;gap:var(--s-2);margin-bottom:var(--s-5)}
+.v8 button{all:unset;box-sizing:border-box;cursor:pointer;min-height:44px;padding:0 var(--s-5);display:inline-flex;align-items:center;border-radius:var(--r-pill);box-shadow:inset 0 0 0 1px var(--c-line);font-size:var(--fs-sm);font-weight:500}
+.v8 button[aria-selected="true"]{background:var(--c-mint);box-shadow:none}
+.v8 button:focus-visible{outline:3px solid var(--c-green)}
+.v8 .pane{display:grid;background:var(--c-ink);color:var(--c-on-dark);border-radius:var(--r-card) 0 var(--r-card) 0;overflow:hidden}
+@media(min-width:900px){.v8 .pane{grid-template-columns:1.2fr 1fr}}
+.v8 .pane img{width:100%;height:100%;min-height:300px;object-fit:cover}
+.v8 .pane div{padding:var(--s-7) var(--s-6);display:grid;align-content:center;gap:var(--s-4)}
+.v8 h3{font-size:var(--fs-xl)}.v8 p{color:var(--c-on-dark-muted)}.v8 .pill{justify-self:start}
+
+/* 9. Dragspel med bild */
+.v9 details{border-top:1px solid var(--c-line)}.v9 details:last-child{border-bottom:1px solid var(--c-line)}
+.v9 summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:var(--s-4);padding:var(--s-5) 0;font-size:var(--fs-lg);font-weight:500}
+.v9 summary::-webkit-details-marker{display:none}
+.v9 summary .pl{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;background:var(--c-mint-soft);transition:transform var(--t-fast),background var(--t-fast);flex:none}
+.v9 details[open] .pl{transform:rotate(45deg);background:var(--c-mint)}
+.v9 .body{display:grid;gap:var(--s-5);padding-bottom:var(--s-6)}
+@media(min-width:768px){.v9 .body{grid-template-columns:280px 1fr;align-items:start}}
+.v9 .body img{aspect-ratio:4/3;width:100%;object-fit:cover;border-radius:var(--r-img)}
+.v9 .body p{color:var(--c-muted);margin-bottom:var(--s-4);max-width:52ch}
+
+/* 10. Liggande kort: bild vänster, text höger */
+.v10{display:grid;gap:var(--s-4)}@media(min-width:900px){.v10{grid-template-columns:repeat(2,1fr)}}
+.v10 a{display:grid;grid-template-columns:40% 1fr;min-height:200px;background:var(--c-white);border-radius:var(--r-img);overflow:hidden;box-shadow:inset 0 0 0 1px var(--c-line);transition:box-shadow var(--t-fast)}
+.dz:nth-of-type(even) .v10 a{background:var(--c-paper)}
+.v10 img{width:100%;height:100%;object-fit:cover}
+.v10 .t{display:flex;flex-direction:column;padding:var(--s-5)}
+.v10 h3{font-size:var(--fs-md)}
+.v10 p{font-size:var(--fs-sm);color:var(--c-muted);margin-top:var(--s-2)}
+.v10 .go{margin-top:auto;padding-top:var(--s-4);display:inline-flex;gap:var(--s-2);align-items:center;font-size:var(--fs-sm);font-weight:500;color:var(--c-green)}
+.v10 a:hover{box-shadow:inset 0 0 0 2px var(--c-green)}
+</style>
+</head>
+<body>
+<header class="nav nav--page"><div class="wrap nav__in"><a class="nav__logo" href="../"><span class="nav__mark">VDL</span><span class="nav__word">Bygg</span></a><span style="margin-left:auto;font-size:var(--fs-sm);color:var(--c-muted)">10 förslag på tjänstesektionen</span></div></header>
+<main id="main" style="padding-top:var(--header-h)"></main>
+<script>
+const I='../assets/img/';
+const S=[
+ {n:'Takbyte och takrenovering',d:'Nytt tak, läkt och underlagspapp på villor, kolonistugor och fritidshus.',i:'stod-takarbete-600.webp'},
+ {n:'Kolonistugor och fritidshus',d:'Från en ny toalett till hela stugan: tak, veranda, trappor och trall.',i:'altan-entretak-800.webp'},
+ {n:'Altaner och trall',d:'Nya altaner, byte av gammal trall och mönsterlagda däck.',i:'trall-solfjader-800.webp'},
+ {n:'Trappor och snickeri',d:'Utvändiga trappor, entrétak, staket och plank anpassade efter tomten.',i:'trappa-berghall-800.webp'},
+ {n:'Badrum, toalett och VVS',d:'Helrenovering av badrum och toaletter, varmvattenberedare och kvarn.',i:'stod-badrum-600.webp'},
+ {n:'Måleri och fasad',d:'Invändigt måleri, spackling och fasadbehandling.',i:'stod-spackling-600.webp'}];
+const ar='<svg class="ar" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+const nn=k=>String(k+1).padStart(2,'0');
+const img=(s,a='')=>`<img src="${I+s.i}" alt="${a}" loading="lazy" width="600" height="400">`;
+const V=[
+ ['Kort med mintlist','Samma kort som nu, men utan den mörka fliken. Hela kortet är klickbart och blir mintgrönt vid hover.',
+  `<ul class="v1">${S.map(s=>`<li><a href="#">${img(s)}<h3>${s.n}${ar}</h3><p>${s.d}</p></a></li>`).join('')}</ul>`],
+ ['Bild med text ovanpå','Höga bildkort med namnet nere i bilden. Beskrivningen glider upp vid hover, syns alltid på mobil.',
+  `<ul class="v2">${S.map(s=>`<li><a href="#">${img(s)}<span class="t"><h3>${s.n}</h3><p>${s.d}</p></span></a></li>`).join('')}</ul>`],
+ ['Redaktionell lista','Stora tjänstenamn på hårlinjer. Bilden dyker upp bredvid när man håller musen över raden.',
+  `<ul class="v3">${S.map((s,k)=>`<li><a href="#"><span class="n">${nn(k)}</span><h3>${s.n}</h3><p>${s.d}</p>${img(s)}<span class="go">${ar}</span></a></li>`).join('')}</ul>`],
+ ['Lista och bild som byts','Tjänsterna i en lista till vänster. Den valda visas stort till höger med bild och text.',
+  `<div class="v4" data-tabs><ul role="tablist">${S.map((s,k)=>`<li><button role="tab" aria-selected="${k===0}" data-k="${k}">${s.n}${ar}</button></li>`).join('')}</ul><div class="pane" role="tabpanel"></div></div>`],
+ ['Bento','En stor tjänst och fem mindre i ett rutnät. Ger rytm och lyfter fram det viktigaste.',
+  `<ul class="v5">${[1,2,0,3,4,5].map(k=>S[k]).map(s=>`<li><a href="#">${img(s)}<span class="t"><h3>${s.n}</h3><span class="go">${ar}</span></span></a></li>`).join('')}</ul>`],
+ ['Höga kort i sidled','Mörka stående kort som scrollar i sidled, med nummer. Samma känsla som projektsektionen.',
+  `<ul class="v6">${S.map((s,k)=>`<li><a href="#">${img(s)}<span class="t"><span class="n">${nn(k)}</span><h3>${s.n}</h3></span></a></li>`).join('')}</ul>`],
+ ['Tabell med miniatyr','Strikt och tydlig. Nummer, miniatyrbild, namn, beskrivning och länk på samma rad.',
+  `<div class="v7"><table><tbody>${S.map((s,k)=>`<tr><td class="n">${nn(k)}</td><td style="width:100px">${img(s)}</td><td><h3>${s.n}</h3></td><td class="d">${s.d}</td><td style="text-align:right"><a href="#">Få offert ${ar}</a></td></tr>`).join('')}</tbody></table></div>`],
+ ['Flikar med detaljpanel','Tjänsterna som knappar överst. Den valda visas i en mörk panel med stor bild.',
+  `<div class="v8" data-tabs><div role="tablist">${S.map((s,k)=>`<button role="tab" aria-selected="${k===0}" data-k="${k}">${s.n}</button>`).join('')}</div><div class="pane" role="tabpanel"></div></div>`],
+ ['Dragspel med bild','Kompakt lista som fälls ut med bild och text. Bra när man vill hålla sidan kort.',
+  `<div class="v9">${S.map((s,k)=>`<details ${k===0?'open':''}><summary>${s.n}<span class="pl" aria-hidden="true">+</span></summary><div class="body">${img(s)}<div><p>${s.d}</p><a class="link" href="#">Få offert</a></div></div></details>`).join('')}</div>`],
+ ['Liggande kort','Två i bredd med bilden till vänster och texten till höger. Lugnt och lättläst.',
+  `<ul class="v10">${S.map(s=>`<li><a href="#">${img(s)}<span class="t"><h3>${s.n}</h3><p>${s.d}</p><span class="go">Få offert ${ar}</span></span></a></li>`).join('')}</ul>`]
+];
+document.getElementById('main').innerHTML=V.map(([h,note,html],k)=>`<section class="dz" id="f${k+1}"><div class="wrap"><span class="dz__tag"><b>${k+1}</b>Förslag ${k+1}</span><h2 class="dz__h">${h}</h2><p class="dz__note">${note}</p>${html}</div></section>`).join('');
+document.querySelectorAll('[data-tabs]').forEach(t=>{
+  const pane=t.querySelector('.pane'),btns=[...t.querySelectorAll('[role=tab]')],dark=t.classList.contains('v8');
+  const show=k=>{const s=S[k];btns.forEach(b=>b.setAttribute('aria-selected',String(+b.dataset.k===k)));
+    pane.innerHTML=`${img(s)}<div>${dark?`<h3>${s.n}</h3>`:''}<p>${s.d}</p><a class="${dark?'pill':'btn-dark'}" href="#">Få offert ${ar}</a></div>`;};
+  btns.forEach(b=>{b.addEventListener('click',()=>show(+b.dataset.k));b.addEventListener('mouseenter',()=>show(+b.dataset.k));});show(0);
+});
+</script>
+</body>
+</html>

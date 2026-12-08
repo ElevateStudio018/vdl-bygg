@@ -38,6 +38,18 @@
     addEventListener('scroll',req,{passive:true});addEventListener('resize',req);upd();
   });
 
+  /* 3b. Siffrorna räknas upp en gång när de syns */
+  const nums=[...document.querySelectorAll('[data-count]')];
+  if(nums.length&&!RM&&'IntersectionObserver' in window){
+    const fmt=(v,d)=>d?v.toFixed(d).replace('.',','):String(Math.round(v));
+    nums.forEach(n=>{n.textContent=fmt(Number(n.dataset.from||0),Number(n.dataset.dec||0));});
+    const run=n=>{const to=Number(n.dataset.count),from=Number(n.dataset.from||0),d=Number(n.dataset.dec||0),T=1400,t0=performance.now();
+      const f=t=>{const k=Math.min(1,(t-t0)/T),e=1-Math.pow(1-k,3);n.textContent=fmt(from+(to-from)*e,d);if(k<1)requestAnimationFrame(f);};
+      requestAnimationFrame(f);};
+    const cio=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){run(e.target);cio.unobserve(e.target);}}),{threshold:.6});
+    nums.forEach(n=>cio.observe(n));
+  }
+
   /* 4. Projektkarusell med pilar */
   const track=document.getElementById('proj-track');
   if(track){
