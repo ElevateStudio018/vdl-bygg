@@ -86,6 +86,24 @@
     clr.addEventListener('click',()=>{input.value='';input.dispatchEvent(new Event('input'));input.focus();});
   });
 
+  /* 4b. Projekt: bildspel. Tiden styrs av staplarnas animation, pausas vid hover, fokus, knapp eller utanför skärmen */
+  document.querySelectorAll('[data-pshow]').forEach(sh=>{
+    const S=[...sh.querySelectorAll('.pshow__s')],B=[...sh.querySelectorAll('.pshow__bar')],num=sh.querySelector('[data-pshow-n]'),pp=sh.querySelector('[data-pshow-pause]');
+    let i=0;
+    const go=k=>{i=(k+S.length)%S.length;
+      S.forEach((s,j)=>{s.classList.toggle('is-on',j===i);s.toggleAttribute('aria-hidden',j!==i);});
+      B.forEach((b,j)=>{b.classList.remove('is-on');void b.offsetWidth;b.classList.toggle('is-on',j===i);b.setAttribute('aria-current',String(j===i));});
+      num.textContent=String(i+1).padStart(2,'0');};
+    B.forEach((b,j)=>{b.addEventListener('click',()=>go(j));b.addEventListener('animationend',()=>{if(j===i)go(i+1);});});
+    sh.querySelector('[data-pshow-prev]').addEventListener('click',()=>go(i-1));
+    sh.querySelector('[data-pshow-next]').addEventListener('click',()=>go(i+1));
+    const setP=p=>{sh.classList.toggle('is-paused',p);pp.setAttribute('aria-pressed',String(p));pp.setAttribute('aria-label',p?'Spela bildspelet':'Pausa bildspelet');};
+    let user=false;pp.addEventListener('click',()=>{user=!sh.classList.contains('is-paused');setP(user);});
+    if(RM){user=true;setP(true);}
+    if('IntersectionObserver' in window)new IntersectionObserver(es=>es.forEach(e=>{if(!user)setP(!e.isIntersecting);})).observe(sh);
+    go(0);
+  });
+
   /* 5. "Få offert" på tjänstekorten förväljer tjänsten i formuläret */
   const sel=document.getElementById('f-tjanst');
   document.querySelectorAll('[data-svc]').forEach(a=>a.addEventListener('click',()=>{if(sel)sel.value=a.dataset.svc;}));

@@ -224,16 +224,37 @@ ul,ol{margin:0;padding:0;list-style:none}
   .about__ptxt{font-size:var(--fs-xs)}
 }
 
-/* ---------- Projekt ---------- */
-.projects{padding-block:var(--s-9);border-top:1px solid var(--c-line)}
-.projects__head{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:var(--s-4);margin-bottom:var(--s-7)}
-.pgrid{display:grid;gap:var(--s-5)}
-@media (min-width:900px){.pgrid{grid-template-columns:1.8fr 1fr;grid-template-rows:1fr 1fr;gap:var(--s-5)}.pfig--big{grid-row:span 2}}
-.pfig{margin:0;display:grid;gap:var(--s-3)}
-.pfig img{width:100%;height:100%;aspect-ratio:4/3;object-fit:cover;border-radius:var(--r-img)}
-@media (min-width:900px){.pfig{grid-template-rows:1fr auto}.pfig img{aspect-ratio:auto;min-height:0}.pfig--big img{aspect-ratio:4/3.2}}
-.pfig figcaption{display:grid;gap:2px;font-size:var(--fs-md);font-weight:var(--fw-med);letter-spacing:-.01em;line-height:1.3}
-.pfig__cat{font-size:var(--fs-xs);font-weight:var(--fw-bold);letter-spacing:var(--ls-label);text-transform:uppercase;color:var(--c-green)}
+/* ---------- Projekt: helbreddsbild som bildspel ---------- */
+.pshow{position:relative;height:clamp(540px,88vh,840px);overflow:hidden;background:var(--c-forest-2);color:var(--c-white);isolation:isolate}
+.pshow__s{position:absolute;inset:0;margin:0;opacity:0;transition:opacity 1200ms ease}
+.pshow__s.is-on{opacity:1}
+.pshow__s img{width:100%;height:100%;object-fit:cover;transform:scale(1.07);transition:transform 8000ms cubic-bezier(.2,.6,.3,1)}
+.pshow__s.is-on img{transform:none}
+.pshow__s::after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse 60% 50% at 50% 50%,rgba(11,30,26,.42),rgba(11,30,26,.12) 75%),linear-gradient(180deg,rgba(11,30,26,.42),transparent 22%,transparent 58%,rgba(11,30,26,.72))}
+.pshow__s figcaption{position:absolute;z-index:1;left:var(--gutter);bottom:calc(var(--s-6) + 64px);display:grid;gap:4px;max-width:min(30ch,70%);font-size:var(--fs-md);font-weight:var(--fw-med);letter-spacing:-.01em;line-height:1.3;opacity:0;transform:translateY(12px);transition:opacity 500ms ease,transform 700ms cubic-bezier(.2,.7,.2,1)}
+.pshow__s.is-on figcaption{opacity:1;transform:none;transition-delay:450ms}
+.pshow__cat{font-size:var(--fs-xs);font-weight:var(--fw-bold);letter-spacing:var(--ls-label);text-transform:uppercase;color:var(--c-mint)}
+.pshow__title{position:absolute;inset:0;z-index:2;display:grid;place-items:center;margin:0;padding:0 var(--gutter);text-align:center;font-size:clamp(2.75rem,1.3rem + 5.4vw,6.5rem);font-weight:var(--fw-bold);letter-spacing:-.045em;line-height:1;text-shadow:0 2px 30px rgba(11,30,26,.35);pointer-events:none}
+.pshow__tag{position:absolute;z-index:3;top:calc(var(--s-6) + 6px);left:var(--gutter);font-size:var(--fs-xs);font-weight:var(--fw-bold);letter-spacing:var(--ls-label);text-transform:uppercase;color:var(--c-on-dark);font-variant-numeric:tabular-nums}
+.pshow__more{position:absolute;z-index:3;top:var(--s-5);right:var(--gutter);display:inline-flex;align-items:center;gap:var(--s-2);min-height:44px;padding:0 var(--s-5);border-radius:var(--r-pill);background:var(--c-white);color:var(--c-ink);font-size:var(--fs-sm);font-weight:var(--fw-med);text-decoration:none;transition:background var(--t-fast)}
+.pshow__more svg{width:16px;height:16px;transition:transform var(--t-fast)}
+.pshow__more:hover{background:var(--c-mint)}
+.pshow__more:hover svg{transform:translateX(3px)}
+.pshow__ctrl{position:absolute;z-index:3;left:var(--gutter);right:var(--gutter);bottom:var(--s-6);display:flex;align-items:center;gap:var(--s-2)}
+.pshow__bars{display:flex;gap:6px;margin-right:auto}
+.pshow__bar{position:relative;width:44px;height:44px;padding:0;border:0;background:none;cursor:pointer}
+.pshow__bar::before,.pshow__bar::after{content:"";position:absolute;left:0;right:0;top:50%;height:3px;margin-top:-1.5px;border-radius:2px;background:rgba(255,255,255,.32)}
+.pshow__bar::after{background:var(--c-white);transform:scaleX(0);transform-origin:0 50%}
+.pshow__bar.is-on::after{animation:pshow-fill 6500ms linear forwards}
+.pshow.is-paused .pshow__bar.is-on::after,.pshow:hover .pshow__bar.is-on::after,.pshow:focus-within .pshow__bar.is-on::after{animation-play-state:paused}
+@keyframes pshow-fill{to{transform:scaleX(1)}}
+.pshow__btn{width:44px;height:44px;display:grid;place-items:center;border-radius:50%;border:1px solid rgba(255,255,255,.42);background:rgba(11,30,26,.22);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);color:var(--c-white);cursor:pointer;transition:background var(--t-fast),color var(--t-fast)}
+.pshow__btn:hover{background:var(--c-white);color:var(--c-ink)}
+.pshow__btn svg{width:16px;height:16px}
+.pshow__btn .i-play,.pshow.is-paused .pshow__btn .i-pause{display:none}
+.pshow.is-paused .pshow__btn .i-play{display:block}
+.pshow :focus-visible{outline:2px solid var(--c-mint);outline-offset:3px}
+@media (min-width:900px){.pshow__s figcaption{bottom:var(--s-7)}.pshow__ctrl{left:auto;bottom:calc(var(--s-7) - 6px)}.pshow__bars{margin-right:var(--s-3)}}
 
 /* ---------- Vanliga frågor ---------- */
 .faq{background:var(--c-white);padding-block:var(--s-9) var(--s-10)}
@@ -318,6 +339,7 @@ ul,ol{margin:0;padding:0;list-style:none}
   html{scroll-behavior:auto}
   *,*::before,*::after{transition:none!important;animation:none!important}
   .fx{opacity:1;transform:none}
+  .pshow__s img{transform:none}
   .cstep{--np:1!important}
   .cstep__bubble{opacity:1;transform:none}
 }
