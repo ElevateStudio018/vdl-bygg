@@ -41,8 +41,8 @@
   --gutter:clamp(1rem,.4rem + 2.6vw,2.5rem);
   --container:1320px;
 
-  /* Radie */
-  --r-pill:999px; --r-card:26px; --r-img:18px; --r-field:8px; --r-0:0;
+  /* Radie: ett formspråk. Kort, bilder och paneler 20 px, knappar och taggar helt rundade, fält 10 px */
+  --r-pill:999px; --r-card:20px; --r-img:20px; --r-field:10px; --r-0:0;
 
   /* Rörelse */
   --t-fast:150ms ease; --t-enter:500ms cubic-bezier(.2,.7,.2,1);

@@ -17,7 +17,7 @@
 
   /* 2. Inträde */
   if(!RM&&'IntersectionObserver' in window){
-    const els=[...document.querySelectorAll('main h2, .stat, .slant__t, .pfig, .form, .gproof, .also, .about__txt, .about__media, .faq__box')]
+    const els=[...document.querySelectorAll('main h2, .stat, .scards li, .form, .gproof, .about__txt, .about__media, .faq__box')]
       .filter(el=>el.getBoundingClientRect().top>innerHeight*.9);
     els.forEach(el=>{el.classList.add('fx');const sib=[...el.parentElement.children].filter(c=>c.classList.contains('fx'));
       el.style.setProperty('--d',Math.min(sib.indexOf(el),5)*80+'ms');});
@@ -38,52 +38,25 @@
     addEventListener('scroll',req,{passive:true});addEventListener('resize',req);upd();
   });
 
-  /* 3b. Siffrorna rullar upp som ett räkneverk när de syns */
+  /* 3b. Siffrorna räknas upp en gång när de syns */
   const nums=[...document.querySelectorAll('[data-count]')];
   if(nums.length&&!RM&&'IntersectionObserver' in window){
-    nums.forEach(n=>{const txt=n.textContent.trim();n.setAttribute('aria-label',txt);n.textContent='';
-      [...txt].forEach((ch,i)=>{const s=document.createElement('span');s.setAttribute('aria-hidden','true');
-        if(/\d/.test(ch)){s.className='odo';const st=document.createElement('span');st.className='odo__s';
-          st.innerHTML=Array.from({length:20},(_,k)=>'<span>'+(k%10)+'</span>').join('')+'<span>'+ch+'</span>';
-          st.style.transitionDuration=(2200+i*300)+'ms';s.appendChild(st);}else s.textContent=ch;
-        n.appendChild(s);});});
-    const cio=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('is-rolled');cio.unobserve(e.target);}}),{rootMargin:'0px 0px -25% 0px'});
+    const fmt=(v,d)=>d?v.toFixed(d).replace('.',','):String(Math.round(v));
+    nums.forEach(n=>{n.setAttribute('aria-label',n.textContent.trim());n.textContent=fmt(Number(n.dataset.from||0),Number(n.dataset.dec||0));});
+    const run=n=>{const to=Number(n.dataset.count),from=Number(n.dataset.from||0),d=Number(n.dataset.dec||0),T=2200,t0=performance.now();
+      const f=t=>{const k=Math.min(1,(t-t0)/T),e=1-Math.pow(1-k,3);n.textContent=fmt(from+(to-from)*e,d);if(k<1)requestAnimationFrame(f);};
+      requestAnimationFrame(f);};
+    const cio=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){run(e.target);cio.unobserve(e.target);}}),{rootMargin:'0px 0px -25% 0px'});
     nums.forEach(n=>cio.observe(n));
   }
 
-  /* 3c. Tjänstepanelerna växer ut till skärmens kanter när man scrollar fram till dem */
-  const sl=document.querySelector('.slant');
-  if(sl){const mq=matchMedia('(min-width:900px)');let t2=false;
-    const upd=()=>{t2=false;
-      if(!mq.matches){sl.style.marginInline='';sl.style.removeProperty('--h');return;}
-      const wrap=sl.parentElement,cs=getComputedStyle(wrap);
-      const w=wrap.clientWidth-parseFloat(cs.paddingLeft)-parseFloat(cs.paddingRight),vw=document.documentElement.clientWidth;
-      const r=sl.getBoundingClientRect();
-      let p=RM?1:Math.min(1,Math.max(0,(innerHeight*.95-r.top)/(innerHeight*.6)));p=1-Math.pow(1-p,2);
-      sl.style.marginInline=(-(vw-w)/2*p).toFixed(1)+'px';
-      const H=Math.max(560,Math.min(innerHeight*.84,780));sl.style.setProperty('--h',(560+(H-560)*p).toFixed(1)+'px');};
-    const req=()=>{if(!t2){t2=true;requestAnimationFrame(upd);}};
-    addEventListener('scroll',req,{passive:true});addEventListener('resize',req);upd();}
-
-  /* 4. Vanliga frågor: dragspel med sökning och markering */
+  /* 4. Vanliga frågor: dragspel, första frågan öppen */
   document.querySelectorAll('[data-faq]').forEach(box=>{
-    const items=[...box.querySelectorAll('.faq__item')],input=box.querySelector('input'),clr=box.querySelector('.faq__clear'),empty=box.querySelector('.faq__empty');
-    items.forEach(it=>it.querySelectorAll('.faq__q span, .faq__a p').forEach(el=>{el.dataset.t=el.textContent;}));
-    let open=items[0]||null;
+    const items=[...box.querySelectorAll('.faq__item')];let open=items[0]||null;
     const setOpen=()=>items.forEach(it=>{const on=it===open;it.classList.toggle('is-open',on);
       it.querySelector('.faq__q').setAttribute('aria-expanded',String(on));it.querySelector('.faq__a').inert=!on;});
-    setOpen();
     items.forEach(it=>it.querySelector('.faq__q').addEventListener('click',()=>{open=open===it?null:it;setOpen();}));
-    const esc=s=>s.replace(/[&<>"]/g,ch=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[ch]));
-    const rx=s=>s.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');
-    input.addEventListener('input',()=>{const q=input.value.trim(),ql=q.toLowerCase();clr.hidden=!q;const vis=[];
-      items.forEach(it=>{const els=[...it.querySelectorAll('[data-t]')];const m=!q||els.some(e=>e.dataset.t.toLowerCase().includes(ql));
-        it.hidden=!m;if(m)vis.push(it);
-        els.forEach(e=>{e.innerHTML=q?esc(e.dataset.t).replace(new RegExp('('+rx(esc(q))+')','gi'),'<mark>$1</mark>'):esc(e.dataset.t);});});
-      empty.hidden=vis.length>0;
-      if(q){if(!vis.includes(open))open=vis[0]||null;}else open=items[0]||null;
-      setOpen();});
-    clr.addEventListener('click',()=>{input.value='';input.dispatchEvent(new Event('input'));input.focus();});
+    setOpen();
   });
 
   /* 4b. Projekt: bildspel. Tiden styrs av staplarnas animation, pausas vid hover, fokus, knapp eller utanför skärmen */
