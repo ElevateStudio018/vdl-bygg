@@ -1,0 +1,49 @@
+/* VDL Bygg AB – designtokens. Inga hårdkodade värden i komponenterna. */
+@import url('https://api.fontshare.com/v2/css?f[]=satoshi@300,400,500,700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Caveat:wght@500&display=swap');
+:root{
+  /* Färg: mörkare släkting till MJC-paletten */
+  --c-ink:#0E2621;         /* djup tallgrön, text och mörkaste ytor */
+  --c-forest:#173B34;      /* mörka sektioner */
+  --c-forest-2:#0B1E1A;    /* sidfot */
+  --c-green:#1D6B4F;       /* länkar, aktiva steg */
+  --c-mint:#BDE8C4;        /* accent: knappar och klickbart */
+  --c-mint-soft:#E2F2E1;   /* ljusa kortytor */
+  --c-sage:#9DB8A6;        /* handskrivna etiketter */
+  --c-paper:#F3F2EC;       /* sidbakgrund */
+  --c-white:#FFFFFF;
+  --c-line:#D6DAD3;
+  --c-line-dark:rgba(189,232,196,.2);
+  --c-muted:#4A615B;
+  --c-on-dark:#E6F1EA;
+  --c-on-dark-muted:#A3BDB2;
+  --c-star:#F2B33D;
+  --c-overlay:rgba(11,30,26,.58);
+
+  /* Typ */
+  --f-sans:'Satoshi','Helvetica Neue',Arial,sans-serif;
+  --f-hand:'Caveat','Comic Sans MS',cursive;
+  --fs-xs:.8125rem; --fs-sm:.9375rem; --fs-base:1.0625rem; --fs-md:1.25rem;
+  --fs-lg:clamp(1.375rem,1.15rem + .9vw,1.75rem);
+  --fs-xl:clamp(1.875rem,1.4rem + 1.8vw,2.625rem);
+  --fs-2xl:clamp(2.25rem,1.5rem + 3vw,3.75rem);
+  --fs-hero:clamp(2.5rem,1.4rem + 5.2vw,6rem);
+  --fs-stat:clamp(2.5rem,1.8rem + 2.6vw,4rem);
+  --fs-hand:1.5rem;
+  --lh-tight:1.04; --lh-head:1.15; --lh-body:1.6;
+  --fw-light:300; --fw-reg:400; --fw-med:500; --fw-bold:700;
+  --ls-head:-.025em; --ls-label:.06em;
+
+  /* Avstånd */
+  --s-1:.25rem; --s-2:.5rem; --s-3:.75rem; --s-4:1rem; --s-5:1.5rem; --s-6:2rem;
+  --s-7:3rem; --s-8:4rem; --s-9:6rem; --s-10:8rem;
+  --gutter:clamp(1rem,.4rem + 2.6vw,2.5rem);
+  --container:1320px;
+
+  /* Radie */
+  --r-pill:999px; --r-card:26px; --r-img:18px; --r-field:8px; --r-0:0;
+
+  /* Rörelse */
+  --t-fast:150ms ease; --t-enter:500ms cubic-bezier(.2,.7,.2,1);
+  --header-h:76px;
+}

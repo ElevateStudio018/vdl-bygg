@@ -1,0 +1,73 @@
+(()=>{
+  const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  /* 1. Navigation: solid efter 80 px, mobilmeny */
+  const nav=document.querySelector('[data-nav]');
+  const burger=document.querySelector('[data-burger]');
+  const panel=document.querySelector('[data-panel]');
+  const solid=()=>{if(nav&&!nav.classList.contains('nav--page'))nav.classList.toggle('is-solid',scrollY>80);};
+  addEventListener('scroll',solid,{passive:true});solid();
+  const close=()=>{nav.classList.remove('is-open');burger.setAttribute('aria-expanded','false');panel.hidden=true;};
+  if(burger){
+    burger.addEventListener('click',()=>{const open=burger.getAttribute('aria-expanded')!=='true';
+      burger.setAttribute('aria-expanded',String(open));panel.hidden=!open;nav.classList.toggle('is-open',open);});
+    panel.querySelectorAll('a').forEach(a=>a.addEventListener('click',close));
+    addEventListener('keydown',e=>{if(e.key==='Escape'&&!panel.hidden){close();burger.focus();}});
+  }
+
+  /* 2. Inträde */
+  if(!RM&&'IntersectionObserver' in window){
+    const els=[...document.querySelectorAll('main h2, .stat, .svc, .pcard, .quotes__list li, .form, .gproof')]
+      .filter(el=>el.getBoundingClientRect().top>innerHeight*.9);
+    els.forEach(el=>{el.classList.add('fx');const sib=[...el.parentElement.children].filter(c=>c.classList.contains('fx'));
+      el.style.setProperty('--d',Math.min(sib.indexOf(el),5)*80+'ms');});
+    const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('is-in');io.unobserve(e.target);}}),{rootMargin:'0px 0px -8% 0px'});
+    els.forEach(el=>io.observe(el));
+  }
+
+  /* 3. Så går det till: linjen fylls med scroll, stegen poppar upp (samma logik som MJC) */
+  document.querySelectorAll('.chat').forEach(ch=>{
+    const steps=[...ch.querySelectorAll('.cstep')];
+    if(RM){ch.style.setProperty('--p',1);steps.forEach(s=>{s.style.setProperty('--np',1);s.classList.add('is-on');});return;}
+    let tick=false;
+    const upd=()=>{tick=false;const r=ch.getBoundingClientRect(),line=innerHeight*.6,R=200;
+      ch.style.setProperty('--p',Math.min(1,Math.max(0,(line-r.top)/r.height)).toFixed(4));
+      steps.forEach(s=>{const n=s.querySelector('.cstep__node').getBoundingClientRect(),c=n.top+n.height/2;
+        const np=Math.min(1,Math.max(0,(line-(c-R))/R));s.style.setProperty('--np',np.toFixed(3));if(np>=.98)s.classList.add('is-on');});};
+    const req=()=>{if(!tick){tick=true;requestAnimationFrame(upd);}};
+    addEventListener('scroll',req,{passive:true});addEventListener('resize',req);upd();
+  });
+
+  /* 4. Projektkarusell med pilar */
+  const track=document.getElementById('proj-track');
+  if(track){
+    const btns=[...document.querySelectorAll('[data-scroll]')];
+    const step=()=>{const c=track.querySelector('.pcard');return c?c.getBoundingClientRect().width+parseFloat(getComputedStyle(track).columnGap||0):track.clientWidth;};
+    btns.forEach(b=>b.addEventListener('click',()=>track.scrollBy({left:step()*Number(b.dataset.scroll),behavior:RM?'auto':'smooth'})));
+    const state=()=>{const max=track.scrollWidth-track.clientWidth-2;
+      btns.forEach(b=>{b.disabled=b.dataset.scroll==='-1'?track.scrollLeft<=2:track.scrollLeft>=max;});};
+    track.addEventListener('scroll',()=>requestAnimationFrame(state),{passive:true});addEventListener('resize',state);state();
+  }
+
+  /* 5. "Få offert" på tjänstekorten förväljer tjänsten i formuläret */
+  const sel=document.getElementById('f-tjanst');
+  document.querySelectorAll('[data-svc]').forEach(a=>a.addEventListener('click',()=>{if(sel)sel.value=a.dataset.svc;}));
+
+  /* 6. Formulär: validering. Skickas till data-endpoint när en mottagare är kopplad. */
+  const form=document.querySelector('[data-form]');
+  if(form){
+    const msg=form.querySelector('.form__msg');
+    form.addEventListener('submit',async e=>{
+      e.preventDefault();
+      let ok=true;
+      form.querySelectorAll('[required]').forEach(f=>{const bad=f.type==='checkbox'?!f.checked:!f.value.trim();
+        f.setAttribute('aria-invalid',String(bad));if(bad)ok=false;});
+      if(!ok){msg.textContent='Fyll i namn, telefon, en beskrivning och godkänn villkoren.';form.querySelector('[aria-invalid="true"]').focus();return;}
+      const ep=form.dataset.endpoint;
+      try{
+        if(ep){const r=await fetch(ep,{method:'POST',body:new FormData(form),headers:{Accept:'application/json'}});if(!r.ok)throw 0;}
+        form.reset();msg.textContent='Tack för er förfrågan. Vi hör av oss så snart vi kan. Brådskande? Ring 072-447 47 47.';
+      }catch{msg.textContent='Något gick fel. Ring oss på 072-447 47 47 så hjälper vi er direkt.';}
+    });
+  }
+})();
