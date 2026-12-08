@@ -107,9 +107,11 @@ ul,ol{margin:0;padding:0;list-style:none}
 .slant__d{font-size:var(--fs-sm);color:var(--c-on-dark);max-width:34ch}
 .slant__more{display:grid;grid-template-rows:1fr}
 .slant__in{display:grid;gap:var(--s-2);overflow:hidden;padding-top:2px}
-.slant__go{justify-self:start;display:inline-flex;align-items:center;gap:var(--s-2);margin-top:var(--s-3);min-height:44px;padding:0 var(--s-5);border-radius:var(--r-pill);background:var(--c-ink);color:var(--c-white);font-size:var(--fs-sm);font-weight:var(--fw-med);box-shadow:inset 0 0 0 1px rgba(255,255,255,.14);transition:background var(--t-fast),color var(--t-fast)}
+.slant__go{justify-self:start;display:inline-flex;align-items:center;gap:var(--s-2);margin-top:var(--s-2);font-size:var(--fs-sm);font-weight:var(--fw-med);color:var(--c-mint);transition:color var(--t-fast),font-weight var(--t-fast)}
 .slant__go svg{width:16px;height:16px;transition:transform var(--t-fast)}
 .slant__p a:hover .slant__go svg{transform:translateX(4px)}
+.slant__go:hover{font-weight:var(--fw-bold);color:var(--c-mint-deep)}
+.slant__go:hover path{stroke-width:2.4}
 .slant__p--l a{clip-path:polygon(0 0,100% 0,100% calc(100% - 28px),0 100%)}
 .slant__p--m a{clip-path:polygon(0 28px,100% 0,100% calc(100% - 28px),0 100%)}
 .slant__p--r a{clip-path:polygon(0 28px,100% 0,100% 100%,0 100%)}
@@ -131,7 +133,6 @@ ul,ol{margin:0;padding:0;list-style:none}
   .slant__p:hover{z-index:2;filter:drop-shadow(0 26px 40px rgba(11,30,26,.38))}
   .slant__p:hover a{transform:scale(1.045)}
   .slant__p a:hover img{transform:scale(1.03)}
-  .slant__go:hover{background:var(--c-mint);color:var(--c-ink)}
 }
 /* Med mus: beskrivning och offertknapp glider upp vid hover */
 @media (min-width:900px) and (hover:hover){
