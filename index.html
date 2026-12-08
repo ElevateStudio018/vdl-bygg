@@ -55,9 +55,9 @@
     <a class="nav__logo" href="./" aria-label="VDL Bygg AB, till startsidan"><span class="nav__mark">VDL</span><span class="nav__word">Bygg</span></a>
     <nav class="nav__links" aria-label="Huvudmeny">
       <a href="#tjanster">Tjänster</a>
-      <a href="#projekt">Projekt</a>
-      <a href="#sa-gar-det-till">Så går det till</a>
       <a href="#omdomen">Omdömen</a>
+      <a href="#sa-gar-det-till">Så går det till</a>
+      <a href="#projekt">Projekt</a>
       <a href="#kontakt">Kontakt</a>
     </nav>
     <a class="nav__phone" href="tel:+46724474747">072-447 47 47</a>
@@ -65,9 +65,9 @@
   </div>
   <div class="nav__panel" id="meny" hidden data-panel>
     <a href="#tjanster">Tjänster</a>
-    <a href="#projekt">Projekt</a>
-    <a href="#sa-gar-det-till">Så går det till</a>
     <a href="#omdomen">Omdömen</a>
+    <a href="#sa-gar-det-till">Så går det till</a>
+    <a href="#projekt">Projekt</a>
     <a href="#kontakt">Kontakt</a>
     <a class="nav__panel-phone" href="tel:+46724474747">072-447 47 47</a>
   </div>
@@ -93,155 +93,134 @@
     <div class="mapband__in wrap">
       <h2 class="mapband__title" id="map-title">Byggfirman för villor, kolonistugor och fritidshus i&nbsp;Göteborg</h2>
       <dl class="stats">
-        <div class="stat"><dt>Betyg på Google</dt><dd data-count="5" data-dec="1">5,0</dd></div>
-        <div class="stat"><dt>Omdömen</dt><dd data-count="28">28</dd></div>
-        <div class="stat"><dt>Projektbilder på Google</dt><dd data-count="56">56</dd></div>
-        <div class="stat"><dt>I branschen sedan</dt><dd data-count="2019" data-from="2000">2019</dd></div>
+        <div class="stat"><dd data-count="5" data-dec="1">5,0</dd><dt>Betyg på Google</dt></div>
+        <div class="stat"><dd data-count="28">28</dd><dt>Omdömen</dt></div>
+        <div class="stat"><dd data-count="56">56</dd><dt>Projektbilder</dt></div>
+        <div class="stat"><dd data-count="2019" data-from="2000">2019</dd><dt>Grundat</dt></div>
       </dl>
-      <a class="gproof" href="https://maps.google.com/?cid=16488155733214490986" target="_blank" rel="noopener">
+      <div class="gproof">
         <span class="gproof__faces" aria-hidden="true">
           <img src="assets/img/google-recensent-1.webp" width="48" height="48" alt="" loading="lazy">
           <img src="assets/img/google-recensent-2.webp" width="48" height="48" alt="" loading="lazy">
           <img src="assets/img/google-recensent-3.webp" width="48" height="48" alt="" loading="lazy">
         </span>
-        <span class="gproof__txt">
-          <span class="stars" aria-hidden="true">★★★★★</span>
-          <span><b>5,0</b> från 28 omdömen på Google</span>
-        </span>
-      </a>
+        <span class="gproof__txt"><span class="stars" aria-hidden="true">★★★★★</span><span><b>5,0</b> från 28 omdömen på Google</span></span>
+      </div>
       <a class="pill pill--light" href="https://maps.google.com/?cid=16488155733214490986" target="_blank" rel="noopener">Läs omdömena på Google <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
     </div>
   </section>
 
-  <!-- 3. Tjänster -->
+  <!-- 3. Tjänster: tre paneler där mittenpanelen har sneda sidor -->
   <section class="services" id="tjanster" aria-labelledby="svc-title">
     <div class="wrap">
       <div class="services__head">
         <h2 class="h-xl" id="svc-title">Det här bygger och renoverar vi</h2>
-        <p class="muted">Vi tar hela jobbet eller en del av det. Mycket av det vi gör är småhus, kolonistugor och fritidshus där tak, trall och badrum görs i samma veva.</p>
+        <p class="muted">Mycket av det vi gör är småhus, kolonistugor och fritidshus där tak, trall och badrum görs i samma veva.</p>
       </div>
-      <ul class="svc-grid">
-        <li class="svc">
-          <div class="svc__img"><img src="assets/img/stod-takarbete-600.webp" srcset="assets/img/stod-takarbete-600.webp 600w, assets/img/stod-takarbete-1200.webp 1200w" sizes="(min-width:1024px) 33vw, (min-width:640px) 50vw, 100vw" width="600" height="337" alt="Flygbild över ett hus med nylagt tak under ombyggnad" loading="lazy"></div>
-          <a class="svc__bar" href="#kontakt" data-svc="Takbyte och takrenovering"><span>Takbyte och takrenovering</span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M6 3l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></a>
-          <p class="svc__text">Nytt tak, läkt och underlagspapp på villor, kolonistugor och fritidshus. Vi byter även hängrännor och vindskivor.</p>
-          <a class="svc__more" href="#kontakt" data-svc="Takbyte och takrenovering">Få offert <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></a>
+      <ul class="slant">
+        <li class="slant__p slant__p--l">
+          <a href="#kontakt" data-svc="Takbyte och takrenovering">
+            <img src="assets/img/stod-takarbete-1200.webp" srcset="assets/img/stod-takarbete-600.webp 600w, assets/img/stod-takarbete-1200.webp 1200w" sizes="(min-width:900px) 50vw, 100vw" width="1200" height="674" alt="Flygbild över ett hus med nylagt tak under ombyggnad" loading="lazy">
+            <span class="slant__t"><span class="slant__n">01</span><h3>Takbyte och takrenovering</h3><span class="slant__d">Nytt tak, läkt och underlagspapp. Vi byter även hängrännor och vindskivor.</span><span class="slant__go">Få offert <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.7"/></svg></span></span>
+          </a>
         </li>
-        <li class="svc">
-          <div class="svc__img"><img src="assets/img/altan-entretak-800.webp" srcset="assets/img/altan-entretak-800.webp 800w, assets/img/altan-entretak-1600.webp 1600w" sizes="(min-width:1024px) 33vw, (min-width:640px) 50vw, 100vw" width="800" height="450" alt="Gul stuga med nybyggt entrétak, trädäck och insynsskydd" loading="lazy"></div>
-          <a class="svc__bar" href="#kontakt" data-svc="Kolonistugor och fritidshus"><span>Kolonistugor och fritidshus</span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M6 3l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></a>
-          <p class="svc__text">Från en ny toalett till hela stugan: tak, veranda, trappor, trall, varmvattenberedare och kvarn.</p>
-          <a class="svc__more" href="#kontakt" data-svc="Kolonistugor och fritidshus">Få offert <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></a>
+        <li class="slant__p slant__p--m">
+          <a href="#kontakt" data-svc="Kolonistugor och fritidshus">
+            <img src="assets/img/altan-entretak-1600.webp" srcset="assets/img/altan-entretak-800.webp 800w, assets/img/altan-entretak-1600.webp 1600w" sizes="(min-width:900px) 50vw, 100vw" width="1600" height="901" alt="Gul stuga med nybyggt entrétak, trädäck och insynsskydd" loading="lazy">
+            <span class="slant__t"><span class="slant__n">02</span><h3>Kolonistugor och fritidshus</h3><span class="slant__d">Från en ny toalett till hela stugan: tak, veranda, trappor och trall.</span><span class="slant__go">Få offert <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.7"/></svg></span></span>
+          </a>
         </li>
-        <li class="svc">
-          <div class="svc__img"><img src="assets/img/trall-solfjader-800.webp" srcset="assets/img/trall-solfjader-800.webp 800w, assets/img/trall-solfjader-1600.webp 1600w" sizes="(min-width:1024px) 33vw, (min-width:640px) 50vw, 100vw" width="800" height="600" alt="Trädäck med solfjädersmönster byggt av VDL Bygg" loading="lazy"></div>
-          <a class="svc__bar" href="#kontakt" data-svc="Altaner och trall"><span>Altaner och trall</span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M6 3l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></a>
-          <p class="svc__text">Nya altaner, byte av gammal trall och mönsterlagda däck. Med räcke, insynsskydd eller pergola om ni vill.</p>
-          <a class="svc__more" href="#kontakt" data-svc="Altaner och trall">Få offert <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></a>
-        </li>
-        <li class="svc">
-          <div class="svc__img"><img src="assets/img/trappa-berghall-800.webp" srcset="assets/img/trappa-berghall-800.webp 800w, assets/img/trappa-berghall-1600.webp 1600w" sizes="(min-width:1024px) 33vw, (min-width:640px) 50vw, 100vw" width="800" height="450" alt="Trätrappa och trall byggda mot en berghäll vid en villa" loading="lazy"></div>
-          <a class="svc__bar" href="#kontakt" data-svc="Trappor och snickeri"><span>Trappor och snickeri</span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M6 3l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></a>
-          <p class="svc__text">Utvändiga trappor, entrétak, staket och plank. Vi anpassar konstruktionen efter berg, lutning och befintligt hus.</p>
-          <a class="svc__more" href="#kontakt" data-svc="Trappor och snickeri">Få offert <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></a>
-        </li>
-        <li class="svc">
-          <div class="svc__img"><img src="assets/img/stod-badrum-600.webp" srcset="assets/img/stod-badrum-600.webp 600w, assets/img/stod-badrum-1200.webp 1200w" sizes="(min-width:1024px) 33vw, (min-width:640px) 50vw, 100vw" width="600" height="400" alt="Ljust badrum med kakel, handfat och badkar" loading="lazy"></div>
-          <a class="svc__bar" href="#kontakt" data-svc="Badrum, toalett och VVS"><span>Badrum, toalett och VVS</span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M6 3l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></a>
-          <p class="svc__text">Helrenovering av badrum och toaletter, även i kolonistugor. Byte av varmvattenberedare och kvarn ingår i det vi gör.</p>
-          <a class="svc__more" href="#kontakt" data-svc="Badrum, toalett och VVS">Få offert <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></a>
-        </li>
-        <li class="svc">
-          <div class="svc__img"><img src="assets/img/stod-spackling-600.webp" srcset="assets/img/stod-spackling-600.webp 600w, assets/img/stod-spackling-1200.webp 1200w" sizes="(min-width:1024px) 33vw, (min-width:640px) 50vw, 100vw" width="600" height="899" alt="Hand som spacklar en vit vägg med spackelspade" loading="lazy"></div>
-          <a class="svc__bar" href="#kontakt" data-svc="Måleri och fasad"><span>Måleri och fasad</span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M6 3l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></a>
-          <p class="svc__text">Invändigt måleri, spackling och fasadbehandling. Vi tar även trädgårdsarbete runt huset när bygget är klart.</p>
-          <a class="svc__more" href="#kontakt" data-svc="Måleri och fasad">Få offert <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></a>
+        <li class="slant__p slant__p--r">
+          <a href="#kontakt" data-svc="Altaner och trall">
+            <img src="assets/img/trall-solfjader-1600.webp" srcset="assets/img/trall-solfjader-800.webp 800w, assets/img/trall-solfjader-1600.webp 1600w" sizes="(min-width:900px) 50vw, 100vw" width="1600" height="1200" alt="Trädäck med solfjädersmönster byggt av VDL Bygg" loading="lazy">
+            <span class="slant__t"><span class="slant__n">03</span><h3>Altaner och trall</h3><span class="slant__d">Nya altaner, byte av gammal trall och mönsterlagda däck.</span><span class="slant__go">Få offert <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.7"/></svg></span></span>
+          </a>
         </li>
       </ul>
+      <div class="also">
+        <span class="also__lbl">Vi gör även</span>
+        <a href="#kontakt" data-svc="Trappor och snickeri">Trappor och snickeri</a>
+        <a href="#kontakt" data-svc="Badrum, toalett och VVS">Badrum, toalett och VVS</a>
+        <a href="#kontakt" data-svc="Måleri och fasad">Måleri och fasad</a>
+      </div>
     </div>
   </section>
 
-  <!-- 4. Projekt -->
+  <!-- 4. Omdömen (mörk sektion) -->
+  <section class="reviews" id="omdomen" aria-labelledby="rev-title">
+    <div class="wrap">
+      <div class="reviews__head">
+        <div>
+          <span class="eyebrow eyebrow--dark">Omdömen</span>
+          <h2 class="h-xl" id="rev-title">Vad kunderna säger</h2>
+        </div>
+        <div class="reviews__score">
+          <span class="reviews__big">5,0</span>
+          <span><span class="stars" aria-hidden="true">★★★★★</span><br>28 omdömen på Google</span>
+        </div>
+      </div>
+      <ul class="rcards">
+        <li class="rcard">
+          <span class="stars" aria-label="5 av 5 stjärnor">★★★★★</span>
+          <blockquote><p>VDL bygg fick uppdraget att helrenovera vår toalett i kolonistugan. Allt har fungerat perfekt från offert till genomförandet. Tider, material m.m. som vi resonerade om och bestämde har fungerat på bästa sätt.</p></blockquote>
+          <div class="rcard__who"><img src="assets/img/google-recensent-1.webp" width="40" height="40" alt="" loading="lazy"><span><b>Tony Dahl</b><small>Omdöme på Google</small></span></div>
+        </li>
+        <li class="rcard">
+          <span class="stars" aria-label="5 av 5 stjärnor">★★★★★</span>
+          <blockquote><p>Jag är mycket nöjd med VDL-bygg. De är mycket noggranna och jag känner att man kan lita på att arbetet som de gör är bra. Jag kan verkligen rekommendera VDL-bygg.</p></blockquote>
+          <div class="rcard__who"><img src="assets/img/google-recensent-2.webp" width="40" height="40" alt="" loading="lazy"><span><b>Lena Persson</b><small>Omdöme på Google</small></span></div>
+        </li>
+        <li class="rcard">
+          <span class="stars" aria-label="5 av 5 stjärnor">★★★★★</span>
+          <blockquote><p>VDL har gjort ett fantastiskt arbete med hela min kolonistuga. Bytte hela taket, veranda, trappor, trall, varmvattenberedare och kvarnen till toaletten. Medarbetarna var alltid tillmötesgående och priset var okej.</p></blockquote>
+          <div class="rcard__who"><img src="assets/img/google-recensent-3.webp" width="40" height="40" alt="" loading="lazy"><span><b>Anna Fors</b><small>Omdöme på Google</small></span></div>
+        </li>
+      </ul>
+      <a class="link link--dark" href="https://maps.google.com/?cid=16488155733214490986" target="_blank" rel="noopener">Läs alla 28 omdömen på Google</a>
+    </div>
+  </section>
+
+  <!-- 5. Så går det till -->
+  <section class="steps" id="sa-gar-det-till" aria-labelledby="process-title">
+    <div class="wrap">
+      <div class="steps__head">
+        <div><span class="eyebrow">Från offert till färdigt</span>
+        <h2 class="h-xl" id="process-title">Så går det till</h2></div>
+        <p class="muted">Fyra steg med samma lag hela vägen. Tider och material bestämmer vi tillsammans innan vi börjar.</p>
+      </div>
+      <ol class="steps__list" data-steps>
+        <li class="step"><span class="step__dot" aria-hidden="true"></span><span class="step__n">01</span><h3>Ni hör av er</h3><p>Ring 072-447 47 47 eller skicka formuläret. Berätta vad som ska göras och bifoga gärna bilder.</p></li>
+        <li class="step"><span class="step__dot" aria-hidden="true"></span><span class="step__n">02</span><h3>Platsbesök och offert</h3><p>Vi kommer ut, mäter och går igenom tider och material med er. Sedan får ni en skriftlig offert.</p></li>
+        <li class="step"><span class="step__dot" aria-hidden="true"></span><span class="step__n">03</span><h3>Vi bygger</h3><p>Arbetet görs enligt det vi kommit överens om. Dyker något upp stämmer vi av med er först.</p></li>
+        <li class="step"><span class="step__dot" aria-hidden="true"></span><span class="step__n">04</span><h3>Genomgång och överlämning</h3><p>Vi går igenom resultatet tillsammans och åtgärdar det ni vill ha ändrat innan vi lämnar över.</p></li>
+      </ol>
+      <a class="btn-dark" href="#kontakt">Börja med steg 1 <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></a>
+    </div>
+  </section>
+
+  <!-- 6. Projekt -->
   <section class="projects" id="projekt" aria-labelledby="proj-title">
     <div class="wrap">
       <div class="projects__head">
         <h2 class="h-xl" id="proj-title">Senaste projekten</h2>
-        <div class="projects__nav">
-          <button class="arrow" type="button" data-scroll="-1" aria-label="Föregående projekt" aria-controls="proj-track"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M14 8H3M7 4L3 8l4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
-          <button class="arrow" type="button" data-scroll="1" aria-label="Nästa projekt" aria-controls="proj-track"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
-        </div>
+        <a class="link" href="https://maps.google.com/?cid=16488155733214490986" target="_blank" rel="noopener">Se alla 56 bilder på Google</a>
       </div>
-      <ul class="track" id="proj-track" tabindex="0" aria-label="Projekt, scrolla i sidled">
-        <li class="pcard">
-          <div class="pcard__img"><img src="assets/img/altan-entretak-800.webp" srcset="assets/img/altan-entretak-800.webp 800w, assets/img/altan-entretak-1600.webp 1600w" sizes="(min-width:1024px) 30vw, 85vw" width="800" height="450" alt="Gul stuga med nytt entrétak, trädäck och insynsskydd" loading="lazy"></div>
-          <div class="pcard__body"><span class="pcard__cat">Altan</span><h3 class="pcard__title">Trädäck, entrétak och insynsskydd vid stuga</h3></div>
-        </li>
-        <li class="pcard">
-          <div class="pcard__img"><img src="assets/img/trall-solfjader-800.webp" srcset="assets/img/trall-solfjader-800.webp 800w, assets/img/trall-solfjader-1600.webp 1600w" sizes="(min-width:1024px) 30vw, 85vw" width="800" height="600" alt="Trädäck med solfjädersmönster och ramverk i diagonal" loading="lazy"></div>
-          <div class="pcard__body"><span class="pcard__cat">Trall</span><h3 class="pcard__title">Mönsterlagt däck med solfjäder i mitten</h3></div>
-        </li>
-        <li class="pcard">
-          <div class="pcard__img"><img src="assets/img/trappa-berghall-800.webp" srcset="assets/img/trappa-berghall-800.webp 800w, assets/img/trappa-berghall-1600.webp 1600w" sizes="(min-width:1024px) 30vw, 85vw" width="800" height="450" alt="Trätrappa och trall som följer en berghäll vid villa" loading="lazy"></div>
-          <div class="pcard__body"><span class="pcard__cat">Trappa</span><h3 class="pcard__title">Trappa och trall anpassad efter berghällen</h3></div>
-        </li>
-        <li class="pcard pcard--more">
-          <a href="https://maps.google.com/?cid=16488155733214490986" target="_blank" rel="noopener">
-            <span class="pcard__cat">Fler projekt</span>
-            <span class="pcard__big">56</span>
-            <span class="pcard__title">bilder från våra jobb finns på vår Google-profil</span>
-            <span class="pcard__go">Se alla bilder <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-          </a>
-        </li>
-      </ul>
+      <div class="pgrid">
+        <figure class="pfig pfig--big">
+          <img src="assets/img/altan-entretak-1600.webp" srcset="assets/img/altan-entretak-800.webp 800w, assets/img/altan-entretak-1600.webp 1600w" sizes="(min-width:900px) 62vw, 100vw" width="1600" height="901" alt="Gul stuga med nytt entrétak, trädäck och insynsskydd" loading="lazy">
+          <figcaption><span class="pfig__cat">Altan</span>Trädäck, entrétak och insynsskydd vid stuga</figcaption>
+        </figure>
+        <figure class="pfig">
+          <img src="assets/img/trall-solfjader-800.webp" srcset="assets/img/trall-solfjader-800.webp 800w, assets/img/trall-solfjader-1600.webp 1600w" sizes="(min-width:900px) 34vw, 100vw" width="800" height="600" alt="Trädäck med solfjädersmönster och ramverk i diagonal" loading="lazy">
+          <figcaption><span class="pfig__cat">Trall</span>Mönsterlagt däck med solfjäder i mitten</figcaption>
+        </figure>
+        <figure class="pfig">
+          <img src="assets/img/trappa-berghall-800.webp" srcset="assets/img/trappa-berghall-800.webp 800w, assets/img/trappa-berghall-1600.webp 1600w" sizes="(min-width:900px) 34vw, 100vw" width="800" height="450" alt="Trätrappa och trall som följer en berghäll vid villa" loading="lazy">
+          <figcaption><span class="pfig__cat">Trappa</span>Trappa och trall anpassad efter berghällen</figcaption>
+        </figure>
+      </div>
     </div>
   </section>
-
-  <!-- 5. Så går det till (samma upplägg som MJC: tidslinje med bubblor) -->
-  <section class="cprocess" id="sa-gar-det-till" aria-labelledby="process-title">
-    <div class="wrap">
-      <div class="cprocess__head">
-        <div><span class="eyebrow">Från offert till färdigt</span>
-        <h2 class="h-proc" id="process-title">Så går det till</h2></div>
-        <p class="muted">Fyra steg med samma lag hela vägen. Tider och material bestämmer vi tillsammans innan vi börjar.</p>
-      </div>
-      <ol class="chat">
-        <li class="cstep cstep--r">
-          <span class="cstep__node" aria-hidden="true"><svg class="ring" viewBox="0 0 80 80"><circle class="ring__bg" cx="40" cy="40" r="36"/><circle class="ring__fg" cx="40" cy="40" r="36"/></svg><svg class="cstep__icon" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9h28v18H16l-7 6v-6H6z"/><path d="M12 15h16M12 20.5h10"/></svg></span>
-          <div class="cstep__bubble"><div><span class="cstep__num" aria-label="Steg 1">01</span><h3 class="cstep__title">Ni hör av er</h3><p class="cstep__text">Ring 072-447 47 47 eller skicka formuläret. Berätta vad som ska göras och bifoga gärna bilder.</p></div></div>
-        </li>
-        <li class="cstep cstep--l">
-          <span class="cstep__node" aria-hidden="true"><svg class="ring" viewBox="0 0 80 80"><circle class="ring__bg" cx="40" cy="40" r="36"/><circle class="ring__fg" cx="40" cy="40" r="36"/></svg><svg class="cstep__icon" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 35s-10-9-10-17a10 10 0 0 1 20 0c0 8-10 17-10 17z"/><circle cx="20" cy="18" r="3.6"/><path d="M5 35h30"/></svg></span>
-          <div class="cstep__bubble"><div><span class="cstep__num" aria-label="Steg 2">02</span><h3 class="cstep__title">Platsbesök och offert</h3><p class="cstep__text">Vi kommer ut, mäter och går igenom tider och material med er. Sedan får ni en skriftlig offert.</p></div></div>
-        </li>
-        <li class="cstep cstep--r">
-          <span class="cstep__node" aria-hidden="true"><svg class="ring" viewBox="0 0 80 80"><circle class="ring__bg" cx="40" cy="40" r="36"/><circle class="ring__fg" cx="40" cy="40" r="36"/></svg><svg class="cstep__icon" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="6.5" width="17" height="8" rx="1.6"/><path d="M12 6.5v8"/><rect x="13.3" y="14.5" width="4.4" height="20" rx="2.2"/><path d="M27 21l6-6M29.5 26.5H35M27.5 31.5l4 3"/></svg></span>
-          <div class="cstep__bubble"><div><span class="cstep__num" aria-label="Steg 3">03</span><h3 class="cstep__title">Vi bygger</h3><p class="cstep__text">Arbetet görs enligt det vi kommit överens om. Dyker något upp under jobbet stämmer vi av med er först.</p></div></div>
-        </li>
-        <li class="cstep cstep--l">
-          <span class="cstep__node" aria-hidden="true"><svg class="ring" viewBox="0 0 80 80"><circle class="ring__bg" cx="40" cy="40" r="36"/><circle class="ring__fg" cx="40" cy="40" r="36"/></svg><svg class="cstep__icon" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 21l8 8 16-17"/></svg></span>
-          <div class="cstep__bubble"><div><span class="cstep__num" aria-label="Steg 4">04</span><h3 class="cstep__title">Genomgång och överlämning</h3><p class="cstep__text">Vi går igenom resultatet tillsammans på plats och åtgärdar det ni vill ha ändrat innan vi lämnar över.</p></div></div>
-        </li>
-      </ol>
-      <div class="cprocess__end"><a class="btn-dark" href="#kontakt">Börja med steg 1 <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></a></div>
-    </div>
-  </section>
-
-  <!-- 6. Omdömen -->
-  <section class="quotes" id="omdomen" aria-labelledby="quotes-title">
-    <div class="wrap quotes__in">
-      <div class="quotes__aside">
-        <h2 class="h-xl" id="quotes-title">Vad kunderna säger</h2>
-        <p class="quotes__score"><span class="stars" aria-hidden="true">★★★★★</span> 5,0 på Google, 28 omdömen</p>
-        <a class="link" href="https://maps.google.com/?cid=16488155733214490986" target="_blank" rel="noopener">Läs alla på Google</a>
-      </div>
-      <ul class="quotes__list">
-        <li><blockquote><p>VDL bygg fick uppdraget att helrenovera vår toalett i kolonistugan. Allt har fungerat perfekt från offert till genomförandet. Tider, material m.m. som vi resonerade om och bestämde har fungerat på bästa sätt.</p><footer>Tony Dahl, Google</footer></blockquote></li>
-        <li><blockquote><p>Jag är mycket nöjd med VDL-bygg. De är mycket noggranna och jag känner att man kan lita på att arbetet som de gör är bra. Jag kan verkligen rekommendera VDL-bygg.</p><footer>Lena Persson, Google</footer></blockquote></li>
-        <li><blockquote><p>VDL har gjort ett fantastiskt arbete med hela min kolonistuga. Bytte hela taket, veranda, trappor, trall, varmvattenberedare och kvarnen till toaletten. Medarbetarna var alltid tillmötesgående och priset var okej.</p><footer>Anna Fors, Google</footer></blockquote></li>
-      </ul>
-    </div>
-  </section>
-
   <!-- 7. Kontakt -->
   <section class="contact" id="kontakt" aria-labelledby="contact-title">
     <div class="wrap contact__in">

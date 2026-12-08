@@ -17,7 +17,7 @@
 
   /* 2. Inträde */
   if(!RM&&'IntersectionObserver' in window){
-    const els=[...document.querySelectorAll('main h2, .stat, .svc, .pcard, .quotes__list li, .form, .gproof')]
+    const els=[...document.querySelectorAll('main h2, .stat, .slant__t, .rcard, .pfig, .form, .gproof, .also')]
       .filter(el=>el.getBoundingClientRect().top>innerHeight*.9);
     els.forEach(el=>{el.classList.add('fx');const sib=[...el.parentElement.children].filter(c=>c.classList.contains('fx'));
       el.style.setProperty('--d',Math.min(sib.indexOf(el),5)*80+'ms');});
@@ -25,15 +25,15 @@
     els.forEach(el=>io.observe(el));
   }
 
-  /* 3. Så går det till: linjen fylls med scroll, stegen poppar upp (samma logik som MJC) */
-  document.querySelectorAll('.chat').forEach(ch=>{
-    const steps=[...ch.querySelectorAll('.cstep')];
-    if(RM){ch.style.setProperty('--p',1);steps.forEach(s=>{s.style.setProperty('--np',1);s.classList.add('is-on');});return;}
+  /* 3. Så går det till: linjen fylls med scroll, stegen tänds i tur och ordning */
+  document.querySelectorAll('[data-steps]').forEach(list=>{
+    const steps=[...list.querySelectorAll('.step')];
+    if(RM){list.style.setProperty('--p',1);steps.forEach(s=>s.classList.add('is-on'));return;}
     let tick=false;
-    const upd=()=>{tick=false;const r=ch.getBoundingClientRect(),line=innerHeight*.6,R=200;
-      ch.style.setProperty('--p',Math.min(1,Math.max(0,(line-r.top)/r.height)).toFixed(4));
-      steps.forEach(s=>{const n=s.querySelector('.cstep__node').getBoundingClientRect(),c=n.top+n.height/2;
-        const np=Math.min(1,Math.max(0,(line-(c-R))/R));s.style.setProperty('--np',np.toFixed(3));if(np>=.98)s.classList.add('is-on');});};
+    const upd=()=>{tick=false;const r=list.getBoundingClientRect();
+      const p=Math.min(1,Math.max(0,(innerHeight*.75-r.top)/(r.height+innerHeight*.15)));
+      list.style.setProperty('--p',p.toFixed(3));
+      steps.forEach((s,i)=>s.classList.toggle('is-on',p>=i/steps.length+.02||p>=.999));};
     const req=()=>{if(!tick){tick=true;requestAnimationFrame(upd);}};
     addEventListener('scroll',req,{passive:true});addEventListener('resize',req);upd();
   });
