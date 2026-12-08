@@ -18,8 +18,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preload" as="image" href="assets/img/altan-entretak-1600.webp" imagesrcset="assets/img/altan-entretak-800.webp 800w, assets/img/altan-entretak-1600.webp 1600w" imagesizes="100vw">
-<link rel="stylesheet" href="assets/css/tokens.css?v=10">
-<link rel="stylesheet" href="assets/css/site.css?v=10">
+<link rel="stylesheet" href="assets/css/tokens.css?v=11">
+<link rel="stylesheet" href="assets/css/site.css?v=11">
 <script type="application/ld+json">
 {
   "@context":"https://schema.org",
@@ -115,46 +115,52 @@
     </div>
   </section>
 
-  <!-- 3. Tjänster: bildkort -->
+  <!-- 3. Tjänster: karusell med bildkort -->
   <section class="services" id="tjanster" aria-labelledby="svc-title">
     <div class="wrap">
       <div class="services__head">
         <div><span class="eyebrow">Tjänster</span>
         <h2 class="h-xl" id="svc-title">Det här bygger och renoverar vi</h2></div>
-        <p class="muted">Mycket av det vi gör är småhus, kolonistugor och fritidshus där tak, trall och badrum görs i samma veva.</p>
+        <div class="services__side">
+          <p class="muted">Mycket av det vi gör är småhus, kolonistugor och fritidshus där tak, trall och badrum görs i samma veva.</p>
+          <div class="gal__nav"><button class="gal__btn" type="button" data-gal-prev aria-label="Föregående tjänst"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M14 8H3M7 4L3 8l4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button><button class="gal__btn" type="button" data-gal-next aria-label="Nästa tjänst"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div>
+        </div>
       </div>
-      <ul class="scards">
-        <li><a class="scard" href="#kontakt" data-svc="Takbyte och takrenovering">
-          <span class="scard__img" aria-hidden="true"><img src="assets/img/stod-takarbete-600.webp" srcset="assets/img/stod-takarbete-600.webp 600w, assets/img/stod-takarbete-1200.webp 1200w" sizes="(min-width:1024px) 31vw, (min-width:640px) 48vw, 100vw" width="1200" height="674" alt="" loading="lazy"></span>
-          <span class="scard__ico"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M2 14l10-8 10 8"/><path d="M5 11.6V19h14v-7.4"/><path d="M15.5 8.8V5h2.5v5.8"/></svg></span>
-          <span class="scard__body"><h3>Takbyte och takrenovering</h3><span class="scard__d">Nytt tak, läkt och underlagspapp. Vi byter även hängrännor och vindskivor.</span><span class="scard__go"><span class="sr">Få offert</span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></span>
+    </div>
+    <div class="gal" data-gal>
+      <ul class="gal__track" aria-label="Tjänster">
+        <li class="gal__item"><a class="gcard" href="#kontakt" data-svc="Takbyte och takrenovering">
+          <img src="assets/img/stod-takarbete-1200.webp" srcset="assets/img/stod-takarbete-600.webp 600w, assets/img/stod-takarbete-1200.webp 1200w" sizes="420px" width="1200" height="674" alt="Flygbild över hus med nylagt tak under ombyggnad" loading="lazy">
+          <span class="gcard__ico"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M2 14l10-8 10 8"/><path d="M5 11.6V19h14v-7.4"/><path d="M15.5 8.8V5h2.5v5.8"/></svg></span>
+          <span class="gcard__body"><span class="gcard__row"><h3>Takbyte och takrenovering</h3><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="gcard__d"><span><span class="gcard__p">Nytt tak, läkt och underlagspapp. Vi byter även hängrännor och vindskivor.</span></span></span></span>
         </a></li>
-        <li><a class="scard" href="#kontakt" data-svc="Kolonistugor och fritidshus">
-          <span class="scard__img" aria-hidden="true"><img src="assets/img/altan-entretak-800.webp" srcset="assets/img/altan-entretak-800.webp 800w, assets/img/altan-entretak-1600.webp 1600w" sizes="(min-width:1024px) 31vw, (min-width:640px) 48vw, 100vw" width="1600" height="901" alt="" loading="lazy"></span>
-          <span class="scard__ico"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 10.5L12 4l8.5 6.5"/><path d="M5.5 9v11h13V9"/><path d="M10 20v-5.5h4V20"/><path d="M2.5 20h19"/></svg></span>
-          <span class="scard__body"><h3>Kolonistugor och fritidshus</h3><span class="scard__d">Från en ny toalett till hela stugan: tak, veranda, trappor och trall.</span><span class="scard__go"><span class="sr">Få offert</span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></span>
+        <li class="gal__item"><a class="gcard" href="#kontakt" data-svc="Kolonistugor och fritidshus">
+          <img src="assets/img/altan-entretak-1600.webp" srcset="assets/img/altan-entretak-800.webp 800w, assets/img/altan-entretak-1600.webp 1600w" sizes="420px" width="1600" height="901" alt="Gul stuga med nybyggt entrétak, trädäck och insynsskydd" loading="lazy">
+          <span class="gcard__ico"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 10.5L12 4l8.5 6.5"/><path d="M5.5 9v11h13V9"/><path d="M10 20v-5.5h4V20"/><path d="M2.5 20h19"/></svg></span>
+          <span class="gcard__body"><span class="gcard__row"><h3>Kolonistugor och fritidshus</h3><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="gcard__d"><span><span class="gcard__p">Från en ny toalett till hela stugan: tak, veranda, trappor och trall.</span></span></span></span>
         </a></li>
-        <li><a class="scard" href="#kontakt" data-svc="Altaner och trall">
-          <span class="scard__img" aria-hidden="true"><img src="assets/img/trall-solfjader-800.webp" srcset="assets/img/trall-solfjader-800.webp 800w, assets/img/trall-solfjader-1600.webp 1600w" sizes="(min-width:1024px) 31vw, (min-width:640px) 48vw, 100vw" width="1600" height="1200" alt="" loading="lazy"></span>
-          <span class="scard__ico"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="6" width="18" height="3.2" rx=".6"/><rect x="3" y="11.4" width="18" height="3.2" rx=".6"/><path d="M6 14.6V19M18 14.6V19"/></svg></span>
-          <span class="scard__body"><h3>Altaner och trall</h3><span class="scard__d">Nya altaner, byte av gammal trall och mönsterlagda däck.</span><span class="scard__go"><span class="sr">Få offert</span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></span>
+        <li class="gal__item"><a class="gcard" href="#kontakt" data-svc="Altaner och trall">
+          <img src="assets/img/trall-solfjader-1600.webp" srcset="assets/img/trall-solfjader-800.webp 800w, assets/img/trall-solfjader-1600.webp 1600w" sizes="420px" width="1600" height="1200" alt="Trädäck med solfjädersmönster byggt av VDL Bygg" loading="lazy">
+          <span class="gcard__ico"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="6" width="18" height="3.2" rx=".6"/><rect x="3" y="11.4" width="18" height="3.2" rx=".6"/><path d="M6 14.6V19M18 14.6V19"/></svg></span>
+          <span class="gcard__body"><span class="gcard__row"><h3>Altaner och trall</h3><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="gcard__d"><span><span class="gcard__p">Nya altaner, byte av gammal trall och mönsterlagda däck.</span></span></span></span>
         </a></li>
-        <li><a class="scard" href="#kontakt" data-svc="Trappor och snickeri">
-          <span class="scard__img" aria-hidden="true"><img src="assets/img/trappa-berghall-800.webp" srcset="assets/img/trappa-berghall-800.webp 800w, assets/img/trappa-berghall-1600.webp 1600w" sizes="(min-width:1024px) 31vw, (min-width:640px) 48vw, 100vw" width="1600" height="900" alt="" loading="lazy"></span>
-          <span class="scard__ico"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 20h4.5v-4h4.5v-4h4.5V8H21"/><path d="M3 20h18"/></svg></span>
-          <span class="scard__body"><h3>Trappor och snickeri</h3><span class="scard__d">Utvändiga trappor, entrétak, staket och plank anpassade efter tomten.</span><span class="scard__go"><span class="sr">Få offert</span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></span>
+        <li class="gal__item"><a class="gcard" href="#kontakt" data-svc="Trappor och snickeri">
+          <img src="assets/img/trappa-berghall-1600.webp" srcset="assets/img/trappa-berghall-800.webp 800w, assets/img/trappa-berghall-1600.webp 1600w" sizes="420px" width="1600" height="900" alt="Trätrappa och trall som följer en berghäll" loading="lazy">
+          <span class="gcard__ico"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M3 20h4.5v-4h4.5v-4h4.5V8H21"/><path d="M3 20h18"/></svg></span>
+          <span class="gcard__body"><span class="gcard__row"><h3>Trappor och snickeri</h3><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="gcard__d"><span><span class="gcard__p">Utvändiga trappor, entrétak, staket och plank anpassade efter tomten.</span></span></span></span>
         </a></li>
-        <li><a class="scard" href="#kontakt" data-svc="Badrum, toalett och VVS">
-          <span class="scard__img" aria-hidden="true"><img src="assets/img/stod-badrum-600.webp" srcset="assets/img/stod-badrum-600.webp 600w, assets/img/stod-badrum-1200.webp 1200w" sizes="(min-width:1024px) 31vw, (min-width:640px) 48vw, 100vw" width="1200" height="800" alt="" loading="lazy"></span>
-          <span class="scard__ico"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.5s6 6.5 6 10.5a6 6 0 0 1-12 0c0-4 6-10.5 6-10.5z"/><path d="M9.5 14.5a2.5 2.5 0 0 0 2.5 2.5"/></svg></span>
-          <span class="scard__body"><h3>Badrum, toalett och VVS</h3><span class="scard__d">Helrenovering av badrum och toaletter, varmvattenberedare och kvarn.</span><span class="scard__go"><span class="sr">Få offert</span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></span>
+        <li class="gal__item"><a class="gcard" href="#kontakt" data-svc="Badrum, toalett och VVS">
+          <img src="assets/img/stod-badrum-1200.webp" srcset="assets/img/stod-badrum-600.webp 600w, assets/img/stod-badrum-1200.webp 1200w" sizes="420px" width="1200" height="800" alt="Ljust badrum med kakel i fiskbensmönster" loading="lazy">
+          <span class="gcard__ico"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.5s6 6.5 6 10.5a6 6 0 0 1-12 0c0-4 6-10.5 6-10.5z"/><path d="M9.5 14.5a2.5 2.5 0 0 0 2.5 2.5"/></svg></span>
+          <span class="gcard__body"><span class="gcard__row"><h3>Badrum, toalett och VVS</h3><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="gcard__d"><span><span class="gcard__p">Helrenovering av badrum och toaletter, varmvattenberedare och kvarn.</span></span></span></span>
         </a></li>
-        <li><a class="scard" href="#kontakt" data-svc="Måleri och fasad">
-          <span class="scard__img" aria-hidden="true"><img src="assets/img/stod-spackling-600.webp" srcset="assets/img/stod-spackling-600.webp 600w, assets/img/stod-spackling-1200.webp 1200w" sizes="(min-width:1024px) 31vw, (min-width:640px) 48vw, 100vw" width="1200" height="1800" alt="" loading="lazy"></span>
-          <span class="scard__ico"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="4" width="13" height="5" rx="1.2"/><path d="M16.5 6.5h3v5H12v3"/><rect x="10.8" y="14.5" width="2.4" height="6" rx="1"/></svg></span>
-          <span class="scard__body"><h3>Måleri och fasad</h3><span class="scard__d">Invändigt måleri, spackling och fasadbehandling.</span><span class="scard__go"><span class="sr">Få offert</span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></span>
+        <li class="gal__item"><a class="gcard" href="#kontakt" data-svc="Måleri och fasad">
+          <img src="assets/img/stod-spackling-1200.webp" srcset="assets/img/stod-spackling-600.webp 600w, assets/img/stod-spackling-1200.webp 1200w" sizes="420px" width="1200" height="1800" alt="Hand som spacklar en vit vägg" loading="lazy">
+          <span class="gcard__ico"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="4" width="13" height="5" rx="1.2"/><path d="M16.5 6.5h3v5H12v3"/><rect x="10.8" y="14.5" width="2.4" height="6" rx="1"/></svg></span>
+          <span class="gcard__body"><span class="gcard__row"><h3>Måleri och fasad</h3><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="gcard__d"><span><span class="gcard__p">Invändigt måleri, spackling och fasadbehandling.</span></span></span></span>
         </a></li>
       </ul>
+      <div class="gal__dots"><button type="button" class="gal__dot is-on" aria-label="Visa tjänst 1"></button><button type="button" class="gal__dot" aria-label="Visa tjänst 2"></button><button type="button" class="gal__dot" aria-label="Visa tjänst 3"></button><button type="button" class="gal__dot" aria-label="Visa tjänst 4"></button><button type="button" class="gal__dot" aria-label="Visa tjänst 5"></button><button type="button" class="gal__dot" aria-label="Visa tjänst 6"></button></div>
     </div>
   </section>
 
@@ -330,6 +336,6 @@
   <div class="wrap foot__bottom"><span>© 2026 VDL Bygg AB</span><span>Karta: © OpenStreetMap-bidragsgivare</span></div>
 </footer>
 
-<script src="assets/js/site.js?v=10" defer></script>
+<script src="assets/js/site.js?v=11" defer></script>
 </body>
 </html>

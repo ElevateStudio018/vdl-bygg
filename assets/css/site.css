@@ -94,30 +94,44 @@ ul,ol{margin:0;padding:0;list-style:none}
 /* ---------- Tjänster: sneda paneler ---------- */
 .services{padding-block:var(--s-10)}
 .services__head{display:grid;gap:var(--s-4);margin-bottom:var(--s-7)}
+.services{overflow:hidden}
 .services__head .h-xl{margin-top:var(--s-2)}
 .services__head .muted{max-width:52ch}
 @media (min-width:900px){.services__head{grid-template-columns:1.1fr 1fr;align-items:end;gap:var(--s-8)}}
-.scards{display:grid;gap:var(--s-4)}
-@media (min-width:640px){.scards{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media (min-width:1024px){.scards{grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--s-5)}}
-.scard{position:relative;display:flex;flex-direction:column;justify-content:space-between;gap:var(--s-7);height:100%;min-height:340px;padding:var(--s-6);border-radius:var(--r-card);overflow:hidden;isolation:isolate;background:var(--c-mint-soft);color:var(--c-ink);text-decoration:none;transition:color 300ms ease}
-.scard__img{position:absolute;inset:0;z-index:-1;opacity:0;transition:opacity 450ms ease}
-.scard__img img{width:100%;height:100%;object-fit:cover;transform:scale(1.08);transition:transform 900ms cubic-bezier(.2,.7,.2,1)}
-.scard__img::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,30,26,.3),rgba(11,30,26,.86))}
-.scard__ico{display:grid;place-items:center;width:60px;height:60px;border-radius:50%;background:var(--c-white);color:var(--c-green);transition:background 300ms ease,color 300ms ease}
-.scard__ico svg{width:28px;height:28px}
-.scard__body{display:grid;gap:var(--s-2)}
-.scard h3{font-size:var(--fs-lg);font-weight:var(--fw-med);letter-spacing:-.02em;line-height:1.2}
-.scard__d{font-size:var(--fs-sm);line-height:1.55;color:var(--c-muted);max-width:34ch;transition:color 300ms ease}
-.scard__go{display:grid;place-items:center;width:48px;height:48px;margin-top:var(--s-4);border-radius:50%;border:1px solid rgba(14,38,33,.25);transition:background 300ms ease,border-color 300ms ease,color 300ms ease,transform 400ms cubic-bezier(.2,.7,.2,1)}
-.scard__go svg{width:18px;height:18px}
-.scard:hover,.scard:focus-visible{color:var(--c-white)}
-.scard:hover .scard__img,.scard:focus-visible .scard__img{opacity:1}
-.scard:hover .scard__img img,.scard:focus-visible .scard__img img{transform:none}
-.scard:hover .scard__ico,.scard:focus-visible .scard__ico{background:var(--c-mint);color:var(--c-ink)}
-.scard:hover .scard__d,.scard:focus-visible .scard__d{color:var(--c-on-dark)}
-.scard:hover .scard__go,.scard:focus-visible .scard__go{background:var(--c-mint);border-color:var(--c-mint);color:var(--c-ink);transform:translateX(6px)}
-.scard:focus-visible{outline-offset:4px;border-radius:var(--r-card)}
+.services__side{display:grid;gap:var(--s-5);align-content:end}
+.gal__nav{display:none;gap:var(--s-2);justify-self:end}
+@media (min-width:768px){.gal__nav{display:flex}}
+.gal__btn{width:48px;height:48px;display:grid;place-items:center;border-radius:50%;border:1px solid var(--c-line);background:var(--c-white);color:var(--c-ink);cursor:pointer;transition:background var(--t-fast),opacity var(--t-fast)}
+.gal__btn svg{width:18px;height:18px}
+.gal__btn:hover:not(:disabled){background:var(--c-mint);border-color:var(--c-mint)}
+.gal__btn:disabled{opacity:.35;cursor:default}
+.gal{--pad:max(var(--gutter),calc((100% - var(--container)) / 2 + var(--gutter)))}
+.gal__track{display:flex;gap:20px;overflow-x:auto;overscroll-behavior-x:contain;scroll-snap-type:x mandatory;scroll-padding-inline:var(--pad);padding-inline:var(--pad);padding-bottom:4px;scrollbar-width:none}
+.gal__track::-webkit-scrollbar{display:none}
+.gal__track::after{content:"";flex:0 0 1px}
+.gal__item{flex:0 0 min(84vw,420px);scroll-snap-align:start}
+.gcard{position:relative;display:block;height:clamp(460px,62vh,560px);border-radius:var(--r-card);overflow:hidden;isolation:isolate;color:var(--c-white);text-decoration:none;background:var(--c-forest)}
+.gcard img{position:absolute;inset:0;z-index:-2;width:100%;height:100%;object-fit:cover;transition:transform 800ms cubic-bezier(.2,.7,.2,1)}
+.gcard::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(11,30,26,.4),rgba(11,30,26,0) 30%,rgba(11,30,26,.15) 55%,rgba(11,30,26,.88));transition:background 400ms ease}
+.gcard__ico{position:absolute;top:var(--s-6);left:var(--s-6);filter:drop-shadow(0 2px 10px rgba(11,30,26,.35))}
+.gcard__ico svg{width:46px;height:46px}
+.gcard__body{position:absolute;left:var(--s-6);right:var(--s-6);bottom:var(--s-6);display:grid}
+.gcard__row{display:flex;align-items:flex-end;justify-content:space-between;gap:var(--s-4)}
+.gcard h3{font-size:clamp(1.5rem,1.2rem + 1vw,2rem);font-weight:var(--fw-med);letter-spacing:-.025em;line-height:1.12}
+.gcard__row svg{flex:none;width:26px;height:26px;margin-bottom:4px;transition:transform 400ms cubic-bezier(.2,.7,.2,1)}
+.gcard__d{display:grid;grid-template-rows:0fr;opacity:0;transition:grid-template-rows 450ms cubic-bezier(.2,.7,.2,1),opacity 300ms ease}
+.gcard__d>span{overflow:hidden}
+.gcard__p{display:block;padding-top:var(--s-3);max-width:34ch;font-size:var(--fs-base);line-height:1.55;color:var(--c-on-dark)}
+.gcard:hover img,.gcard:focus-visible img{transform:scale(1.05)}
+.gcard:hover .gcard__d,.gcard:focus-visible .gcard__d{grid-template-rows:1fr;opacity:1}
+.gcard:hover .gcard__row svg,.gcard:focus-visible .gcard__row svg{transform:translateX(10px)}
+.gcard:hover::after{background:linear-gradient(180deg,rgba(11,30,26,.45),rgba(11,30,26,.05) 30%,rgba(11,30,26,.3) 50%,rgba(11,30,26,.92))}
+.gcard:focus-visible{outline-offset:4px}
+@media (hover:none){.gcard__d{grid-template-rows:1fr;opacity:1}}
+.gal__dots{display:flex;justify-content:center;gap:2px;margin-top:var(--s-5)}
+.gal__dot{position:relative;width:24px;height:24px;padding:0;border:0;background:none;cursor:pointer}
+.gal__dot::before{content:"";position:absolute;inset:8px;border-radius:50%;background:var(--c-line);transition:background var(--t-fast),transform var(--t-fast)}
+.gal__dot.is-on::before{background:var(--c-green);transform:scale(1.15)}
 
 /* ---------- Så går det till (MJC-mönstret) ---------- */
 .cprocess{background:var(--c-white);padding-block:var(--s-10);overflow:hidden}
