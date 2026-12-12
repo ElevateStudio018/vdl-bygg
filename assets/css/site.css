@@ -259,17 +259,17 @@ ul,ol{margin:0;padding:0;list-style:none}
 .green :focus-visible{outline-color:var(--c-mint)}
 
 /* ---------- Vanliga frågor ---------- */
-.faq{background:var(--c-white);padding-block:var(--s-8) var(--s-9)}
+.faq{background:var(--c-white);padding-block:var(--s-10)}
 .faq__in{display:grid;gap:var(--s-7)}
 .faq__head{display:grid;gap:var(--s-3);align-content:start}
 .faq__head .h-xl{margin-top:var(--s-1)}
 @media (min-width:1024px){.faq__in{grid-template-columns:4fr 7fr;gap:var(--s-9);align-items:start}.faq__head{position:sticky;top:calc(var(--header-h) + var(--s-6))}}
 .faq__box{display:grid;gap:var(--s-3)}
 .faq__list{display:grid;gap:10px}
-.faq__item{border-radius:var(--r-img);background:var(--c-paper);overflow:hidden}
+.faq__item{border-radius:20px;background:var(--c-paper);overflow:hidden}
 .faq__item[hidden]{display:none}
 .faq__q{display:flex;width:100%;align-items:flex-start;justify-content:space-between;gap:var(--s-4);padding:var(--s-4) var(--s-5);border:0;background:none;font:inherit;font-size:var(--fs-base);font-weight:var(--fw-med);letter-spacing:-.015em;line-height:1.5;color:var(--c-ink);text-align:left;cursor:pointer}
-.faq__q:focus-visible{outline:2px solid var(--c-green);outline-offset:-2px;border-radius:var(--r-img)}
+.faq__q:focus-visible{outline:2px solid var(--c-green);outline-offset:-2px;border-radius:20px}
 .faq__q svg{flex:none;width:18px;height:18px;margin-top:3px;color:var(--c-muted);transition:transform 400ms cubic-bezier(.16,1,.3,1)}
 .faq__item.is-open .faq__q svg{transform:rotate(180deg)}
 .faq__a{display:grid;grid-template-rows:0fr;transition:grid-template-rows 460ms cubic-bezier(.16,1,.3,1)}
