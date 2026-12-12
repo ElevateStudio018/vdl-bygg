@@ -3,12 +3,12 @@
 > Byggföretag i Göteborg (org.nr 559207-6110, grundat 2019, F-skatt). Renoverar villor, kolonistugor och fritidshus.
 
 ## Tjänster
-- Takbyte och takrenovering
-- Kolonistugor och fritidshus
-- Altaner och trall
-- Trappor och snickeri
-- Badrum, toalett och VVS
-- Måleri och fasad
+- [Takbyte och takrenovering](https://www.vdlab.se/tjanster/takbyte/)
+- [Kolonistugor och fritidshus](https://www.vdlab.se/tjanster/kolonistugor/)
+- [Altaner och trall](https://www.vdlab.se/tjanster/altaner/)
+- [Trappor och snickeri](https://www.vdlab.se/tjanster/trappor-snickeri/)
+- [Badrum, toalett och VVS](https://www.vdlab.se/tjanster/badrum/)
+- [Måleri och fasad](https://www.vdlab.se/tjanster/maleri/)
 
 ## Område
 Göteborg med omnejd

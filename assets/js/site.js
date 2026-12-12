@@ -67,8 +67,9 @@
     s.addEventListener('keydown',e=>{if(e.key==='Escape'&&s.classList.contains('is-open')){set(false);btn.focus();}});
   });
 
-  /* 5. "Få offert" på tjänstekorten förväljer tjänsten i formuläret */
+  /* 5. Tjänst förvald i formuläret (?tjanst= från tjänstesidorna) */
   const sel=document.getElementById('f-tjanst');
+  const qs=new URLSearchParams(location.search).get('tjanst');if(sel&&qs)sel.value=qs;
   document.querySelectorAll('[data-svc]').forEach(a=>a.addEventListener('click',()=>{if(sel)sel.value=a.dataset.svc;}));
 
   /* 6. Formulär: validering. Skickas till data-endpoint när en mottagare är kopplad. */
@@ -83,8 +84,14 @@
       if(!ok){msg.textContent='Fyll i namn, telefon, en beskrivning och godkänn villkoren.';form.querySelector('[aria-invalid="true"]').focus();return;}
       const ep=form.dataset.endpoint;
       try{
-        if(ep){const r=await fetch(ep,{method:'POST',body:new FormData(form),headers:{Accept:'application/json'}});if(!r.ok)throw 0;}
-        form.reset();msg.textContent='Tack för er förfrågan. Vi hör av oss så snart vi kan. Brådskande? Ring 072-447 47 47.';
+        if(ep){const r=await fetch(ep,{method:'POST',body:new FormData(form),headers:{Accept:'application/json'}});if(!r.ok)throw 0;
+          form.reset();msg.textContent='Tack för er förfrågan. Vi hör av oss så snart vi kan. Brådskande? Ring 072-447 47 47.';}
+        else{
+          /* Ingen mottagare kopplad än: förfrågan skickas som sms till VDL Bygg */
+          const d=new FormData(form),lines=[];
+          for(const [k,v] of d){if(typeof v==='string'&&v.trim()&&k!=='samtycke'&&k!=='consent')lines.push(v.trim());}
+          location.href='sms:+46724474747?&body='+encodeURIComponent('Offertförfrågan via vdlab.se\n'+lines.join('\n'));
+          msg.textContent='Er sms-app öppnas med förfrågan ifylld. Skicka den därifrån, eller ring 072-447 47 47.';}
       }catch{msg.textContent='Något gick fel. Ring oss på 072-447 47 47 så hjälper vi er direkt.';}
     });
   }
