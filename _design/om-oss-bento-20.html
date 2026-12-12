@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>20 förslag: Om oss som bento – VDL Bygg</title>
+<link rel="stylesheet" href="../assets/css/tokens.css?v=18">
+<link rel="stylesheet" href="../assets/css/site.css?v=18">
+<style>
+.dz{padding-block:var(--s-10);border-top:1px solid var(--c-line)}
+.dz--dark{background:var(--c-ink);border-top:0}
+.lbl{display:flex;align-items:center;gap:var(--s-3);margin-bottom:var(--s-7);font-size:var(--fs-xs);font-weight:700;letter-spacing:var(--ls-label);text-transform:uppercase;color:var(--c-muted)}
+.dz--dark .lbl{color:var(--c-on-dark-muted)}
+.lbl b{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--c-ink);color:var(--c-mint);font-size:12px}
+.dz--dark .lbl b{background:var(--c-mint);color:var(--c-ink)}
+.intro{padding:var(--s-9) 0 var(--s-8)}
+.intro h1{font-size:var(--fs-2xl);margin-bottom:var(--s-3)}
+.ar{width:16px;height:16px;flex:none}
+.p{color:var(--c-muted);max-width:52ch}
+.bento{display:grid;gap:var(--s-4)}
+.k{position:relative;border-radius:var(--r-card);overflow:hidden;padding:var(--s-6);display:grid;gap:var(--s-4);min-height:200px}
+.k-t{background:var(--c-white);box-shadow:inset 0 0 0 1px var(--c-line);align-content:space-between}
+.k-t .st{display:grid;gap:var(--s-3);justify-items:start}
+.k-t .h-xl{margin-top:var(--s-1)}
+.dz--dark .k-t{background:rgba(255,255,255,.05);box-shadow:inset 0 0 0 1px var(--c-line-dark)}
+.dz--dark .k-t .h-xl{color:var(--c-white)}.dz--dark .k-t .p{color:var(--c-on-dark-muted)}.dz--dark .eyebrow{color:var(--c-on-dark-muted)}
+.k-i{padding:0;min-height:260px}
+.k-i img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.k-lbl{position:absolute;left:var(--s-5);bottom:var(--s-5);right:var(--s-5);color:#fff;font-size:var(--fs-sm);font-weight:500;text-shadow:none}
+.k-i:has(.k-lbl)::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,rgba(14,38,33,.7))}
+.k-lbl{z-index:1}
+.k-s{background:var(--c-ink);color:var(--c-white);align-content:end;gap:var(--s-2)}
+.k-s b{font-size:var(--fs-2xl);font-weight:700;letter-spacing:-.04em;line-height:1}
+.k-s span{font-size:var(--fs-xs);letter-spacing:var(--ls-label);text-transform:uppercase;font-weight:700;color:var(--c-on-dark-muted)}
+.k-s--l{background:var(--c-white);color:var(--c-ink);box-shadow:inset 0 0 0 1px var(--c-line)}
+.k-s--l span{color:var(--c-muted)}
+.dz--dark .k-s{background:rgba(255,255,255,.05);box-shadow:inset 0 0 0 1px var(--c-line-dark);color:#fff}
+.dz--dark .k-s span{color:var(--c-on-dark-muted)}
+.k-q{background:var(--c-white);box-shadow:inset 0 0 0 1px var(--c-line);align-content:space-between}
+.k-q p{font-size:var(--fs-md);line-height:1.45;letter-spacing:-.01em}
+.k-q--big p{font-size:var(--fs-lg);line-height:1.3;letter-spacing:-.02em}
+.k-q .stars{color:var(--c-ink);letter-spacing:2px}
+.who{font-size:var(--fs-sm);color:var(--c-muted)}
+.k-dark{background:var(--c-ink);color:var(--c-white);box-shadow:none}
+.k-dark .stars{color:var(--c-mint)}.k-dark .who,.k-dark .eyebrow{color:var(--c-on-dark-muted)}
+.dz--dark .k-q:not(.k-dark){background:var(--c-white)}
+.k-m{background:var(--c-ink) url('../assets/img/karta-goteborg-mork-1200.webp') 60% 50%/cover;color:#fff;align-content:space-between;min-height:260px}
+.k-m b{font-size:var(--fs-xl);font-weight:500;letter-spacing:-.03em;line-height:1.1;max-width:14ch}
+.k-lbl--top{position:static;font-size:var(--fs-xs);letter-spacing:var(--ls-label);text-transform:uppercase;font-weight:700;color:var(--c-on-dark-muted)}
+.dz--dark .k-m{box-shadow:inset 0 0 0 1px var(--c-line-dark)}
+.k-l{background:var(--c-white);box-shadow:inset 0 0 0 1px var(--c-line);align-content:start}
+.k-l dl{margin:0;border-top:1px solid var(--c-line)}
+.k-l dl div{display:grid;grid-template-columns:7rem 1fr;gap:var(--s-3);padding:var(--s-3) 0;border-bottom:1px solid var(--c-line)}
+.k-l dt{color:var(--c-muted);font-size:var(--fs-sm)}.k-l dd{margin:0}
+.k-c{background:var(--c-ink);color:#fff;align-content:space-between;justify-items:start}
+.k-c p{font-size:var(--fs-md);line-height:1.35}
+.dz--dark .k-c{background:rgba(255,255,255,.05);box-shadow:inset 0 0 0 1px var(--c-line-dark)}
+.k-p{background:var(--c-ink);color:#fff;align-content:end;gap:var(--s-3)}
+.k-p .eyebrow{color:var(--c-on-dark-muted)}
+.k-p a{white-space:nowrap;font-size:clamp(1.75rem,1.2rem + 1.4vw,2.5rem);font-weight:500;letter-spacing:-.03em;line-height:1;color:var(--c-mint);text-decoration:none}
+.k-p a:hover{text-decoration:underline;text-underline-offset:8px}
+.k-p>span:last-child{color:var(--c-on-dark-muted);font-size:var(--fs-sm)}
+.k-g{background:var(--c-white);box-shadow:inset 0 0 0 1px var(--c-line);align-content:start}
+.k-g>div{display:flex;flex-wrap:wrap;gap:var(--s-2)}
+.k-g a{display:inline-flex;align-items:center;min-height:44px;padding:0 var(--s-4);border-radius:var(--r-pill);box-shadow:inset 0 0 0 1px var(--c-line);font-size:var(--fs-sm);text-decoration:none}
+.k-g a:hover{box-shadow:inset 0 0 0 1px var(--c-ink)}
+@media(min-width:900px){.k{min-height:0}.k-i{min-height:0}}
+@media(min-width:900px){.b1{grid-template-columns:1fr 1fr 1fr 1fr;grid-template-rows:230px 230px 200px;grid-template-areas:"t t i i" "t t i i" "s q q q"}}
+@media(min-width:900px){.b1>.a-t{grid-area:t}}
+@media(min-width:900px){.b1>.a-i{grid-area:i}}
+@media(min-width:900px){.b1>.a-s{grid-area:s}}
+@media(min-width:900px){.b1>.a-q{grid-area:q}}
+@media(min-width:900px){.b2{grid-template-columns:2fr 1fr 1fr;grid-template-rows:340px 210px;grid-template-areas:"i i t" "s q c"}}
+@media(min-width:900px){.b2>.a-i{grid-area:i}}
+@media(min-width:900px){.b2>.a-t{grid-area:t}}
+@media(min-width:900px){.b2>.a-s{grid-area:s}}
+@media(min-width:900px){.b2>.a-q{grid-area:q}}
+@media(min-width:900px){.b2>.a-c{grid-area:c}}
+@media(min-width:900px){.b3{grid-template-columns:1fr 1fr 1fr;grid-template-rows:210px 210px 210px;grid-template-areas:"t i s" "t i q" "l i q"}}
+@media(min-width:900px){.b3>.a-t{grid-area:t}}
+@media(min-width:900px){.b3>.a-i{grid-area:i}}
+@media(min-width:900px){.b3>.a-s{grid-area:s}}
+@media(min-width:900px){.b3>.a-q{grid-area:q}}
+@media(min-width:900px){.b3>.a-l{grid-area:l}}
+@media(min-width:900px){.b4{grid-template-columns:1fr 1fr 1fr;grid-template-rows:220px 220px 200px;grid-template-areas:"m m t" "m m s" "q c c"}}
+@media(min-width:900px){.b4>.a-m{grid-area:m}}
+@media(min-width:900px){.b4>.a-t{grid-area:t}}
+@media(min-width:900px){.b4>.a-s{grid-area:s}}
+@media(min-width:900px){.b4>.a-q{grid-area:q}}
+@media(min-width:900px){.b4>.a-c{grid-area:c}}
+@media(min-width:900px){.b5{grid-template-columns:1fr 1fr 1fr;grid-template-rows:220px 220px 220px;grid-template-areas:"t t i1" "i2 s s" "i2 q q"}}
+@media(min-width:900px){.b5>.a-t{grid-area:t}}
+@media(min-width:900px){.b5>.a-i1{grid-area:i1}}
+@media(min-width:900px){.b5>.a-i2{grid-area:i2}}
+@media(min-width:900px){.b5>.a-s{grid-area:s}}
+@media(min-width:900px){.b5>.a-q{grid-area:q}}
+@media(min-width:900px){.b6{grid-template-columns:1.6fr 1.3fr .8fr 1.3fr;grid-template-rows:360px;grid-template-areas:"t i s q"}}
+@media(min-width:900px){.b6>.a-t{grid-area:t}}
+@media(min-width:900px){.b6>.a-i{grid-area:i}}
+@media(min-width:900px){.b6>.a-s{grid-area:s}}
+@media(min-width:900px){.b6>.a-q{grid-area:q}}
+@media(min-width:900px){.b7{grid-template-columns:1fr 1fr .8fr 1fr;grid-template-rows:200px 200px 200px;grid-template-areas:"t t s1 i" "t t s2 i" "q q s3 i"}}
+@media(min-width:900px){.b7>.a-t{grid-area:t}}
+@media(min-width:900px){.b7>.a-s1{grid-area:s1}}
+@media(min-width:900px){.b7>.a-s2{grid-area:s2}}
+@media(min-width:900px){.b7>.a-s3{grid-area:s3}}
+@media(min-width:900px){.b7>.a-i{grid-area:i}}
+@media(min-width:900px){.b7>.a-q{grid-area:q}}
+@media(min-width:900px){.b8{grid-template-columns:1fr 1fr 1fr;grid-template-rows:230px 200px 220px;grid-template-areas:"f f t" "f f s" "l l c"}}
+@media(min-width:900px){.b8>.a-f{grid-area:f}}
+@media(min-width:900px){.b8>.a-t{grid-area:t}}
+@media(min-width:900px){.b8>.a-s{grid-area:s}}
+@media(min-width:900px){.b8>.a-l{grid-area:l}}
+@media(min-width:900px){.b8>.a-c{grid-area:c}}
+@media(min-width:900px){.b9{grid-template-columns:1fr 1fr 1fr 1fr;grid-template-rows:220px 220px 200px;grid-template-areas:"t t i1 i1" "i2 i3 i1 i1" "s q q c"}}
+@media(min-width:900px){.b9>.a-t{grid-area:t}}
+@media(min-width:900px){.b9>.a-i1{grid-area:i1}}
+@media(min-width:900px){.b9>.a-i2{grid-area:i2}}
+@media(min-width:900px){.b9>.a-i3{grid-area:i3}}
+@media(min-width:900px){.b9>.a-s{grid-area:s}}
+@media(min-width:900px){.b9>.a-q{grid-area:q}}
+@media(min-width:900px){.b9>.a-c{grid-area:c}}
+@media(min-width:900px){.b10{grid-template-columns:1fr 1fr 1fr 1.2fr;grid-template-rows:300px 220px;grid-template-areas:"i i i t" "q q s t"}}
+@media(min-width:900px){.b10>.a-i{grid-area:i}}
+@media(min-width:900px){.b10>.a-t{grid-area:t}}
+@media(min-width:900px){.b10>.a-q{grid-area:q}}
+@media(min-width:900px){.b10>.a-s{grid-area:s}}
+@media(min-width:900px){.b11{grid-template-columns:1fr 1fr 1fr;grid-template-rows:290px 210px 210px;grid-template-areas:"t l l" "i l l" "i s q"}}
+@media(min-width:900px){.b11>.a-t{grid-area:t}}
+@media(min-width:900px){.b11>.a-l{grid-area:l}}
+@media(min-width:900px){.b11>.a-i{grid-area:i}}
+@media(min-width:900px){.b11>.a-s{grid-area:s}}
+@media(min-width:900px){.b11>.a-q{grid-area:q}}
+@media(min-width:900px){.b12{grid-template-columns:1fr 1fr 1fr;grid-template-rows:230px 200px 200px;grid-template-areas:"t t p" "i i p" "i i s"}}
+@media(min-width:900px){.b12>.a-t{grid-area:t}}
+@media(min-width:900px){.b12>.a-p{grid-area:p}}
+@media(min-width:900px){.b12>.a-i{grid-area:i}}
+@media(min-width:900px){.b12>.a-s{grid-area:s}}
+@media(min-width:900px){.b13{grid-template-columns:1fr 1fr 1fr;grid-template-rows:230px 200px 220px;grid-template-areas:"t t i" "g g i" "s q q"}}
+@media(min-width:900px){.b13>.a-t{grid-area:t}}
+@media(min-width:900px){.b13>.a-g{grid-area:g}}
+@media(min-width:900px){.b13>.a-i{grid-area:i}}
+@media(min-width:900px){.b13>.a-s{grid-area:s}}
+@media(min-width:900px){.b13>.a-q{grid-area:q}}
+@media(min-width:900px){.b14{grid-template-columns:1fr 1fr 1fr 1.4fr;grid-template-rows:auto 180px 200px;grid-template-areas:"t t t i" "s1 s2 h i" "q q q i"}}
+@media(min-width:900px){.b14>.a-t{grid-area:t}}
+@media(min-width:900px){.b14>.a-s1{grid-area:s1}}
+@media(min-width:900px){.b14>.a-s2{grid-area:s2}}
+@media(min-width:900px){.b14>.a-h{grid-area:h}}
+@media(min-width:900px){.b14>.a-i{grid-area:i}}
+@media(min-width:900px){.b14>.a-q{grid-area:q}}
+@media(min-width:900px){.b15{grid-template-columns:1fr 1fr 1fr;grid-template-rows:220px 220px 200px;grid-template-areas:"v v i" "v v s" "t t s"}}
+@media(min-width:900px){.b15>.a-v{grid-area:v}}
+@media(min-width:900px){.b15>.a-i{grid-area:i}}
+@media(min-width:900px){.b15>.a-s{grid-area:s}}
+@media(min-width:900px){.b15>.a-t{grid-area:t}}
+@media(min-width:900px){.b16{grid-template-columns:1fr 1.2fr 1fr;grid-template-rows:220px 220px 200px;grid-template-areas:"i1 t i2" "i1 t i2" "s q c"}}
+@media(min-width:900px){.b16>.a-i1{grid-area:i1}}
+@media(min-width:900px){.b16>.a-t{grid-area:t}}
+@media(min-width:900px){.b16>.a-i2{grid-area:i2}}
+@media(min-width:900px){.b16>.a-s{grid-area:s}}
+@media(min-width:900px){.b16>.a-q{grid-area:q}}
+@media(min-width:900px){.b16>.a-c{grid-area:c}}
+@media(min-width:900px){.b17{grid-template-columns:1fr 1fr 1fr 1fr;grid-template-rows:380px 230px;grid-template-areas:"i i i i" "t s q c"}}
+@media(min-width:900px){.b17>.a-i{grid-area:i}}
+@media(min-width:900px){.b17>.a-t{grid-area:t}}
+@media(min-width:900px){.b17>.a-s{grid-area:s}}
+@media(min-width:900px){.b17>.a-q{grid-area:q}}
+@media(min-width:900px){.b17>.a-c{grid-area:c}}
+@media(min-width:900px){.b18{grid-template-columns:1.2fr 1fr;grid-template-rows:260px 200px 240px;grid-template-areas:"t i" "s q" "i2 c"}}
+@media(min-width:900px){.b18>.a-t{grid-area:t}}
+@media(min-width:900px){.b18>.a-i{grid-area:i}}
+@media(min-width:900px){.b18>.a-s{grid-area:s}}
+@media(min-width:900px){.b18>.a-q{grid-area:q}}
+@media(min-width:900px){.b18>.a-i2{grid-area:i2}}
+@media(min-width:900px){.b18>.a-c{grid-area:c}}
+@media(min-width:900px){.b19{grid-template-columns:1fr 1fr 1fr;grid-template-rows:230px 200px 220px;grid-template-areas:"t q1 q2" "s q1 q3" "i i q3"}}
+@media(min-width:900px){.b19>.a-t{grid-area:t}}
+@media(min-width:900px){.b19>.a-q1{grid-area:q1}}
+@media(min-width:900px){.b19>.a-q2{grid-area:q2}}
+@media(min-width:900px){.b19>.a-q3{grid-area:q3}}
+@media(min-width:900px){.b19>.a-s{grid-area:s}}
+@media(min-width:900px){.b19>.a-i{grid-area:i}}
+@media(min-width:900px){.b20{grid-template-columns:1fr 1fr 1fr;grid-template-rows:230px 230px 200px;grid-template-areas:"t t i" "s m i" "q q c"}}
+@media(min-width:900px){.b20>.a-t{grid-area:t}}
+@media(min-width:900px){.b20>.a-i{grid-area:i}}
+@media(min-width:900px){.b20>.a-s{grid-area:s}}
+@media(min-width:900px){.b20>.a-m{grid-area:m}}
+@media(min-width:900px){.b20>.a-q{grid-area:q}}
+@media(min-width:900px){.b20>.a-c{grid-area:c}}
+</style>
+</head>
+<body>
+<main>
+<div class="wrap intro">
+  <span class="eyebrow">Förslag</span>
+  <h1>Nummer 8 i 20 varianter</h1>
+  <p class="p">Samma kakelsystem som förslag 8: vita textrutor, mörka sifferrutor, bilder och omdömen med 20 px hörn. Bara riktiga uppgifter och kundens egna bilder.</p>
+</div>
+<section class="dz"><div class="wrap"><div class="lbl"><b>1</b>Grundformen, tätare</div><div class="bento b1"><div class="a-t k k-t "><div class="st"><span class="eyebrow">Om oss</span><h2 class="h-xl">Ett personligt byggföretag i Göteborg</h2></div><div class="st"><p class="p">VDL Bygg startades 2019 av Ionut Negrean. Vi renoverar småhus, kolonistugor och fritidshus, ofta flera delar i samma projekt.</p></div></div><div class="a-i k k-i"><img src="../assets/img/trall-solfjader-1600.webp" alt="Trädäck med solfjädersmönster" loading="lazy"></div><div class="a-s k k-s"><b>2019</b><span>Grundat</span></div><div class="a-q k k-q"><span class="stars" aria-label="5 av 5">★★★★★</span><p>”De är mycket noggranna och jag känner att man kan lita på att arbetet som de gör är bra.”</p><span class="who">Lena Persson, omdöme på Google</span></div></div></div></section>
+<section class="dz"><div class="wrap"><div class="lbl"><b>2</b>Bilden överst, fakta under</div><div class="bento b2"><div class="a-i k k-i"><img src="../assets/img/altan-entretak-1600.webp" alt="Gul stuga med entrétak och trädäck" loading="lazy"><span class="k-lbl">Trädäck och entrétak vid stuga</span></div><div class="a-t k k-t "><div class="st"><span class="eyebrow">Om oss</span><h2 class="h-xl">Ett personligt byggföretag i Göteborg</h2></div><div class="st"><p class="p">Startat 2019 av Ionut Negrean. Småhus, kolonistugor och fritidshus.</p></div></div><div class="a-s k k-s"><b>5,0</b><span>Betyg på Google</span></div><div class="a-q k k-q"><span class="stars" aria-label="5 av 5">★★★★★</span><p>”Allt har fungerat perfekt från offert till genomförandet.”</p><span class="who">Tony Dahl, omdöme på Google</span></div><div class="a-c k k-c"><p>Ska ni renovera? Berätta vad ni vill göra.</p><a class="pill" href="#kontakt">Få offert <svg class="ar" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div></div></div></section>
+<section class="dz"><div class="wrap"><div class="lbl"><b>3</b>Hög bild i mitten</div><div class="bento b3"><div class="a-t k k-t "><div class="st"><span class="eyebrow">Om oss</span><h2 class="h-xl">Ett personligt byggföretag i Göteborg</h2></div><div class="st"><p class="p">VDL Bygg startades 2019 av Ionut Negrean. Vi renoverar småhus, kolonistugor och fritidshus, ofta flera delar i samma projekt.</p></div></div><div class="a-i k k-i"><img src="../assets/img/trappa-berghall-1600.webp" alt="Trappa och trall mot berghäll" loading="lazy"></div><div class="a-s k k-s"><b>28</b><span>Omdömen på Google</span></div><div class="a-q k k-q"><span class="stars" aria-label="5 av 5">★★★★★</span><p>”De är mycket noggranna och jag känner att man kan lita på att arbetet som de gör är bra.”</p><span class="who">Lena Persson, omdöme på Google</span></div><div class="a-l k k-s k-s--l"><b>2019</b><span>Grundat</span></div></div></div></section>
+<section class="dz"><div class="wrap"><div class="lbl"><b>4</b>Kartan som största ruta</div><div class="bento b4"><div class="a-m k k-m"><span class="k-lbl k-lbl--top">Göteborg med omnejd</span><b>Hemma i Göteborg sedan 2019</b></div><div class="a-t k k-t "><div class="st"><span class="eyebrow">Om oss</span><h2 class="h-xl">Ett personligt byggföretag</h2></div><div class="st"><p class="p">Startat 2019 av Ionut Negrean.</p></div></div><div class="a-s k k-s"><b>5,0</b><span>Betyg på Google</span></div><div class="a-q k k-q"><span class="stars" aria-label="5 av 5">★★★★★</span><p>”Allt har fungerat perfekt från offert till genomförandet.”</p><span class="who">Tony Dahl, omdöme på Google</span></div><div class="a-c k k-c"><p>Ska ni renovera? Berätta vad ni vill göra.</p><a class="pill" href="#kontakt">Få offert <svg class="ar" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div></div></div></section>
+<section class="dz"><div class="wrap"><div class="lbl"><b>5</b>Två bilder i trappsteg</div><div class="bento b5"><div class="a-t k k-t "><div class="st"><span class="eyebrow">Om oss</span><h2 class="h-xl">Ett personligt byggföretag i Göteborg</h2></div><div class="st"><p class="p">VDL Bygg startades 2019 av Ionut Negrean. Vi renoverar småhus, kolonistugor och fritidshus, ofta flera delar i samma projekt.</p></div></div><div class="a-i1 k k-i"><img src="../assets/img/trall-solfjader-1600.webp" alt="Trädäck med solfjädersmönster" loading="lazy"></div><div class="a-i2 k k-i"><img src="../assets/img/trappa-berghall-1600.webp" alt="Trappa och trall mot berghäll" loading="lazy"></div><div class="a-s k k-s"><b>2019</b><span>Grundat i Göteborg</span></div><div class="a-q k k-q"><span class="stars" aria-label="5 av 5">★★★★★</span><p>”De är mycket noggranna och jag känner att man kan lita på att arbetet som de gör är bra.”</p><span class="who">Lena Persson, omdöme på Google</span></div></div></div></section>
+<section class="dz"><div class="wrap"><div class="lbl"><b>6</b>En rad, fyra rutor</div><div class="bento b6"><div class="a-t k k-t "><div class="st"><span class="eyebrow">Om oss</span><h2 class="h-xl">Ett personligt byggföretag i Göteborg</h2></div><div class="st"><p class="p">VDL Bygg startades 2019 av Ionut Negrean. Vi renoverar småhus, kolonistugor och fritidshus, ofta flera delar i samma projekt.</p></div></div><div class="a-i k k-i"><img src="../assets/img/altan-entretak-1600.webp" alt="Gul stuga med entrétak och trädäck" loading="lazy"></div><div class="a-s k k-s"><b>5,0</b><span>Google</span></div><div class="a-q k k-q"><span class="stars" aria-label="5 av 5">★★★★★</span><p>”Allt har fungerat perfekt från offert till genomförandet.”</p><span class="who">Tony Dahl, omdöme på Google</span></div></div></div></section>
+<section class="dz"><div class="wrap"><div class="lbl"><b>7</b>Tre siffror i trappa</div><div class="bento b7"><div class="a-t k k-t "><div class="st"><span class="eyebrow">Om oss</span><h2 class="h-xl">Ett personligt byggföretag i Göteborg</h2></div><div class="st"><p class="p">VDL Bygg startades 2019 av Ionut Negrean. Vi renoverar småhus, kolonistugor och fritidshus, ofta flera delar i samma projekt.</p></div></div><div class="a-s1 k k-s"><b>2019</b><span>Grundat</span></div><div class="a-s2 k k-s"><b>5,0</b><span>Betyg</span></div><div class="a-s3 k k-s"><b>28</b><span>Omdömen</span></div><div class="a-i k k-i"><img src="../assets/img/trappa-berghall-1600.webp" alt="Trappa och trall mot berghäll" loading="lazy"></div><div class="a-q k k-q"><span class="stars" aria-label="5 av 5">★★★★★</span><p>”De är mycket noggranna och jag känner att man kan lita på att arbetet som de gör är bra.”</p><span class="who">Lena Persson, omdöme på Google</span></div></div></div></section>
+<section class="dz"><div class="wrap"><div class="lbl"><b>8</b>Skogen och framtiden</div><div class="bento b8"><div class="a-f k k-i"><img src="../assets/img/hallbarhet-skog-1200.webp" alt="Skog sedd ovanifrån" loading="lazy"><span class="k-lbl">Målet: tak och solceller i samma projekt</span></div><div class="a-t k k-t "><div class="st"><span class="eyebrow">Om oss</span><h2 class="h-xl">Ett personligt byggföretag i Göteborg</h2></div><div class="st"><p class="p">Startat 2019 av Ionut Negrean. Målet är att kunna erbjuda solceller vid takbyten.</p></div></div><div class="a-s k k-s"><b>2019</b><span>Grundat</span></div><div class="a-l k k-t"><span class="eyebrow">Framåt</span><p class="p">Ionut har gått Glava Energy Centers installatörsutbildning för solceller.</p></div><div class="a-c k k-c"><p>Ska ni renovera? Berätta vad ni vill göra.</p><a class="pill" href="#kontakt">Få offert <svg class="ar" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div></div></div></section>
+<section class="dz"><div class="wrap"><div class="lbl"><b>9</b>Mosaik med tre bilder</div><div class="bento b9"><div class="a-t k k-t "><div class="st"><span class="eyebrow">Om oss</span><h2 class="h-xl">Ett personligt byggföretag i Göteborg</h2></div><div class="st"><p class="p">Startat 2019 av Ionut Negrean. Här är tre av våra jobb.</p></div></div><div class="a-i1 k k-i"><img src="../assets/img/altan-entretak-1600.webp" alt="Gul stuga med entrétak och trädäck" loading="lazy"></div><div class="a-i2 k k-i"><img src="../assets/img/trall-solfjader-1600.webp" alt="Trädäck med solfjädersmönster" loading="lazy"></div><div class="a-i3 k k-i"><img src="../assets/img/trappa-berghall-1600.webp" alt="Trappa och trall mot berghäll" loading="lazy"></div><div class="a-s k k-s"><b>5,0</b><span>Google</span></div><div class="a-q k k-q"><span class="stars" aria-label="5 av 5">★★★★★</span><p>”Allt har fungerat perfekt från offert till genomförandet.”</p><span class="who">Tony Dahl, omdöme på Google</span></div><div class="a-c k k-c"><p>Ska ni renovera? Berätta vad ni vill göra.</p><a class="pill" href="#kontakt">Få offert <svg class="ar" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div></div></div></section>
+<section class="dz"><div class="wrap"><div class="lbl"><b>10</b>L-form</div><div class="bento b10"><div class="a-i k k-i"><img src="../assets/img/altan-entretak-1600.webp" alt="Gul stuga med entrétak och trädäck" loading="lazy"><span class="k-lbl">Trädäck och entrétak vid stuga</span></div><div class="a-t k k-t "><div class="st"><span class="eyebrow">Om oss</span><h2 class="h-xl">Ett personligt byggföretag i Göteborg</h2></div><div class="st"><p class="p">VDL Bygg startades 2019 av Ionut Negrean. Vi renoverar småhus, kolonistugor och fritidshus, ofta flera delar i samma projekt.</p><a class="pill" href="#kontakt">Få offert <svg class="ar" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div></div><div class="a-q k k-q"><span class="stars" aria-label="5 av 5">★★★★★</span><p>”De är mycket noggranna och jag känner att man kan lita på att arbetet som de gör är bra.”</p><span class="who">Lena Persson, omdöme på Google</span></div><div class="a-s k k-s"><b>2019</b><span>Grundat</span></div></div></div></section>
+<section class="dz"><div class="wrap"><div class="lbl"><b>11</b>Faktarutan i fokus</div><div class="bento b11"><div class="a-t k k-t "><div class="st"><span class="eyebrow">Om oss</span><h2 class="h-xl">Ett personligt byggföretag i Göteborg</h2></div><div class="st"><p class="p">Startat 2019 av Ionut Negrean.</p></div></div><div class="a-l k k-l"><span class="eyebrow">Bra att veta</span><dl><div><dt>Företag</dt><dd>VDL Bygg AB</dd></div><div><dt>Org.nr</dt><dd>559207-6110</dd></div><div><dt>Grundat</dt><dd>2019</dd></div><div><dt>Vd</dt><dd>Ionut Negrean</dd></div><div><dt>Skatt</dt><dd>F-skatt, inga anmärkningar</dd></div></dl></div><div class="a-i k k-i"><img src="../assets/img/trall-solfjader-1600.webp" alt="Trädäck med solfjädersmönster" loading="lazy"></div><div class="a-s k k-s"><b>5,0</b><span>Google</span></div><div class="a-q k k-q"><span class="stars" aria-label="5 av 5">★★★★★</span><p>”Allt har fungerat perfekt från offert till genomförandet.”</p><span class="who">Tony Dahl, omdöme på Google</span></div></div></div></section>
+<section class="dz"><div class="wrap"><div class="lbl"><b>12</b>Telefonen som hög ruta</div><div class="bento b12"><div class="a-t k k-t "><div class="st"><span class="eyebrow">Om oss</span><h2 class="h-xl">Ett personligt byggföretag i Göteborg</h2></div><div class="st"><p class="p">VDL Bygg startades 2019 av Ionut Negrean. Vi renoverar småhus, kolonistugor och fritidshus, ofta flera delar i samma projekt.</p></div></div><div class="a-p k k-p"><span class="eyebrow">Ring oss</span><a href="tel:+46724474747">072-447 47 47</a><span>Måndag–lördag 07–17:30</span></div><div class="a-i k k-i"><img src="../assets/img/altan-entretak-1600.webp" alt="Gul stuga med entrétak och trädäck" loading="lazy"></div><div class="a-s k k-s k-s--l"><b>5,0</b><span>Betyg på Google</span></div></div></div></section>
+<section class="dz"><div class="wrap"><div class="lbl"><b>13</b>Med tjänsterna</div><div class="bento b13"><div class="a-t k k-t "><div class="st"><span class="eyebrow">Om oss</span><h2 class="h-xl">Ett personligt byggföretag i Göteborg</h2></div><div class="st"><p class="p">VDL Bygg startades 2019 av Ionut Negrean. Vi renoverar småhus, kolonistugor och fritidshus, ofta flera delar i samma projekt.</p></div></div><div class="a-g k k-g"><span class="eyebrow">Det här gör vi</span><div><a href="#">Takbyte</a><a href="#">Kolonistugor</a><a href="#">Altaner och trall</a><a href="#">Trappor och snickeri</a><a href="#">Badrum och VVS</a><a href="#">Måleri och fasad</a></div></div><div class="a-i k k-i"><img src="../assets/img/trappa-berghall-1600.webp" alt="Trappa och trall mot berghäll" loading="lazy"></div><div class="a-s k k-s"><b>2019</b><span>Grundat</span></div><div class="a-q k k-q"><span class="stars" aria-label="5 av 5">★★★★★</span><p>”De är mycket noggranna och jag känner att man kan lita på att arbetet som de gör är bra.”</p><span class="who">Lena Persson, omdöme på Google</span></div></div></div></section>
+<section class="dz"><div class="wrap"><div class="lbl"><b>14</b>Små rutor i rad</div><div class="bento b14"><div class="a-t k k-t "><div class="st"><span class="eyebrow">Om oss</span><h2 class="h-xl">Ett personligt byggföretag i Göteborg</h2></div><div class="st"><p class="p">VDL Bygg startades 2019 av Ionut Negrean. Vi renoverar småhus, kolonistugor och fritidshus, ofta flera delar i samma projekt.</p></div></div><div class="a-s1 k k-s k-s--l"><b>2019</b><span>Grundat</span></div><div class="a-s2 k k-s k-s--l"><b>5,0</b><span>Google</span></div><div class="a-h k k-s k-s--l"><b>07–17:30</b><span>Måndag–lördag</span></div><div class="a-i k k-i"><img src="../assets/img/trall-solfjader-1600.webp" alt="Trädäck med solfjädersmönster" loading="lazy"></div><div class="a-q k k-q"><span class="stars" aria-label="5 av 5">★★★★★</span><p>”Allt har fungerat perfekt från offert till genomförandet.”</p><span class="who">Tony Dahl, omdöme på Google</span></div></div></div></section>
+<section class="dz"><div class="wrap"><div class="lbl"><b>15</b>Vd:ns citat störst</div><div class="bento b15"><div class="a-v k k-q k-dark k-q--big"><span class="eyebrow">Vd har ordet</span><p>”Vi renoverar ofta småhus och fritidshus och målet är att i framtiden kunna erbjuda dessa kunder solcellsmontering i samband med takrenoveringar.”</p><span class="who">Ionut Negrean, vd och grundare</span></div><div class="a-i k k-i"><img src="../assets/img/altan-entretak-1600.webp" alt="Gul stuga med entrétak och trädäck" loading="lazy"></div><div class="a-s k k-s"><b>28</b><span>Omdömen på Google</span></div><div class="a-t k k-t "><div class="st"><span class="eyebrow">Om oss</span><h2 class="h-xl">Grundat 2019</h2></div><div class="st"><p class="p">VDL Bygg AB drivs av Ionut Negrean och renoverar småhus, kolonistugor och fritidshus.</p></div></div></div></div></section>
+<section class="dz"><div class="wrap"><div class="lbl"><b>16</b>Text i mitten</div><div class="bento b16"><div class="a-i1 k k-i"><img src="../assets/img/trappa-berghall-1600.webp" alt="Trappa och trall mot berghäll" loading="lazy"></div><div class="a-t k k-t "><div class="st"><span class="eyebrow">Om oss</span><h2 class="h-xl">Ett personligt byggföretag i Göteborg</h2></div><div class="st"><p class="p">VDL Bygg startades 2019 av Ionut Negrean. Vi renoverar småhus, kolonistugor och fritidshus, ofta flera delar i samma projekt.</p><a class="pill" href="#kontakt">Få offert <svg class="ar" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div></div><div class="a-i2 k k-i"><img src="../assets/img/trall-solfjader-1600.webp" alt="Trädäck med solfjädersmönster" loading="lazy"></div><div class="a-s k k-s"><b>5,0</b><span>Google</span></div><div class="a-q k k-q"><span class="stars" aria-label="5 av 5">★★★★★</span><p>”Allt har fungerat perfekt från offert till genomförandet.”</p><span class="who">Tony Dahl, omdöme på Google</span></div><div class="a-c k k-s k-s--l"><b>2019</b><span>Grundat</span></div></div></div></section>
+<section class="dz"><div class="wrap"><div class="lbl"><b>17</b>Bred bild över fyra rutor</div><div class="bento b17"><div class="a-i k k-i"><img src="../assets/img/altan-entretak-1600.webp" alt="Gul stuga med entrétak och trädäck" loading="lazy"><span class="k-lbl">Trädäck, entrétak och insynsskydd vid stuga</span></div><div class="a-t k k-t "><div class="st"><span class="eyebrow">Om oss</span><h2 class="h-xl">Byggare sedan 2019</h2></div><div class="st"><p class="p">Ionut Negrean, vd.</p></div></div><div class="a-s k k-s"><b>5,0</b><span>Google</span></div><div class="a-q k k-q"><span class="stars" aria-label="5 av 5">★★★★★</span><p>”Allt har fungerat perfekt från offert till genomförandet.”</p><span class="who">Tony Dahl, omdöme på Google</span></div><div class="a-c k k-c"><p>Ska ni renovera? Berätta vad ni vill göra.</p><a class="pill" href="#kontakt">Få offert <svg class="ar" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div></div></div></section>
+<section class="dz"><div class="wrap"><div class="lbl"><b>18</b>Två spalter</div><div class="bento b18"><div class="a-t k k-t "><div class="st"><span class="eyebrow">Om oss</span><h2 class="h-xl">Ett personligt byggföretag i Göteborg</h2></div><div class="st"><p class="p">VDL Bygg startades 2019 av Ionut Negrean. Vi renoverar småhus, kolonistugor och fritidshus, ofta flera delar i samma projekt.</p></div></div><div class="a-i k k-i"><img src="../assets/img/trall-solfjader-1600.webp" alt="Trädäck med solfjädersmönster" loading="lazy"></div><div class="a-s k k-s"><b>2019</b><span>Grundat i Göteborg</span></div><div class="a-q k k-q"><span class="stars" aria-label="5 av 5">★★★★★</span><p>”Allt har fungerat perfekt från offert till genomförandet.”</p><span class="who">Tony Dahl, omdöme på Google</span></div><div class="a-i2 k k-i"><img src="../assets/img/trappa-berghall-1600.webp" alt="Trappa och trall mot berghäll" loading="lazy"></div><div class="a-c k k-c"><p>Ska ni renovera? Berätta vad ni vill göra.</p><a class="pill" href="#kontakt">Få offert <svg class="ar" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div></div></div></section>
+<section class="dz"><div class="wrap"><div class="lbl"><b>19</b>Omdömen som rutnät</div><div class="bento b19"><div class="a-t k k-t "><div class="st"><span class="eyebrow">Om oss</span><h2 class="h-xl">Ett personligt byggföretag i Göteborg</h2></div><div class="st"><p class="p">Startat 2019 av Ionut Negrean. Kunderna har gett oss 5,0 i betyg på Google.</p></div></div><div class="a-q1 k k-q k-dark"><span class="stars" aria-label="5 av 5">★★★★★</span><p>”VDL har gjort ett fantastiskt arbete med hela min kolonistuga. Bytte av hela taket, veranda, trappor, bytte av trall. Bytte av varmvattenberedare. Bytte av kvarnen till toaletten. Medarbetarna var alltid tillmötesgående och priset var okej.”</p><span class="who">Anna Fors, omdöme på Google</span></div><div class="a-q2 k k-q"><span class="stars" aria-label="5 av 5">★★★★★</span><p>”De är mycket noggranna och jag känner att man kan lita på att arbetet som de gör är bra.”</p><span class="who">Lena Persson, omdöme på Google</span></div><div class="a-q3 k k-q"><span class="stars" aria-label="5 av 5">★★★★★</span><p>”Allt har fungerat perfekt från offert till genomförandet. Tider, material m.m. som vi resonerade om och bestämde har fungerat på bästa sätt.”</p><span class="who">Tony Dahl, omdöme på Google</span></div><div class="a-s k k-s"><b>28</b><span>Omdömen</span></div><div class="a-i k k-i"><img src="../assets/img/altan-entretak-1600.webp" alt="Gul stuga med entrétak och trädäck" loading="lazy"></div></div></div></section>
+<section class="dz dz--dark"><div class="wrap"><div class="lbl"><b>20</b>Mörk sektion</div><div class="bento b20"><div class="a-t k k-t "><div class="st"><span class="eyebrow">Om oss</span><h2 class="h-xl">Ett personligt byggföretag i Göteborg</h2></div><div class="st"><p class="p">VDL Bygg startades 2019 av Ionut Negrean. Vi renoverar småhus, kolonistugor och fritidshus, ofta flera delar i samma projekt.</p></div></div><div class="a-i k k-i"><img src="../assets/img/trappa-berghall-1600.webp" alt="Trappa och trall mot berghäll" loading="lazy"></div><div class="a-s k k-s k-s--l"><b>5,0</b><span>Betyg på Google</span></div><div class="a-m k k-m"><span class="k-lbl k-lbl--top">Göteborg med omnejd</span><b>Hemma i Göteborg sedan 2019</b></div><div class="a-q k k-q"><span class="stars" aria-label="5 av 5">★★★★★</span><p>”De är mycket noggranna och jag känner att man kan lita på att arbetet som de gör är bra.”</p><span class="who">Lena Persson, omdöme på Google</span></div><div class="a-c k k-c"><p>Ska ni renovera? Berätta vad ni vill göra.</p><a class="pill" href="#kontakt">Få offert <svg class="ar" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div></div></div></section>
+</main>
+</body>
+</html>
