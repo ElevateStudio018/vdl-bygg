@@ -73,15 +73,22 @@ ul,ol{margin:0;padding:0;list-style:none}
 .hero__cta{display:flex;align-items:center;gap:var(--s-1);margin-top:var(--s-3)}
 
 /* ---------- Kartband ---------- */
-.mapband{background:var(--c-white);padding-block:var(--s-10)}
+.mapband{padding-block:var(--s-10)}
 .sec-head{display:grid;gap:var(--s-4);margin-bottom:var(--s-7)}
 .sec-head .h-xl{margin-top:var(--s-2)}
 .sec-head .muted{max-width:52ch}
 @media (min-width:900px){.sec-head{grid-template-columns:1.1fr 1fr;align-items:end;gap:var(--s-8)}}
-.mapcard{display:grid;gap:var(--s-7);padding:var(--s-8) var(--s-5) var(--s-6);border-radius:var(--r-card);background:var(--c-mint-soft) url('../img/karta-goteborg-1200.webp') 62% 50%/cover no-repeat}
+.mapcard{display:grid;gap:var(--s-7);padding:var(--s-8) var(--s-5) var(--s-6);border-radius:var(--r-card);background:var(--c-forest) url('../img/karta-goteborg-mork-1200.webp') 62% 50%/cover no-repeat;color:var(--c-on-dark)}
 @media (min-width:768px){.mapcard{padding:var(--s-8) var(--s-7) var(--s-7)}}
-@media (min-width:1200px){.mapcard{background-image:url('../img/karta-goteborg-2000.webp')}}
-.mapcard__foot{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:var(--s-5);padding-top:var(--s-6);border-top:1px solid rgba(14,38,33,.14)}
+@media (min-width:1200px){.mapcard{background-image:url('../img/karta-goteborg-mork-2000.webp')}}
+.mapcard__foot{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:var(--s-5);padding-top:var(--s-6);border-top:1px solid var(--c-line-dark)}
+.mapcard__q{max-width:40ch;font-size:var(--fs-md);line-height:1.4;color:var(--c-white)}
+.mapcard__cta{display:flex;flex-wrap:wrap;gap:var(--s-3)}
+.pill--ghost{background:transparent;color:var(--c-white);box-shadow:inset 0 0 0 1px rgba(255,255,255,.4)}
+.pill--ghost:hover{background:var(--c-white);color:var(--c-ink)}
+.mapcard .stat dd{color:var(--c-white)}
+.mapcard .stat dt{color:var(--c-mint)}
+.mapcard .stat + .stat::before{background:rgba(255,255,255,.18)}
 .stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));row-gap:var(--s-6);margin:0;width:100%}
 .stat{display:grid;gap:var(--s-2);padding-inline:var(--s-5);position:relative}
 .stat:nth-child(odd){padding-left:0}
@@ -91,12 +98,6 @@ ul,ol{margin:0;padding:0;list-style:none}
 .stat dd{margin:0;font-size:clamp(3rem,2rem + 3.6vw,5.5rem);font-weight:var(--fw-bold);letter-spacing:-.05em;line-height:1;font-variant-numeric:tabular-nums;color:var(--c-ink)}
 .stat dt{font-size:var(--fs-xs);font-weight:var(--fw-bold);letter-spacing:var(--ls-label);text-transform:uppercase;color:var(--c-green)}
 @media (min-width:768px){.stats{grid-template-columns:repeat(4,minmax(0,1fr))}.stat:nth-child(3)::before{display:block}}
-.gproof{display:inline-flex;align-items:center;gap:var(--s-4);font-size:var(--fs-sm);color:var(--c-ink)}
-.gproof__faces{display:flex}
-.gproof__faces img{width:34px;height:34px;border-radius:50%;border:2px solid var(--c-mint-soft);object-fit:cover}
-.gproof__faces img + img{margin-left:-12px}
-.gproof__txt{display:grid;text-align:left;line-height:1.35;padding-left:var(--s-4);border-left:1px solid rgba(14,38,33,.2)}
-.gproof__txt .stars{font-size:var(--fs-sm)}
 
 /* ---------- Tjänster: sneda paneler ---------- */
 .services{padding-block:var(--s-10)}

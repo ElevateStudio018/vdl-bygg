@@ -17,7 +17,7 @@
 
   /* 2. Inträde */
   if(!RM&&'IntersectionObserver' in window){
-    const els=[...document.querySelectorAll('main h2, .stat, .sgrid li, .mapcard__foot, .pfig, .form, .gproof, .about__txt, .about__media, .faq__box')]
+    const els=[...document.querySelectorAll('main h2, .stat, .sgrid li, .mapcard__foot, .pfig, .form, .about__txt, .about__media, .faq__box')]
       .filter(el=>el.getBoundingClientRect().top>innerHeight*.9);
     els.forEach(el=>{el.classList.add('fx');const sib=[...el.parentElement.children].filter(c=>c.classList.contains('fx'));
       el.style.setProperty('--d',Math.min(sib.indexOf(el),5)*80+'ms');});
