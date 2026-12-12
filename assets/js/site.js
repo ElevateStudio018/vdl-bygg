@@ -59,14 +59,6 @@
     setOpen();
   });
 
-  /* 4b. Hållbarhet: Läs mer öppnar en panel på bilden */
-  document.querySelectorAll('[data-green]').forEach(s=>{
-    const btn=s.querySelector('.green__more'),lbl=btn.querySelector('.green__lbl');
-    const set=o=>{s.classList.toggle('is-open',o);btn.setAttribute('aria-expanded',String(o));lbl.textContent=o?'Stäng':'Läs mer';};
-    btn.addEventListener('click',()=>set(!s.classList.contains('is-open')));
-    s.addEventListener('keydown',e=>{if(e.key==='Escape'&&s.classList.contains('is-open')){set(false);btn.focus();}});
-  });
-
   /* 5. Tjänst förvald i formuläret (?tjanst= från tjänstesidorna) */
   const sel=document.getElementById('f-tjanst');
   const qs=new URLSearchParams(location.search).get('tjanst');if(sel&&qs)sel.value=qs;
