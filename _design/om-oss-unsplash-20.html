@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>20 förslag med stödbilder: Om oss – VDL Bygg</title>
+<link rel="stylesheet" href="../assets/css/tokens.css?v=18">
+<link rel="stylesheet" href="../assets/css/site.css?v=18">
+<style>
+body{overflow-x:hidden}
+.dz{padding-block:var(--s-10);border-top:1px solid var(--c-line);overflow:hidden;position:relative}
+.dark{background:var(--c-ink);color:var(--c-on-dark);border-top:0}
+.bleed{padding-block:0}
+.lbl{display:flex;align-items:center;gap:var(--s-3);margin-bottom:var(--s-7);font-size:var(--fs-xs);font-weight:700;letter-spacing:var(--ls-label);text-transform:uppercase;color:var(--c-muted);position:relative;z-index:5}
+.dark .lbl,.onimg .lbl{color:var(--c-on-dark-muted)}
+.lbl b{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--c-ink);color:var(--c-mint);font-size:12px}
+.dark .lbl b,.onimg .lbl b{background:var(--c-mint);color:var(--c-ink)}
+.intro{padding:var(--s-9) 0 var(--s-8)}
+.intro h1{font-size:var(--fs-2xl);margin-bottom:var(--s-3)}
+.p{color:var(--c-muted);max-width:48ch}
+.dark .p,.onimg .p{color:var(--c-on-dark-muted)}
+.dark .eyebrow,.onimg .eyebrow{color:var(--c-on-dark-muted)}
+.t{background:var(--c-white);box-shadow:inset 0 0 0 1px var(--c-line);border-radius:var(--r-card);padding:var(--s-6);display:grid;gap:var(--s-3);align-content:start}
+.d{background:var(--c-ink);color:#fff;border-radius:var(--r-card);padding:var(--s-6);display:grid;gap:var(--s-2);align-content:end}
+.lab{font-size:var(--fs-xs);letter-spacing:var(--ls-label);text-transform:uppercase;font-weight:700;color:var(--c-on-dark-muted)}
+.ph{position:relative;border-radius:var(--r-img);overflow:hidden;min-height:240px;margin:0;background:#cfd3cc}
+.ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.sb{position:absolute;right:10px;bottom:10px;z-index:2;font-size:11px;font-weight:600;padding:4px 8px;border-radius:999px;background:rgba(14,38,33,.72);color:#E6F1EA}
+.big{font-weight:700;letter-spacing:-.06em;line-height:.85}
+.who{font-size:var(--fs-sm);color:var(--c-muted)}
+.d .who,.dark .who{color:var(--c-on-dark-muted)}
+.qt{font-size:var(--fs-md);line-height:1.4;letter-spacing:-.01em}
+.stars{letter-spacing:2px;color:var(--c-ink)}
+.d .stars,.dark .stars{color:var(--c-mint)}
+.dark .t,.onimg .t,.onimg .card{color:var(--c-ink)}.dark .t .p,.onimg .t .p,.dark .t .eyebrow,.onimg .t .eyebrow,.onimg .card .eyebrow{color:var(--c-muted)}
+.row{display:flex;flex-wrap:wrap;gap:var(--s-3);align-items:center}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+/* 1 Helbild med jättetext */
+.u1{position:relative;min-height:92vh;display:grid;align-content:end;color:#fff}
+.u1>.ph{position:absolute;inset:0;border-radius:0}
+.u1>.ph::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(14,38,33,.15) 30%,rgba(14,38,33,.88))}
+.u1 .wrap{position:relative;z-index:3;padding-block:var(--s-10) var(--s-8)}
+.u1 .lbl{position:absolute;top:var(--s-8)}
+.u1 .big{font-size:clamp(5rem,2rem + 14vw,17rem);margin-bottom:var(--s-6)}
+.u1 .bar{display:grid;gap:var(--s-5);border-top:1px solid rgba(189,232,196,.35);padding-top:var(--s-5)}
+@media(min-width:900px){.u1 .bar{grid-template-columns:2fr 1fr 1fr 1fr;align-items:end}}
+.u1 .bar b{font-size:var(--fs-xl);display:block}
+
+/* 2 Klistrad bild, text som rullar */
+.u2{display:grid;gap:var(--s-6)}
+@media(min-width:900px){.u2{grid-template-columns:1fr 1fr;gap:var(--s-9)}.u2 .stick{position:sticky;top:40px;height:calc(100vh - 80px)}}
+.u2 .stick .ph{height:100%;min-height:420px}
+.u2 .col{display:grid;gap:var(--s-9);padding-block:var(--s-6)}
+.u2 .col h3{font-size:var(--fs-2xl);letter-spacing:-.04em;line-height:1;margin:var(--s-2) 0 var(--s-4)}
+.u2 .col .n{font-size:var(--fs-xs);font-weight:700;letter-spacing:var(--ls-label);color:var(--c-muted)}
+
+/* 3 Mosaik med textruta i mitten */
+.u3{display:grid;gap:var(--s-3);grid-template-columns:1fr 1fr}
+.u3 .ph{min-height:200px}
+.u3 .mid{grid-column:1/-1}
+@media(min-width:900px){.u3{grid-template-columns:repeat(4,1fr);grid-template-rows:repeat(3,230px)}
+.u3 .mid{grid-column:2/4;grid-row:2;align-content:center}
+.u3 .a{grid-row:1/3}.u3 .h{grid-column:4;grid-row:2/4}.u3 .w{grid-column:2/4}}
+
+/* 4 Bild i ordet */
+.u4 .word{font-size:clamp(6rem,1rem + 24vw,24rem);font-weight:700;letter-spacing:-.07em;line-height:1;padding-bottom:.08em;background:url('https://images.unsplash.com/photo-1587582423116-ec07293f0395?auto=format&fit=crop&w=2000&q=70') 50% 30%/cover;-webkit-background-clip:text;background-clip:text;color:transparent;margin:0 0 var(--s-7) -.06em;white-space:nowrap}
+.u4 .g{display:grid;gap:var(--s-5)}
+@media(min-width:900px){.u4 .g{grid-template-columns:1.4fr 1fr 1fr}}
+
+/* 5 Före och efter */
+.u5{display:grid;gap:var(--s-6)}
+@media(min-width:900px){.u5{grid-template-columns:1fr 1.6fr;align-items:center}}
+.ba{position:relative;aspect-ratio:4/3;border-radius:var(--r-img);overflow:hidden;--x:50%}
+.ba img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.ba .after{clip-path:inset(0 0 0 var(--x))}
+.ba .line{position:absolute;top:0;bottom:0;left:var(--x);width:2px;background:var(--c-mint);z-index:2}
+.ba .line::after{content:"↔";position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:44px;height:44px;border-radius:50%;background:var(--c-mint);color:var(--c-ink);display:grid;place-items:center;font-weight:700}
+.ba input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;z-index:3}
+.ba .tag{position:absolute;top:12px;z-index:2;font-size:11px;font-weight:700;letter-spacing:var(--ls-label);text-transform:uppercase;padding:5px 10px;border-radius:999px;background:var(--c-white);color:var(--c-ink)}
+.ba .tl{left:12px}.ba .tr{right:12px}
+
+/* 6 Filmremsa */
+.u6 .strip{display:grid;grid-auto-flow:column;grid-auto-columns:min(70vw,340px);gap:var(--s-3);overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:var(--s-4)}
+.u6 .fr{scroll-snap-align:start;display:grid;gap:var(--s-3)}
+.u6 .fr .ph{height:460px}
+.u6 .fr b{font-size:var(--fs-md)}
+.u6 .fr span{font-size:var(--fs-sm);color:var(--c-on-dark-muted)}
+
+/* 7 Utspridda foton */
+.u7{position:relative;display:grid;gap:var(--s-5)}
+@media(min-width:1024px){.u7{display:block;height:780px}
+.u7>*{position:absolute}
+.u7 .p1{left:0;top:30px;width:30%;height:380px;transform:rotate(-5deg)}
+.u7 .p2{left:24%;top:300px;width:26%;height:330px;transform:rotate(4deg);z-index:2}
+.u7 .p3{right:4%;top:0;width:30%;height:360px;transform:rotate(6deg)}
+.u7 .p4{right:0;top:390px;width:24%;height:300px;transform:rotate(-3deg)}
+.u7 .tx{left:52%;top:330px;width:26%;transform:rotate(-1deg);z-index:3}
+.u7 .ph{box-shadow:0 30px 70px -30px rgba(0,0,0,.7);border:8px solid #fff}}
+
+/* 8 Rund bild och text som följer formen */
+.u8 .disc{float:right;width:min(560px,90vw);aspect-ratio:1;shape-outside:circle(50%);border-radius:50%;margin:0 0 var(--s-6) var(--s-7);position:relative;overflow:hidden}
+.u8 .disc img{width:100%;height:100%;object-fit:cover}
+.u8 .disc .sb{right:50%;transform:translateX(50%);bottom:24px}
+.u8 h2{font-size:clamp(3rem,1.5rem + 5vw,6.5rem);letter-spacing:-.05em;line-height:.92;margin-bottom:var(--s-6)}
+.u8 .lede{font-size:var(--fs-md);line-height:1.55;max-width:none;color:var(--c-ink)}
+.u8::after{content:"";display:block;clear:both}
+@media(max-width:700px){.u8 .disc{float:none;margin:0 auto var(--s-6)}}
+
+/* 9 Duoton */
+.u9{position:relative;min-height:88vh;display:grid;align-items:center}
+.u9 .bgimg{position:absolute;inset:0;background:var(--c-mint)}
+.u9 .bgimg img{width:100%;height:100%;object-fit:cover;filter:grayscale(1) contrast(1.15);mix-blend-mode:multiply;opacity:.4}
+.u9 .lbl{color:var(--c-ink)}
+
+.u9 .wrap{position:relative;z-index:2}
+.u9 h2{font-size:clamp(3rem,1rem + 8vw,10rem);letter-spacing:-.06em;line-height:.88;color:var(--c-ink);max-width:12ch;margin-bottom:var(--s-7)}
+.u9 .sb{position:absolute}
+.u9 .t{max-width:460px}.t .pill{justify-self:start}
+
+/* 10 En bild i fyra fönster */
+.u10{display:grid;gap:var(--s-3)}
+@media(min-width:900px){.u10{grid-template-columns:1fr 1fr 1fr;grid-template-rows:300px 300px}}
+.u10 .win{border-radius:var(--r-img);min-height:200px;background:url('https://images.unsplash.com/photo-1632759145351-1d592919f522?auto=format&fit=crop&w=2200&q=70') fixed 50% 40%/cover}
+@media(max-width:899px){.u10 .win{background-attachment:scroll}}
+.u10 .t{align-content:space-between}
+@media(min-width:900px){.u10 .w1{grid-row:1/3}.u10 .t{grid-column:2/4;grid-row:1}}
+
+/* 11 Bilden växer när man rullar */
+.u11 .grow{border-radius:var(--r-img);overflow:hidden;margin-inline:auto;width:100%}
+@supports (animation-timeline:view()){
+.u11 .grow{animation:grow linear both;animation-timeline:view();animation-range:entry 0% cover 45%}
+@keyframes grow{from{width:46%;border-radius:200px}to{width:100%;border-radius:var(--r-img)}}}
+.u11 .grow .ph{height:70vh;min-height:420px;border-radius:0}
+.u11 .h{text-align:center;max-width:22ch;margin:0 auto var(--s-8);font-size:clamp(2.5rem,1rem + 5vw,6rem);letter-spacing:-.05em;line-height:.95}
+.u11 .under{display:grid;gap:var(--s-5);margin-top:var(--s-7)}
+@media(min-width:900px){.u11 .under{grid-template-columns:repeat(3,1fr)}}
+
+/* 12 Lista där bilden följer raden */
+.u12 .list{border-top:1px solid var(--c-line)}
+.u12 a{display:grid;grid-template-columns:60px 1fr auto;align-items:center;gap:var(--s-5);padding:var(--s-5) 0;border-bottom:1px solid var(--c-line);color:inherit;text-decoration:none;position:relative}
+.u12 a b{font-size:clamp(1.75rem,1rem + 3vw,4rem);letter-spacing:-.04em;line-height:1}
+.u12 a .i{font-size:var(--fs-xs);font-weight:700;color:var(--c-muted)}
+.u12 a .ph{position:absolute;right:120px;top:50%;width:300px;height:200px;min-height:0;transform:translateY(-50%) rotate(-4deg) scale(.8);opacity:0;transition:.35s;pointer-events:none;z-index:4}
+.u12 a:hover .ph,.u12 a:focus-visible .ph,.u12 a.on .ph{opacity:1;transform:translateY(-50%) rotate(-4deg) scale(1)}
+.u12 a:hover b{color:var(--c-forest)}
+@media(max-width:700px){.u12 a .ph{display:none}}
+
+/* 13 Tidningsuppslag */
+.u13{display:grid;gap:var(--s-7)}
+@media(min-width:900px){.u13{grid-template-columns:1.2fr 1fr;gap:var(--s-9)}}
+.u13 .ph{min-height:720px}
+.u13 .cols{columns:2 220px;column-gap:var(--s-7);font-size:var(--fs-base);line-height:1.65}
+.u13 .cols p{margin-bottom:var(--s-4)}
+.u13 .cols p:first-child::first-letter{float:left;font-size:5.2em;line-height:.8;font-weight:700;margin:.06em .08em 0 0;color:var(--c-forest)}
+.u13 h2{font-size:clamp(3rem,1.5rem + 4vw,5.5rem);letter-spacing:-.05em;line-height:.9;margin:var(--s-4) 0 var(--s-6)}
+.u13 .pull{border-top:2px solid var(--c-ink);border-bottom:1px solid var(--c-line);padding:var(--s-5) 0;margin-top:var(--s-6);font-size:var(--fs-lg,1.5rem);letter-spacing:-.02em;line-height:1.3}
+
+/* 14 Arbetsgång i bilder */
+.u14 .steps{display:grid;gap:var(--s-4);counter-reset:s}
+@media(min-width:900px){.u14 .steps{grid-template-columns:repeat(4,1fr)}.u14 .steps>:nth-child(even){margin-top:var(--s-9)}}
+.u14 .st{display:grid;gap:var(--s-3)}
+.u14 .st .ph{height:380px}
+.u14 .st b{font-size:var(--fs-md)}
+.u14 .st b::before{counter-increment:s;content:"0" counter(s) "  ";color:var(--c-muted);font-size:var(--fs-xs)}
+
+/* 15 Snett bildband */
+.u15{padding-block:var(--s-10) var(--s-11,10rem)}
+.u15 .tilt{transform:rotate(-6deg);margin:var(--s-9) -10vw 0;display:grid;gap:var(--s-3)}
+.u15 .lane{display:flex;gap:var(--s-3);width:max-content;animation:lane 60s linear infinite}
+.u15 .lane.r{animation-direction:reverse}
+.u15 .lane .ph{width:340px;height:230px;min-height:0;flex:none}
+@keyframes lane{to{transform:translateX(-50%)}}
+.u15 .top{display:grid;gap:var(--s-5)}
+@media(min-width:900px){.u15 .top{grid-template-columns:1.2fr 1fr;align-items:end}}
+.u15 h2{font-size:clamp(3rem,1.5rem + 5vw,7rem);letter-spacing:-.05em;line-height:1}
+
+/* 16 Valv */
+.u16{display:grid;gap:var(--s-4);align-items:end}
+@media(min-width:900px){.u16{grid-template-columns:repeat(4,1fr)}}
+.u16 .arch{border-radius:999px 999px var(--r-img) var(--r-img)}
+.u16 .a1{height:420px}.u16 .a2{height:560px}.u16 .a3{height:480px}
+.u16 .t{height:100%;align-content:end}
+.u16 .t h2{font-size:var(--fs-2xl);letter-spacing:-.04em;line-height:1}
+
+/* 17 Betyget med bild i siffrorna */
+.u17{display:grid;gap:var(--s-6);align-items:end}
+@media(min-width:900px){.u17{grid-template-columns:1.6fr 1fr}}
+.u17 .num{font-size:clamp(10rem,4rem + 26vw,30rem);font-weight:700;letter-spacing:-.08em;line-height:.78;background:url('https://images.unsplash.com/photo-1576941089067-2de3c901e126?auto=format&fit=crop&w=2000&q=70') 50% 45%/cover;-webkit-background-clip:text;background-clip:text;color:transparent}
+.u17 .side{display:grid;gap:var(--s-4)}
+
+/* 18 Vykort */
+.u18 .card{display:grid;background:var(--c-white);border-radius:var(--r-card);overflow:hidden;box-shadow:0 40px 80px -40px rgba(14,38,33,.45),inset 0 0 0 1px var(--c-line);transform:rotate(-1.5deg);max-width:1100px;margin-inline:auto}
+@media(min-width:900px){.u18 .card{grid-template-columns:1.25fr 1fr}}
+.u18 .card .ph{border-radius:0;min-height:520px}
+.u18 .back{padding:var(--s-8) var(--s-7);display:grid;gap:var(--s-5);align-content:space-between;background:repeating-linear-gradient(0deg,transparent 0 39px,var(--c-line) 39px 40px)}
+.u18 .stamp{justify-self:end;width:110px;height:130px;border:2px dashed var(--c-ink);border-radius:8px;display:grid;place-items:center;text-align:center;font-weight:700;font-size:var(--fs-xs);letter-spacing:var(--ls-label);text-transform:uppercase;background:var(--c-mint);transform:rotate(4deg)}
+.u18 .stamp b{display:block;font-size:2rem;letter-spacing:-.04em}
+
+/* 19 Svartvitt som får färg */
+.u19{display:grid;gap:var(--s-3);grid-template-columns:1fr 1fr}
+@media(min-width:900px){.u19{grid-template-columns:repeat(3,1fr);grid-auto-rows:320px}.u19 .wide{grid-column:span 2}}
+.u19 a{position:relative;border-radius:var(--r-img);overflow:hidden;min-height:220px;color:#fff;text-decoration:none;display:grid;align-content:end;padding:var(--s-5)}
+.u19 a img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:grayscale(1) brightness(.75);transition:.5s;transform:scale(1.04)}
+.u19 a:hover img,.u19 a:focus-visible img{filter:none;transform:scale(1)}
+.u19 a b{position:relative;font-size:var(--fs-md);z-index:2}
+.u19 a .sb{top:10px;bottom:auto}
+.u19 .t{grid-column:1/-1}
+@media(min-width:900px){.u19 .t{grid-column:auto}}
+
+/* 20 Helbild med kort som hänger över kanten */
+.u20 .hero{position:relative;height:78vh;min-height:520px}
+.u20 .hero .ph{position:absolute;inset:0;border-radius:0}
+.u20 .card{position:relative;z-index:3;margin-top:-220px;display:grid;gap:var(--s-5);background:var(--c-white);border-radius:var(--r-card);padding:var(--s-8);box-shadow:0 40px 80px -40px rgba(14,38,33,.5)}
+@media(min-width:900px){.u20 .card{grid-template-columns:1.3fr 1fr;width:min(1000px,100%)}}
+.u20 .card h2{font-size:clamp(2.5rem,1.5rem + 3.5vw,5rem);letter-spacing:-.05em;line-height:.92}
+.u20 .lblw{position:absolute;top:var(--s-8);left:0;right:0;z-index:3}
+.foot{padding-block:var(--s-9);border-top:1px solid var(--c-line);font-size:var(--fs-sm);color:var(--c-muted)}
+</style>
+</head>
+<body>
+<main>
+<div class="wrap intro">
+  <span class="eyebrow">Förslag, runda 4</span>
+  <h1>Om oss, med stödbilder</h1>
+  <p class="p">Samma 20 grepp i sajtens stil, men byggda kring stora foton. Bilderna är stödbilder från Unsplash och visar hur sektionen kan se ut när det finns fler bilder från egna jobb. Texterna är bara riktiga uppgifter om VDL Bygg.</p>
+</div>
+
+<!-- 1 -->
+<section class="dz bleed onimg"><div class="u1">
+  <figure class="ph "><img src="https://images.unsplash.com/photo-1513467535987-fd81bc7d62f8?auto=format&fit=crop&w=2400&q=70" alt="Cirkelsåg som kapar regel" loading=lazy><figcaption class="sb">Stödbild, Unsplash</figcaption></figure>
+  <div class="wrap">
+    <div class="lbl"><b>1</b>Helbild med jättetext</div>
+    <span class="eyebrow">Om oss</span>
+    <h2 class="big">Sedan 2019</h2>
+    <div class="bar">
+      <p class="p">VDL Bygg är ett personligt byggföretag i Göteborg. Ionut Negrean startade firman 2019.</p>
+      <div><b>5,0</b><span class="lab">Betyg på Google</span></div>
+      <div><b>28</b><span class="lab">Omdömen</span></div>
+      <div><b>F-skatt</b><span class="lab">Godkänd</span></div>
+    </div>
+  </div>
+</div></section>
+
+<!-- 2 -->
+<section class="dz"><div class="wrap">
+  <div class="lbl"><b>2</b>Bilden står still, texten rullar</div>
+  <div class="u2">
+    <div class="stick"><figure class="ph "><img src="https://images.unsplash.com/photo-1587582423116-ec07293f0395?auto=format&fit=crop&w=1600&q=70" alt="Stomme i trä mot blå himmel" loading=lazy><figcaption class="sb">Stödbild, Unsplash</figcaption></figure></div>
+    <div class="col">
+      <div><span class="n">01</span><h3>Ett personligt byggföretag</h3><p class="p">Ionut Negrean startade VDL Bygg i Göteborg 2019. Vi tar hand om hela jobbet, från offert till färdigt.</p></div>
+      <div><span class="n">02</span><h3>Från tak till trall</h3><p class="p">Takbyten, kolonistugor, altaner, trappor, badrum och måleri. Småhus och fritidshus i Göteborg med omnejd.</p></div>
+      <div><span class="n">03</span><h3>5,0 på Google</h3><p class="p">28 omdömen. ”Allt har fungerat perfekt från offert till genomförandet.” Tony Dahl</p></div>
+      <div><a class="pill" href="#">Få offert →</a></div>
+    </div>
+  </div>
+</div></section>
+
+<!-- 3 -->
+<section class="dz"><div class="wrap">
+  <div class="lbl"><b>3</b>Mosaik med texten i mitten</div>
+  <div class="u3">
+    <figure class="ph a"><img src="https://images.unsplash.com/photo-1632759145351-1d592919f522?auto=format&fit=crop&w=900&q=70" alt="Hantverkare på ett tak" loading=lazy><figcaption class="sb">Stödbild, Unsplash</figcaption></figure>
+    <figure class="ph "><img src="https://images.unsplash.com/photo-1523413651479-597eb2da0ad6?auto=format&fit=crop&w=900&q=70" alt="Vitt kakel och bänkskiva" loading=lazy><figcaption class="sb">Stödbild, Unsplash</figcaption></figure>
+    <figure class="ph "><img src="https://images.unsplash.com/photo-1510798831971-661eb04b3739?auto=format&fit=crop&w=900&q=70" alt="Stuga vid sjö i snö" loading=lazy><figcaption class="sb">Stödbild, Unsplash</figcaption></figure>
+    <div class="t mid"><span class="eyebrow">Om oss</span><h2 class="h-xl">Ett personligt byggföretag i Göteborg</h2><p class="p">Ionut Negrean startade VDL Bygg 2019. Vi renoverar småhus, kolonistugor och fritidshus.</p></div>
+    <figure class="ph h"><img src="https://images.unsplash.com/photo-1607400201889-565b1ee75f8e?auto=format&fit=crop&w=900&q=70" alt="Hantverkare som isolerar en vägg" loading=lazy><figcaption class="sb">Stödbild, Unsplash</figcaption></figure>
+    <figure class="ph "><img src="https://images.unsplash.com/photo-1504148455328-c376907d081c?auto=format&fit=crop&w=900&q=70" alt="Skruvdragare på spånskiva" loading=lazy><figcaption class="sb">Stödbild, Unsplash</figcaption></figure>
+    <figure class="ph w"><img src="https://images.unsplash.com/photo-1576941089067-2de3c901e126?auto=format&fit=crop&w=1200&q=70" alt="Vitt trähus med rött tak" loading=lazy><figcaption class="sb">Stödbild, Unsplash</figcaption></figure>
+  </div>
+</div></section>
+
+<!-- 4 -->
+<section class="dz"><div class="wrap u4">
+  <div class="lbl"><b>4</b>Foto inuti ordet</div>
+  <div class="word">Bygger</div>
+  <div class="g">
+    <div><span class="eyebrow">Om oss</span><h2 class="h-xl">Personligt byggföretag i Göteborg sedan 2019</h2></div>
+    <p class="p">Ionut Negrean startade VDL Bygg. Vi tar hand om hela jobbet, från offert till färdigt.</p>
+    <div class="t"><span class="stars">★★★★★</span><p class="qt">”De är mycket noggranna och jag känner att man kan lita på att arbetet som de gör är bra.”</p><span class="who">Lena Persson, Google</span></div>
+  </div>
+</div></section>
+
+<!-- 5 -->
+<section class="dz"><div class="wrap">
+  <div class="lbl"><b>5</b>Dra mellan före och efter</div>
+  <div class="u5">
+    <div><span class="eyebrow">Om oss</span><h2 class="h-xl" style="margin:var(--s-3) 0 var(--s-4)">Från rivning till färdigt rum</h2><p class="p">VDL Bygg renoverar badrum, tak och fritidshus i Göteborg sedan 2019. Dra i bilden. Två stödbilder visar idén, sedan byts de mot ett riktigt jobb.</p></div>
+    <div class="ba"><img src="https://images.unsplash.com/photo-1517581177682-a085bb7ffb15?auto=format&fit=crop&w=1600&q=70" alt="Rum under renovering" loading="lazy"><img class="after" src="https://images.unsplash.com/photo-1595515106969-1ce29566ff1c?auto=format&fit=crop&w=1600&q=70" alt="Färdigt badrum" loading="lazy"><span class="line"></span><span class="tag tl">Före</span><span class="tag tr">Efter</span><input type="range" min="0" max="100" value="50" aria-label="Jämför före och efter" oninput="this.parentNode.style.setProperty('--x',this.value+'%')"><span class="sb">Stödbilder, Unsplash</span></div>
+  </div>
+</div></section>
+
+<!-- 6 -->
+<section class="dz dark"><div class="wrap u6">
+  <div class="lbl"><b>6</b>Filmremsa med tjänsterna</div>
+  <div class="sec-head" style="margin-bottom:var(--s-7)"><div><span class="eyebrow">Om oss</span><h2 class="h-xl">Sex saker vi gör, ett företag</h2></div><p class="p">Ionut Negrean startade VDL Bygg i Göteborg 2019. Dra i sidled.</p></div>
+  <div class="strip">
+    <div class="fr"><figure class="ph "><img src="https://images.unsplash.com/photo-1632759145351-1d592919f522?auto=format&fit=crop&w=800&q=70" alt="Hantverkare på ett tak" loading=lazy><figcaption class="sb">Stödbild, Unsplash</figcaption></figure><b>Takbyte och takrenovering</b></div>
+    <div class="fr"><figure class="ph "><img src="https://images.unsplash.com/photo-1510798831971-661eb04b3739?auto=format&fit=crop&w=800&q=70" alt="Stuga vid sjö i snö" loading=lazy><figcaption class="sb">Stödbild, Unsplash</figcaption></figure><b>Kolonistugor och fritidshus</b></div>
+    <div class="fr"><figure class="ph "><img src="https://images.unsplash.com/photo-1449844908441-8829872d2607?auto=format&fit=crop&w=800&q=70" alt="Hus i skogen i motljus" loading=lazy><figcaption class="sb">Stödbild, Unsplash</figcaption></figure><b>Altaner och trall</b></div>
+    <div class="fr"><figure class="ph "><img src="https://images.unsplash.com/photo-1590725140246-20acdee442be?auto=format&fit=crop&w=800&q=70" alt="Interiör i ett A-hus av trä" loading=lazy><figcaption class="sb">Stödbild, Unsplash</figcaption></figure><b>Trappor och snickeri</b></div>
+    <div class="fr"><figure class="ph "><img src="https://images.unsplash.com/photo-1595515106969-1ce29566ff1c?auto=format&fit=crop&w=800&q=70" alt="Badrum med kommod i trä" loading=lazy><figcaption class="sb">Stödbild, Unsplash</figcaption></figure><b>Badrum, toalett och VVS</b></div>
+    <div class="fr"><figure class="ph "><img src="https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=800&q=70" alt="Ljust målat rum" loading=lazy><figcaption class="sb">Stödbild, Unsplash</figcaption></figure><b>Måleri och fasad</b></div>
+  </div>
+</div></section>
+
+<!-- 7 -->
+<section class="dz dark"><div class="wrap">
+  <div class="lbl"><b>7</b>Foton utspridda på bordet</div>
+  <div class="u7">
+    <figure class="ph p1"><img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=900&q=70" alt="Ritningar på ett bord" loading=lazy><figcaption class="sb">Stödbild, Unsplash</figcaption></figure>
+    <figure class="ph p2"><img src="https://images.unsplash.com/photo-1587582423116-ec07293f0395?auto=format&fit=crop&w=900&q=70" alt="Stomme i trä mot blå himmel" loading=lazy><figcaption class="sb">Stödbild, Unsplash</figcaption></figure>
+    <figure class="ph p3"><img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=900&q=70" alt="Sjöbod vid en fjällsjö" loading=lazy><figcaption class="sb">Stödbild, Unsplash</figcaption></figure>
+    <figure class="ph p4"><img src="https://images.unsplash.com/photo-1530124566582-a618bc2615dc?auto=format&fit=crop&w=900&q=70" alt="Verktyg i en verktygsväska" loading=lazy><figcaption class="sb">Stödbild, Unsplash</figcaption></figure>
+    <div class="t tx"><span class="eyebrow">Om oss</span><h2 class="h-xl">Ett personligt byggföretag</h2><p class="p">Sedan 2019 i Göteborg. ”Allt har fungerat perfekt från offert till genomförandet.” Tony Dahl, Google</p></div>
+  </div>
+</div></section>
+
+<!-- 8 -->
+<section class="dz"><div class="wrap u8">
+  <div class="lbl"><b>8</b>Rund bild, texten följer kanten</div>
+  <div class="disc"><img src="https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=1200&q=70" alt="Modernt hus med träfasad" loading=lazy><span class="sb">Stödbild, Unsplash</span></div>
+  <span class="eyebrow">Om oss</span>
+  <h2>Ett personligt byggföretag i Göteborg</h2>
+  <p class="lede">Ionut Negrean startade VDL Bygg 2019. Vi bygger om och bygger till småhus, kolonistugor och fritidshus: nya tak, altaner, trappor, badrum och måleri. Vi tar hand om hela jobbet, från första samtalet och offerten till att allt är klart. Företaget har F-skatt och 5,0 i betyg från 28 omdömen på Google. Vi har öppet måndag till lördag, 07 till 17.30, och svarar på 072-447 47 47.</p>
+</div></section>
+
+<!-- 9 -->
+<section class="dz bleed"><div class="u9">
+  <div class="bgimg"><img src="https://images.unsplash.com/photo-1607400201889-565b1ee75f8e?auto=format&fit=crop&w=2400&q=70" alt="Hantverkare som isolerar en vägg" loading="lazy"></div>
+  <span class="sb">Stödbild, Unsplash</span>
+  <div class="wrap" style="padding-block:var(--s-10)">
+    <div class="lbl"><b>9</b>Foto i sajtens två färger</div>
+    <h2>Personligt. Lokalt. Sedan 2019.</h2>
+    <div class="t"><p class="p">Ionut Negrean startade VDL Bygg i Göteborg. 5,0 i betyg från 28 omdömen på Google.</p><a class="pill" href="#">Få offert →</a></div>
+  </div>
+</div></section>
+
+<!-- 10 -->
+<section class="dz"><div class="wrap">
+  <div class="lbl"><b>10</b>En bild genom flera fönster</div>
+  <div class="u10">
+    <div class="win w1"></div>
+    <div class="t"><span class="eyebrow">Om oss</span><h2 class="h-xl">Ett personligt byggföretag i Göteborg</h2><p class="p">Ionut Negrean startade VDL Bygg 2019. Rulla sakta: bilden står still bakom rutorna. Stödbild från Unsplash.</p></div>
+    <div class="win"></div>
+    <div class="win"></div>
+  </div>
+</div></section>
+
+<!-- 11 -->
+<section class="dz"><div class="wrap u11">
+  <div class="lbl"><b>11</b>Bilden växer när ni rullar</div>
+  <h2 class="h">Vi bygger småhus och fritidshus i Göteborg</h2>
+  <div class="grow"><figure class="ph "><img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=2200&q=70" alt="Sjöbod vid en fjällsjö" loading=lazy><figcaption class="sb">Stödbild, Unsplash</figcaption></figure></div>
+  <div class="under">
+    <div><span class="eyebrow">Sedan</span><p class="h-lg">2019</p></div>
+    <div><span class="eyebrow">Betyg</span><p class="h-lg">5,0 av 28</p></div>
+    <div><span class="eyebrow">Grundare</span><p class="h-lg">Ionut Negrean</p></div>
+  </div>
+</div></section>
+
+<!-- 12 -->
+<section class="dz"><div class="wrap u12">
+  <div class="lbl"><b>12</b>Lista där bilden dyker upp</div>
+  <div class="sec-head"><div><span class="eyebrow">Om oss</span><h2 class="h-xl">Ett företag, sex hantverk</h2></div><p class="p">Ionut Negrean startade VDL Bygg i Göteborg 2019. Hovra över raderna.</p></div>
+  <div class="list">
+    <a href="#" class="on"><span class="i">01</span><b>Takbyte</b><span aria-hidden="true">→</span><figure class="ph "><img src="https://images.unsplash.com/photo-1632759145351-1d592919f522?auto=format&fit=crop&w=700&q=70" alt="Hantverkare på ett tak" loading=lazy><figcaption class="sb">Stödbild, Unsplash</figcaption></figure></a>
+    <a href="#"><span class="i">02</span><b>Kolonistugor</b><span aria-hidden="true">→</span><figure class="ph "><img src="https://images.unsplash.com/photo-1510798831971-661eb04b3739?auto=format&fit=crop&w=700&q=70" alt="Stuga vid sjö i snö" loading=lazy><figcaption class="sb">Stödbild, Unsplash</figcaption></figure></a>
+    <a href="#"><span class="i">03</span><b>Altaner</b><span aria-hidden="true">→</span><figure class="ph "><img src="https://images.unsplash.com/photo-1449844908441-8829872d2607?auto=format&fit=crop&w=700&q=70" alt="Hus i skogen i motljus" loading=lazy><figcaption class="sb">Stödbild, Unsplash</figcaption></figure></a>
+    <a href="#"><span class="i">04</span><b>Trappor och snickeri</b><span aria-hidden="true">→</span><figure class="ph "><img src="https://images.unsplash.com/photo-1513467535987-fd81bc7d62f8?auto=format&fit=crop&w=700&q=70" alt="Cirkelsåg som kapar regel" loading=lazy><figcaption class="sb">Stödbild, Unsplash</figcaption></figure></a>
+    <a href="#"><span class="i">05</span><b>Badrum</b><span aria-hidden="true">→</span><figure class="ph "><img src="https://images.unsplash.com/photo-1523413651479-597eb2da0ad6?auto=format&fit=crop&w=700&q=70" alt="Vitt kakel och bänkskiva" loading=lazy><figcaption class="sb">Stödbild, Unsplash</figcaption></figure></a>
+    <a href="#"><span class="i">06</span><b>Måleri</b><span aria-hidden="true">→</span><figure class="ph "><img src="https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=700&q=70" alt="Ljust målat rum" loading=lazy><figcaption class="sb">Stödbild, Unsplash</figcaption></figure></a>
+  </div>
+</div></section>
+
+<!-- 13 -->
+<section class="dz"><div class="wrap">
+  <div class="lbl"><b>13</b>Tidningsuppslag</div>
+  <div class="u13">
+    <figure class="ph "><img src="https://images.unsplash.com/photo-1590725140246-20acdee442be?auto=format&fit=crop&w=1600&q=70" alt="Interiör i ett A-hus av trä" loading=lazy><figcaption class="sb">Stödbild, Unsplash</figcaption></figure>
+    <div>
+      <span class="eyebrow">Om oss</span>
+      <h2>Från offert till färdigt</h2>
+      <div class="cols">
+        <p>Ionut Negrean startade VDL Bygg i Göteborg i maj 2019. Företaget bygger om och bygger till småhus, kolonistugor och fritidshus.</p>
+        <p>Jobben spänner från nya tak och altaner till trappor, badrum och måleri. Vi tar hand om hela jobbet, från offert till färdigt.</p>
+        <p>Företaget har F-skatt och 5,0 i betyg från 28 omdömen på Google.</p>
+      </div>
+      <p class="pull">”Medarbetarna var alltid tillmötesgående och priset var okej.” <span class="who">Anna Fors, Google</span></p>
+    </div>
+  </div>
+</div></section>
+
+<!-- 14 -->
+<section class="dz"><div class="wrap u14">
+  <div class="lbl"><b>14</b>Arbetsgången i bilder</div>
+  <div class="sec-head"><div><span class="eyebrow">Om oss</span><h2 class="h-xl">Så går ett jobb till</h2></div><p class="p">VDL Bygg i Göteborg sedan 2019. Från offert till färdigt jobb.</p></div>
+  <div class="steps">
+    <div class="st"><figure class="ph "><img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=800&q=70" alt="Ritningar på ett bord" loading=lazy><figcaption class="sb">Stödbild, Unsplash</figcaption></figure><b>Ni hör av er</b><p class="p">Ring 072-447 47 47 eller skicka en förfrågan.</p></div>
+    <div class="st"><figure class="ph "><img src="https://images.unsplash.com/photo-1517581177682-a085bb7ffb15?auto=format&fit=crop&w=800&q=70" alt="Rum under renovering" loading=lazy><figcaption class="sb">Stödbild, Unsplash</figcaption></figure><b>Platsbesök och offert</b><p class="p">Vi kommer ut, mäter och lämnar en offert.</p></div>
+    <div class="st"><figure class="ph "><img src="https://images.unsplash.com/photo-1587582423116-ec07293f0395?auto=format&fit=crop&w=800&q=70" alt="Stomme i trä mot blå himmel" loading=lazy><figcaption class="sb">Stödbild, Unsplash</figcaption></figure><b>Vi bygger</b><p class="p">Arbetet görs enligt det vi kommit överens om.</p></div>
+    <div class="st"><figure class="ph "><img src="https://images.unsplash.com/photo-1576941089067-2de3c901e126?auto=format&fit=crop&w=800&q=70" alt="Vitt trähus med rött tak" loading=lazy><figcaption class="sb">Stödbild, Unsplash</figcaption></figure><b>Genomgång</b><p class="p">Vi går igenom resultatet tillsammans.</p></div>
+  </div>
+</div></section>
+
+<!-- 15 -->
+<section class="dz dark u15"><div class="wrap">
+  <div class="lbl"><b>15</b>Snett bildband</div>
+  <div class="top"><h2>Ett personligt byggföretag i Göteborg</h2><p class="p">Ionut Negrean startade VDL Bygg 2019. 5,0 i betyg från 28 omdömen på Google.</p></div>
+</div>
+  <div class="tilt" aria-hidden="true">
+    <div class="lane"><figure class="ph "><img src="https://images.unsplash.com/photo-1632759145351-1d592919f522?auto=format&fit=crop&w=700&q=70" alt="Hantverkare på ett tak" loading=lazy><figcaption class="sb">Stödbild, Unsplash</figcaption></figure><figure class="ph "><img src="https://images.unsplash.com/photo-1510798831971-661eb04b3739?auto=format&fit=crop&w=700&q=70" alt="Stuga vid sjö i snö" loading=lazy><figcaption class="sb">Stödbild, Unsplash</figcaption></figure><figure class="ph "><img src="https://images.unsplash.com/photo-1523413651479-597eb2da0ad6?auto=format&fit=crop&w=700&q=70" alt="Vitt kakel och bänkskiva" loading=lazy><figcaption class="sb">Stödbild, Unsplash</figcaption></figure><figure class="ph "><img src="https://images.unsplash.com/photo-1513467535987-fd81bc7d62f8?auto=format&fit=crop&w=700&q=70" alt="Cirkelsåg som kapar regel" loading=lazy><figcaption class="sb">Stödbild, Unsplash</figcaption></figure><figure class="ph "><img src="https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=700&q=70" alt="Modernt hus med träfasad" loading=lazy><figcaption class="sb">Stödbild, Unsplash</figcaption></figure><figure class="ph "><img src="https://images.unsplash.com/photo-1632759145351-1d592919f522?auto=format&fit=crop&w=700&q=70" alt="Hantverkare på ett tak" loading=lazy><figcaption class="sb">Stödbild, Unsplash</figcaption></figure><figure class="ph "><img src="https://images.unsplash.com/photo-1510798831971-661eb04b3739?auto=format&fit=crop&w=700&q=70" alt="Stuga vid sjö i snö" loading=lazy><figcaption class="sb">Stödbild, Unsplash</figcaption></figure><figure class="ph "><img src="https://images.unsplash.com/photo-1523413651479-597eb2da0ad6?auto=format&fit=crop&w=700&q=70" alt="Vitt kakel och bänkskiva" loading=lazy><figcaption class="sb">Stödbild, Unsplash</figcaption></figure><figure class="ph "><img src="https://images.unsplash.com/photo-1513467535987-fd81bc7d62f8?auto=format&fit=crop&w=700&q=70" alt="Cirkelsåg som kapar regel" loading=lazy><figcaption class="sb">Stödbild, Unsplash</figcaption></figure><figure class="ph "><img src="https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=700&q=70" alt="Modernt hus med träfasad" loading=lazy><figcaption class="sb">Stödbild, Unsplash</figcaption></figure></div>
+    <div class="lane r"><figure class="ph "><img src="https://images.unsplash.com/photo-1449844908441-8829872d2607?auto=format&fit=crop&w=700&q=70" alt="Hus i skogen i motljus" loading=lazy><figcaption class="sb">Stödbild, Unsplash</figcaption></figure><figure class="ph "><img src="https://images.unsplash.com/photo-1607400201889-565b1ee75f8e?auto=format&fit=crop&w=700&q=70" alt="Hantverkare som isolerar en vägg" loading=lazy><figcaption class="sb">Stödbild, Unsplash</figcaption></figure><figure class="ph "><img src="https://images.unsplash.com/photo-1590725140246-20acdee442be?auto=format&fit=crop&w=700&q=70" alt="Interiör i ett A-hus av trä" loading=lazy><figcaption class="sb">Stödbild, Unsplash</figcaption></figure><figure class="ph "><img src="https://images.unsplash.com/photo-1576941089067-2de3c901e126?auto=format&fit=crop&w=700&q=70" alt="Vitt trähus med rött tak" loading=lazy><figcaption class="sb">Stödbild, Unsplash</figcaption></figure><figure class="ph "><img src="https://images.unsplash.com/photo-1504148455328-c376907d081c?auto=format&fit=crop&w=700&q=70" alt="Skruvdragare på spånskiva" loading=lazy><figcaption class="sb">Stödbild, Unsplash</figcaption></figure><figure class="ph "><img src="https://images.unsplash.com/photo-1449844908441-8829872d2607?auto=format&fit=crop&w=700&q=70" alt="Hus i skogen i motljus" loading=lazy><figcaption class="sb">Stödbild, Unsplash</figcaption></figure><figure class="ph "><img src="https://images.unsplash.com/photo-1607400201889-565b1ee75f8e?auto=format&fit=crop&w=700&q=70" alt="Hantverkare som isolerar en vägg" loading=lazy><figcaption class="sb">Stödbild, Unsplash</figcaption></figure><figure class="ph "><img src="https://images.unsplash.com/photo-1590725140246-20acdee442be?auto=format&fit=crop&w=700&q=70" alt="Interiör i ett A-hus av trä" loading=lazy><figcaption class="sb">Stödbild, Unsplash</figcaption></figure><figure class="ph "><img src="https://images.unsplash.com/photo-1576941089067-2de3c901e126?auto=format&fit=crop&w=700&q=70" alt="Vitt trähus med rött tak" loading=lazy><figcaption class="sb">Stödbild, Unsplash</figcaption></figure><figure class="ph "><img src="https://images.unsplash.com/photo-1504148455328-c376907d081c?auto=format&fit=crop&w=700&q=70" alt="Skruvdragare på spånskiva" loading=lazy><figcaption class="sb">Stödbild, Unsplash</figcaption></figure></div>
+  </div>
+</section>
+
+<!-- 16 -->
+<section class="dz"><div class="wrap">
+  <div class="lbl"><b>16</b>Valvfönster</div>
+  <div class="u16">
+    <figure class="ph arch a1"><img src="https://images.unsplash.com/photo-1510798831971-661eb04b3739?auto=format&fit=crop&w=800&q=70" alt="Stuga vid sjö i snö" loading=lazy><figcaption class="sb">Stödbild, Unsplash</figcaption></figure>
+    <figure class="ph arch a2"><img src="https://images.unsplash.com/photo-1590725140246-20acdee442be?auto=format&fit=crop&w=800&q=70" alt="Interiör i ett A-hus av trä" loading=lazy><figcaption class="sb">Stödbild, Unsplash</figcaption></figure>
+    <figure class="ph arch a3"><img src="https://images.unsplash.com/photo-1449844908441-8829872d2607?auto=format&fit=crop&w=800&q=70" alt="Hus i skogen i motljus" loading=lazy><figcaption class="sb">Stödbild, Unsplash</figcaption></figure>
+    <div class="t"><span class="eyebrow">Om oss</span><h2>Ett personligt byggföretag i Göteborg</h2><p class="p">Ionut Negrean startade VDL Bygg 2019. Kolonistugor, fritidshus och småhus.</p><a class="pill" href="#">Få offert →</a></div>
+  </div>
+</div></section>
+
+<!-- 17 -->
+<section class="dz"><div class="wrap">
+  <div class="lbl"><b>17</b>Betyget med foto i siffrorna</div>
+  <div class="u17">
+    <div><div class="num">5,0</div><p class="lab" style="color:var(--c-muted);margin-top:var(--s-4)">Bakgrund: stödbild, Unsplash</p></div>
+    <div class="side">
+      <span class="stars">★★★★★</span>
+      <h2 class="h-xl">28 omdömen på Google</h2>
+      <p class="p">Ionut Negrean startade VDL Bygg i Göteborg 2019. Betyget kommer från vår profil på Google.</p>
+      <div class="t"><p class="qt">”Allt har fungerat perfekt från offert till genomförandet.”</p><span class="who">Tony Dahl, Google</span></div>
+    </div>
+  </div>
+</div></section>
+
+<!-- 18 -->
+<section class="dz"><div class="wrap u18">
+  <div class="lbl"><b>18</b>Vykort</div>
+  <div class="card">
+    <figure class="ph "><img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=1600&q=70" alt="Sjöbod vid en fjällsjö" loading=lazy><figcaption class="sb">Stödbild, Unsplash</figcaption></figure>
+    <div class="back">
+      <div class="stamp"><span><b>2019</b>Göteborg</span></div>
+      <div><span class="eyebrow">Om oss</span><h2 class="h-xl" style="margin:var(--s-3) 0">Hälsningar från VDL Bygg</h2><p class="p">Ett personligt byggföretag som bygger kolonistugor, fritidshus och småhus. Startat av Ionut Negrean.</p></div>
+      <p class="qt">”De är mycket noggranna och jag känner att man kan lita på att arbetet som de gör är bra.” <span class="who">Lena Persson, Google</span></p>
+    </div>
+  </div>
+</div></section>
+
+<!-- 19 -->
+<section class="dz"><div class="wrap">
+  <div class="lbl"><b>19</b>Svartvitt som får färg</div>
+  <div class="u19">
+    <div class="t"><span class="eyebrow">Om oss</span><h2 class="h-xl">Sex hantverk, ett personligt företag</h2><p class="p">Ionut Negrean startade VDL Bygg i Göteborg 2019. Hovra för färg.</p></div>
+    <a href="#" class="wide"><img src="https://images.unsplash.com/photo-1632759145351-1d592919f522?auto=format&fit=crop&w=1400&q=70" alt="Hantverkare på ett tak" loading=lazy><b>Takbyte</b><span class="sb">Stödbild, Unsplash</span></a>
+    <a href="#"><img src="https://images.unsplash.com/photo-1510798831971-661eb04b3739?auto=format&fit=crop&w=800&q=70" alt="Stuga vid sjö i snö" loading=lazy><b>Kolonistugor</b><span class="sb">Stödbild, Unsplash</span></a>
+    <a href="#"><img src="https://images.unsplash.com/photo-1449844908441-8829872d2607?auto=format&fit=crop&w=800&q=70" alt="Hus i skogen i motljus" loading=lazy><b>Altaner</b><span class="sb">Stödbild, Unsplash</span></a>
+    <a href="#"><img src="https://images.unsplash.com/photo-1513467535987-fd81bc7d62f8?auto=format&fit=crop&w=800&q=70" alt="Cirkelsåg som kapar regel" loading=lazy><b>Trappor och snickeri</b><span class="sb">Stödbild, Unsplash</span></a>
+    <a href="#" class="wide"><img src="https://images.unsplash.com/photo-1595515106969-1ce29566ff1c?auto=format&fit=crop&w=1400&q=70" alt="Badrum med kommod i trä" loading=lazy><b>Badrum</b><span class="sb">Stödbild, Unsplash</span></a>
+    <a href="#"><img src="https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=800&q=70" alt="Ljust målat rum" loading=lazy><b>Måleri</b><span class="sb">Stödbild, Unsplash</span></a>
+  </div>
+</div></section>
+
+<!-- 20 -->
+<section class="dz bleed onimg" style="padding-bottom:var(--s-10)"><div class="u20">
+  <div class="hero"><figure class="ph "><img src="https://images.unsplash.com/photo-1476231682828-37e571bc172f?auto=format&fit=crop&w=2400&q=70" alt="Skog från ovan" loading=lazy><figcaption class="sb">Stödbild, Unsplash</figcaption></figure><div class="lblw"><div class="wrap"><div class="lbl"><b>20</b>Kortet hänger över bildkanten</div></div></div></div>
+  <div class="wrap">
+    <div class="card">
+      <div><span class="eyebrow">Om oss</span><h2 style="margin-top:var(--s-3)">Ett personligt byggföretag i Göteborg</h2></div>
+      <div style="display:grid;gap:var(--s-4);align-content:end"><p class="p" style="color:var(--c-muted)">Ionut Negrean startade VDL Bygg 2019. 5,0 i betyg från 28 omdömen på Google. Öppet måndag till lördag, 07 till 17.30.</p><div class="row"><a class="pill" href="#">Få offert →</a><a class="link" href="tel:+46724474747">072-447 47 47</a></div></div>
+    </div>
+  </div>
+</div></section>
+</main>
+<div class="wrap foot">Alla foton på den här sidan är stödbilder från Unsplash (fri licens) och ska bytas mot bilder från VDL Byggs egna jobb innan något går live.</div>
+</body>
+</html>
