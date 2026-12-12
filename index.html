@@ -18,8 +18,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preload" as="image" href="assets/img/altan-entretak-1600.webp" imagesrcset="assets/img/altan-entretak-800.webp 800w, assets/img/altan-entretak-1600.webp 1600w" imagesizes="100vw">
-<link rel="stylesheet" href="assets/css/tokens.css?v=11">
-<link rel="stylesheet" href="assets/css/site.css?v=11">
+<link rel="stylesheet" href="assets/css/tokens.css?v=12">
+<link rel="stylesheet" href="assets/css/site.css?v=12">
 <script type="application/ld+json">
 {
   "@context":"https://schema.org",
@@ -215,30 +215,42 @@
     </div>
   </section>
 
-  <!-- 6. Projekt: helbreddsbild som byter mellan projekten -->
-  <section class="pshow" id="projekt" aria-labelledby="proj-title" aria-roledescription="bildspel" data-pshow>
-    <div class="pshow__slides">
-      <figure class="pshow__s is-on" aria-roledescription="bild" aria-label="1 av 3">
-        <img src="assets/img/altan-entretak-1600.webp" srcset="assets/img/altan-entretak-800.webp 800w, assets/img/altan-entretak-1600.webp 1600w" sizes="100vw" width="1600" height="901" alt="Gul stuga med nytt entrétak, trädäck och insynsskydd" loading="lazy">
-        <figcaption><span class="pshow__cat">Altan</span>Trädäck, entrétak och insynsskydd vid stuga</figcaption>
-      </figure>
-      <figure class="pshow__s" aria-roledescription="bild" aria-label="2 av 3" aria-hidden="true">
-        <img src="assets/img/trall-solfjader-1600.webp" srcset="assets/img/trall-solfjader-800.webp 800w, assets/img/trall-solfjader-1600.webp 1600w" sizes="100vw" width="1600" height="1200" alt="Trädäck med solfjädersmönster och ramverk i diagonal" loading="lazy">
-        <figcaption><span class="pshow__cat">Trall</span>Mönsterlagt däck med solfjäder i mitten</figcaption>
-      </figure>
-      <figure class="pshow__s" aria-roledescription="bild" aria-label="3 av 3" aria-hidden="true">
-        <img src="assets/img/trappa-berghall-1600.webp" srcset="assets/img/trappa-berghall-800.webp 800w, assets/img/trappa-berghall-1600.webp 1600w" sizes="100vw" width="1600" height="900" alt="Trätrappa och trall som följer en berghäll vid villa" loading="lazy">
-        <figcaption><span class="pshow__cat">Trappa</span>Trappa och trall anpassad efter berghällen</figcaption>
-      </figure>
+  <!-- 6. Projekt -->
+  <section class="projects" id="projekt" aria-labelledby="proj-title">
+    <div class="wrap">
+      <div class="projects__head">
+        <div><span class="eyebrow">Projekt</span>
+        <h2 class="h-xl" id="proj-title">Senaste projekten</h2></div>
+        <a class="link" href="https://maps.google.com/?cid=16488155733214490986" target="_blank" rel="noopener">Se alla 56 bilder på Google</a>
+      </div>
+      <div class="pgrid">
+        <figure class="pfig pfig--big">
+          <img src="assets/img/altan-entretak-1600.webp" srcset="assets/img/altan-entretak-800.webp 800w, assets/img/altan-entretak-1600.webp 1600w" sizes="(min-width:900px) 62vw, 100vw" width="1600" height="901" alt="Gul stuga med nytt entrétak, trädäck och insynsskydd" loading="lazy">
+          <figcaption><span class="pfig__cat">Altan</span>Trädäck, entrétak och insynsskydd vid stuga</figcaption>
+        </figure>
+        <figure class="pfig">
+          <img src="assets/img/trall-solfjader-800.webp" srcset="assets/img/trall-solfjader-800.webp 800w, assets/img/trall-solfjader-1600.webp 1600w" sizes="(min-width:900px) 34vw, 100vw" width="800" height="600" alt="Trädäck med solfjädersmönster och ramverk i diagonal" loading="lazy">
+          <figcaption><span class="pfig__cat">Trall</span>Mönsterlagt däck med solfjäder i mitten</figcaption>
+        </figure>
+        <figure class="pfig">
+          <img src="assets/img/trappa-berghall-800.webp" srcset="assets/img/trappa-berghall-800.webp 800w, assets/img/trappa-berghall-1600.webp 1600w" sizes="(min-width:900px) 34vw, 100vw" width="800" height="450" alt="Trätrappa och trall som följer en berghäll vid villa" loading="lazy">
+          <figcaption><span class="pfig__cat">Trappa</span>Trappa och trall anpassad efter berghällen</figcaption>
+        </figure>
+      </div>
     </div>
-    <h2 class="pshow__title" id="proj-title">Senaste projekten</h2>
-    <span class="pshow__tag" aria-hidden="true">Projekt <span data-pshow-n>01</span> / 03</span>
-    <a class="pshow__more" href="https://maps.google.com/?cid=16488155733214490986" target="_blank" rel="noopener">Se alla 56 bilder <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-    <div class="pshow__ctrl">
-      <div class="pshow__bars"><button class="pshow__bar is-on" type="button" aria-label="Visa projekt 1"></button><button class="pshow__bar" type="button" aria-label="Visa projekt 2"></button><button class="pshow__bar" type="button" aria-label="Visa projekt 3"></button></div>
-      <button class="pshow__btn" type="button" data-pshow-pause aria-pressed="false" aria-label="Pausa bildspelet"><svg class="i-pause" viewBox="0 0 16 16" aria-hidden="true"><path d="M5.5 3.5v9M10.5 3.5v9" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><svg class="i-play" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3.5l7 4.5-7 4.5z" fill="currentColor"/></svg></button>
-      <button class="pshow__btn" type="button" data-pshow-prev aria-label="Föregående projekt"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M14 8H3M7 4L3 8l4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
-      <button class="pshow__btn" type="button" data-pshow-next aria-label="Nästa projekt"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+  </section>
+
+  <!-- 7. Hållbarhet: helbreddsbild, rubrik i mitten, Läs mer i hörnet -->
+  <section class="green" id="hallbarhet" aria-labelledby="green-title" data-green>
+    <img class="green__bg" src="assets/img/hallbarhet-skog-2400.webp" srcset="assets/img/hallbarhet-skog-1200.webp 1200w, assets/img/hallbarhet-skog-2400.webp 2400w" sizes="100vw" width="2400" height="1800" alt="" loading="lazy">
+    <span class="green__tag">Solceller vid takbyte</span>
+    <div class="green__center"><h2 id="green-title">Hållbarhet</h2></div>
+    <button class="green__more" type="button" aria-expanded="false" aria-controls="green-panel"><span class="green__lbl">Läs mer</span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 3v10M3 8h10" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></button>
+    <div class="green__panel" id="green-panel" role="region" aria-labelledby="green-panel-title">
+      <h3 id="green-panel-title">Tak och solceller i samma projekt</h3>
+      <p>Vi renoverar ofta småhus och fritidshus. Målet är att i framtiden kunna erbjuda solcellsmontering i samband med takrenoveringar, så att tak och solceller görs i samma veva.</p>
+      <p>Som förberedelse har vår vd Ionut Negrean gått Glava Energy Centers installatörsutbildning för solenergi.</p>
+      <a class="green__cta" href="#kontakt">Fråga oss om takbyte <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
     </div>
   </section>
   <!-- 7. Vanliga frågor -->
@@ -333,9 +345,9 @@
       </ul>
     </div>
   </div>
-  <div class="wrap foot__bottom"><span>© 2026 VDL Bygg AB</span><span>Karta: © OpenStreetMap-bidragsgivare</span></div>
+  <div class="wrap foot__bottom"><span>© 2026 VDL Bygg AB</span><span>Karta: © OpenStreetMap-bidragsgivare. Skogsfoto: Unsplash</span></div>
 </footer>
 
-<script src="assets/js/site.js?v=11" defer></script>
+<script src="assets/js/site.js?v=12" defer></script>
 </body>
 </html>

@@ -17,7 +17,7 @@
 
   /* 2. Inträde */
   if(!RM&&'IntersectionObserver' in window){
-    const els=[...document.querySelectorAll('main h2, .stat, .gal, .form, .gproof, .about__txt, .about__media, .faq__box')]
+    const els=[...document.querySelectorAll('main h2, .stat, .gal, .pfig, .form, .gproof, .about__txt, .about__media, .faq__box')]
       .filter(el=>el.getBoundingClientRect().top>innerHeight*.9);
     els.forEach(el=>{el.classList.add('fx');const sib=[...el.parentElement.children].filter(c=>c.classList.contains('fx'));
       el.style.setProperty('--d',Math.min(sib.indexOf(el),5)*80+'ms');});
@@ -59,22 +59,12 @@
     setOpen();
   });
 
-  /* 4b. Projekt: bildspel. Tiden styrs av staplarnas animation, pausas vid hover, fokus, knapp eller utanför skärmen */
-  document.querySelectorAll('[data-pshow]').forEach(sh=>{
-    const S=[...sh.querySelectorAll('.pshow__s')],B=[...sh.querySelectorAll('.pshow__bar')],num=sh.querySelector('[data-pshow-n]'),pp=sh.querySelector('[data-pshow-pause]');
-    let i=0;
-    const go=k=>{i=(k+S.length)%S.length;
-      S.forEach((s,j)=>{s.classList.toggle('is-on',j===i);s.toggleAttribute('aria-hidden',j!==i);});
-      B.forEach((b,j)=>{b.classList.remove('is-on');void b.offsetWidth;b.classList.toggle('is-on',j===i);b.setAttribute('aria-current',String(j===i));});
-      num.textContent=String(i+1).padStart(2,'0');};
-    B.forEach((b,j)=>{b.addEventListener('click',()=>go(j));b.addEventListener('animationend',()=>{if(j===i)go(i+1);});});
-    sh.querySelector('[data-pshow-prev]').addEventListener('click',()=>go(i-1));
-    sh.querySelector('[data-pshow-next]').addEventListener('click',()=>go(i+1));
-    const setP=p=>{sh.classList.toggle('is-paused',p);pp.setAttribute('aria-pressed',String(p));pp.setAttribute('aria-label',p?'Spela bildspelet':'Pausa bildspelet');};
-    let user=false;pp.addEventListener('click',()=>{user=!sh.classList.contains('is-paused');setP(user);});
-    if(RM){user=true;setP(true);}
-    if('IntersectionObserver' in window)new IntersectionObserver(es=>es.forEach(e=>{if(!user)setP(!e.isIntersecting);})).observe(sh);
-    go(0);
+  /* 4b. Hållbarhet: Läs mer öppnar en panel på bilden */
+  document.querySelectorAll('[data-green]').forEach(s=>{
+    const btn=s.querySelector('.green__more'),lbl=btn.querySelector('.green__lbl');
+    const set=o=>{s.classList.toggle('is-open',o);btn.setAttribute('aria-expanded',String(o));lbl.textContent=o?'Stäng':'Läs mer';};
+    btn.addEventListener('click',()=>set(!s.classList.contains('is-open')));
+    s.addEventListener('keydown',e=>{if(e.key==='Escape'&&s.classList.contains('is-open')){set(false);btn.focus();}});
   });
 
   /* 4c. Tjänstekarusell: pilar, prickar och dragning (native scroll-snap) */
