@@ -73,12 +73,19 @@ ul,ol{margin:0;padding:0;list-style:none}
 .hero__cta{display:flex;align-items:center;gap:var(--s-1);margin-top:var(--s-3)}
 
 /* ---------- Kartband ---------- */
-.mapband{position:relative;background:var(--c-mint-soft) url('../img/karta-goteborg-1200.webp') 62% 50%/cover no-repeat;padding-block:var(--s-10);text-align:center}
-@media (min-width:1200px){.mapband{background-image:url('../img/karta-goteborg-2000.webp')}}
-.mapband__in{display:grid;justify-items:center;gap:var(--s-7)}
-.mapband__title{font-size:var(--fs-xl);max-width:22ch;color:var(--c-ink)}
-.stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));row-gap:var(--s-6);margin:0;width:100%;max-width:980px}
-.stat{display:grid;gap:var(--s-2);padding-inline:var(--s-3);position:relative}
+.mapband{background:var(--c-white);padding-block:var(--s-10)}
+.sec-head{display:grid;gap:var(--s-4);margin-bottom:var(--s-7)}
+.sec-head .h-xl{margin-top:var(--s-2)}
+.sec-head .muted{max-width:52ch}
+@media (min-width:900px){.sec-head{grid-template-columns:1.1fr 1fr;align-items:end;gap:var(--s-8)}}
+.mapcard{display:grid;gap:var(--s-7);padding:var(--s-8) var(--s-5) var(--s-6);border-radius:var(--r-card);background:var(--c-mint-soft) url('../img/karta-goteborg-1200.webp') 62% 50%/cover no-repeat}
+@media (min-width:768px){.mapcard{padding:var(--s-8) var(--s-7) var(--s-7)}}
+@media (min-width:1200px){.mapcard{background-image:url('../img/karta-goteborg-2000.webp')}}
+.mapcard__foot{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:var(--s-5);padding-top:var(--s-6);border-top:1px solid rgba(14,38,33,.14)}
+.stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));row-gap:var(--s-6);margin:0;width:100%}
+.stat{display:grid;gap:var(--s-2);padding-inline:var(--s-5);position:relative}
+.stat:nth-child(odd){padding-left:0}
+@media (min-width:768px){.stat:nth-child(3){padding-left:var(--s-5)}}
 .stat + .stat::before{content:"";position:absolute;left:0;top:12%;bottom:12%;width:1px;background:rgba(14,38,33,.18)}
 .stat:nth-child(3)::before{display:none}
 .stat dd{margin:0;font-size:clamp(3rem,2rem + 3.6vw,5.5rem);font-weight:var(--fw-bold);letter-spacing:-.05em;line-height:1;font-variant-numeric:tabular-nums;color:var(--c-ink)}
@@ -94,23 +101,13 @@ ul,ol{margin:0;padding:0;list-style:none}
 /* ---------- Tjänster: sneda paneler ---------- */
 .services{padding-block:var(--s-10)}
 .services__head{display:grid;gap:var(--s-4);margin-bottom:var(--s-7)}
-.services{overflow:hidden}
 .services__head .h-xl{margin-top:var(--s-2)}
 .services__head .muted{max-width:52ch}
 @media (min-width:900px){.services__head{grid-template-columns:1.1fr 1fr;align-items:end;gap:var(--s-8)}}
-.services__side{display:grid;gap:var(--s-5);align-content:end}
-.gal__nav{display:none;gap:var(--s-2);justify-self:end}
-@media (min-width:768px){.gal__nav{display:flex}}
-.gal__btn{width:48px;height:48px;display:grid;place-items:center;border-radius:50%;border:1px solid var(--c-line);background:var(--c-white);color:var(--c-ink);cursor:pointer;transition:background var(--t-fast),opacity var(--t-fast)}
-.gal__btn svg{width:18px;height:18px}
-.gal__btn:hover:not(:disabled){background:var(--c-mint);border-color:var(--c-mint)}
-.gal__btn:disabled{opacity:.35;cursor:default}
-.gal{--pad:max(var(--gutter),calc((100% - var(--container)) / 2 + var(--gutter)))}
-.gal__track{display:flex;gap:20px;overflow-x:auto;overscroll-behavior-x:contain;scroll-snap-type:x mandatory;scroll-padding-inline:var(--pad);padding-inline:var(--pad);padding-bottom:4px;scrollbar-width:none}
-.gal__track::-webkit-scrollbar{display:none}
-.gal__track::after{content:"";flex:0 0 1px}
-.gal__item{flex:0 0 min(84vw,420px);scroll-snap-align:start}
-.gcard{position:relative;display:block;height:clamp(460px,62vh,560px);border-radius:var(--r-card);overflow:hidden;isolation:isolate;color:var(--c-white);text-decoration:none;background:var(--c-forest)}
+.sgrid{display:grid;gap:var(--s-4)}
+@media (min-width:640px){.sgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (min-width:1024px){.sgrid{grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--s-5)}}
+.gcard{position:relative;display:block;height:clamp(420px,56vh,520px);border-radius:var(--r-card);overflow:hidden;isolation:isolate;color:var(--c-white);text-decoration:none;background:var(--c-forest)}
 .gcard img{position:absolute;inset:0;z-index:-2;width:100%;height:100%;object-fit:cover;transition:transform 800ms cubic-bezier(.2,.7,.2,1)}
 .gcard::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(11,30,26,.4),rgba(11,30,26,0) 30%,rgba(11,30,26,.15) 55%,rgba(11,30,26,.88));transition:background 400ms ease}
 .gcard__ico{position:absolute;top:var(--s-6);left:var(--s-6);filter:drop-shadow(0 2px 10px rgba(11,30,26,.35))}
@@ -128,10 +125,6 @@ ul,ol{margin:0;padding:0;list-style:none}
 .gcard:hover::after{background:linear-gradient(180deg,rgba(11,30,26,.45),rgba(11,30,26,.05) 30%,rgba(11,30,26,.3) 50%,rgba(11,30,26,.92))}
 .gcard:focus-visible{outline-offset:4px}
 @media (hover:none){.gcard__d{grid-template-rows:1fr;opacity:1}}
-.gal__dots{display:flex;justify-content:center;gap:2px;margin-top:var(--s-5)}
-.gal__dot{position:relative;width:24px;height:24px;padding:0;border:0;background:none;cursor:pointer}
-.gal__dot::before{content:"";position:absolute;inset:8px;border-radius:50%;background:var(--c-line);transition:background var(--t-fast),transform var(--t-fast)}
-.gal__dot.is-on::before{background:var(--c-green);transform:scale(1.15)}
 
 /* ---------- Så går det till (MJC-mönstret) ---------- */
 .cprocess{background:var(--c-white);padding-block:var(--s-10);overflow:hidden}

@@ -17,7 +17,7 @@
 
   /* 2. Inträde */
   if(!RM&&'IntersectionObserver' in window){
-    const els=[...document.querySelectorAll('main h2, .stat, .gal, .pfig, .form, .gproof, .about__txt, .about__media, .faq__box')]
+    const els=[...document.querySelectorAll('main h2, .stat, .sgrid li, .mapcard__foot, .pfig, .form, .gproof, .about__txt, .about__media, .faq__box')]
       .filter(el=>el.getBoundingClientRect().top>innerHeight*.9);
     els.forEach(el=>{el.classList.add('fx');const sib=[...el.parentElement.children].filter(c=>c.classList.contains('fx'));
       el.style.setProperty('--d',Math.min(sib.indexOf(el),5)*80+'ms');});
@@ -65,23 +65,6 @@
     const set=o=>{s.classList.toggle('is-open',o);btn.setAttribute('aria-expanded',String(o));lbl.textContent=o?'Stäng':'Läs mer';};
     btn.addEventListener('click',()=>set(!s.classList.contains('is-open')));
     s.addEventListener('keydown',e=>{if(e.key==='Escape'&&s.classList.contains('is-open')){set(false);btn.focus();}});
-  });
-
-  /* 4c. Tjänstekarusell: pilar, prickar och dragning (native scroll-snap) */
-  document.querySelectorAll('[data-gal]').forEach(g=>{
-    const tr=g.querySelector('.gal__track'),items=[...tr.children],dots=[...g.querySelectorAll('.gal__dot')];
-    const sec=g.closest('section'),prev=sec.querySelector('[data-gal-prev]'),next=sec.querySelector('[data-gal-next]');
-    const step=()=>items[0].getBoundingClientRect().width+parseFloat(getComputedStyle(tr).columnGap||0);
-    const beh=RM?'auto':'smooth';
-    const upd=()=>{const max=tr.scrollWidth-tr.clientWidth-2,i=Math.round(tr.scrollLeft/step());
-      if(prev)prev.disabled=tr.scrollLeft<=2;if(next)next.disabled=tr.scrollLeft>=max;
-      const cur=tr.scrollLeft>=max?items.length-1:Math.min(items.length-1,i);
-      dots.forEach((d,k)=>{d.classList.toggle('is-on',k===cur);d.setAttribute('aria-current',String(k===cur));});};
-    prev&&prev.addEventListener('click',()=>tr.scrollBy({left:-step(),behavior:beh}));
-    next&&next.addEventListener('click',()=>tr.scrollBy({left:step(),behavior:beh}));
-    dots.forEach((d,k)=>d.addEventListener('click',()=>tr.scrollTo({left:k*step(),behavior:beh})));
-    let t=false;tr.addEventListener('scroll',()=>{if(!t){t=true;requestAnimationFrame(()=>{t=false;upd();});}},{passive:true});
-    addEventListener('resize',upd);upd();
   });
 
   /* 5. "Få offert" på tjänstekorten förväljer tjänsten i formuläret */
