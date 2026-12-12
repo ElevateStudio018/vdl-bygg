@@ -4,9 +4,9 @@
 :root{
   /* Färg: mörkare släkting till MJC-paletten */
   --c-ink:#0E2621;         /* djup tallgrön, text och mörkaste ytor */
-  --c-forest:#173B34;      /* mörka sektioner */
-  --c-forest-2:#0B1E1A;    /* sidfot */
-  --c-green:#173B34;       /* länkar, aktiva steg */
+  --c-forest:#0E2621;      /* samma mörka färg överallt */
+  --c-forest-2:#0E2621;
+  --c-green:#0E2621;
   --c-mint:#BDE8C4;        /* accent: knappar och klickbart */
   --c-mint-deep:#7CC48E;    /* hover på länkar över bild */
   --c-mint-soft:#E2F2E1;   /* ljusa kortytor */
@@ -42,7 +42,7 @@
   --container:1320px;
 
   /* Radie: ett formspråk. Kort, bilder och paneler 20 px, knappar och taggar helt rundade, fält 10 px */
-  --r-pill:999px; --r-card:4px; --r-img:4px; --r-field:4px; --r-0:0;
+  --r-pill:999px; --r-card:20px; --r-img:20px; --r-field:12px; --r-0:0;
 
   /* Rörelse */
   --t-fast:150ms ease; --t-enter:500ms cubic-bezier(.2,.7,.2,1);

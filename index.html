@@ -18,8 +18,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preload" as="image" href="assets/img/altan-entretak-1600.webp" imagesrcset="assets/img/altan-entretak-800.webp 800w, assets/img/altan-entretak-1600.webp 1600w" imagesizes="100vw">
-<link rel="stylesheet" href="assets/css/tokens.css?v=17">
-<link rel="stylesheet" href="assets/css/site.css?v=17">
+<link rel="stylesheet" href="assets/css/tokens.css?v=18">
+<link rel="stylesheet" href="assets/css/site.css?v=18">
 <script type="application/ld+json">
 {
   "@context":"https://schema.org",
@@ -87,8 +87,7 @@
     <div class="hero__in wrap">
       <h1 class="hero__title" id="hero-title">Renovering av hus, tak och kolonistugor i&nbsp;Göteborg</h1>
       <div class="hero__cta">
-        <a class="pill" href="#kontakt">Få offert</a>
-        <a class="pill-ico" href="#kontakt" aria-label="Till offertformuläret"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4.5 11.5l7-7M5.5 4.5h6v6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <a class="pill" href="#kontakt">Få offert <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
       </div>
     </div>
   </section>
@@ -122,7 +121,7 @@
   <!-- 3. Tjänster: stora bildkort i rutnät -->
   <section class="services" id="tjanster" aria-labelledby="svc-title">
     <div class="wrap">
-      <div class="services__head">
+      <div class="sec-head">
         <div><span class="eyebrow">Tjänster</span>
         <h2 class="h-xl" id="svc-title">Det här bygger och renoverar vi</h2></div>
         <p class="muted">Mycket av det vi gör är småhus, kolonistugor och fritidshus där tak, trall och badrum görs i samma veva.</p>
@@ -165,7 +164,7 @@
   <!-- 4. Så går det till (MJC-upplägget) -->
   <section class="cprocess" id="sa-gar-det-till" aria-labelledby="process-title">
     <div class="wrap">
-      <div class="cprocess__head">
+      <div class="sec-head">
         <div><span class="eyebrow">Från offert till färdigt</span>
         <h2 class="h-xl" id="process-title">Så går det till</h2></div>
         <p class="muted">Fyra steg med samma lag hela vägen. Tider och material bestämmer vi tillsammans innan vi börjar.</p>
@@ -188,7 +187,7 @@
           <div class="cstep__bubble"><div><span class="cstep__num" aria-label="Steg 4">04</span><h3 class="cstep__title">Genomgång och överlämning</h3><p class="cstep__text">Vi går igenom resultatet tillsammans på plats och åtgärdar det ni vill ha ändrat innan vi lämnar över.</p></div></div>
         </li>
       </ol>
-      <div class="cprocess__end"><a class="btn-dark" href="#kontakt">Börja med steg 1 <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></a></div>
+      <div class="cprocess__end"><a class="pill" href="#kontakt">Börja med steg 1 <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></a></div>
     </div>
   </section>
 
@@ -204,7 +203,6 @@
       </div>
       <figure class="about__media">
         <img src="assets/img/trall-solfjader-1600.webp" srcset="assets/img/trall-solfjader-800.webp 800w, assets/img/trall-solfjader-1600.webp 1600w" sizes="(min-width:1024px) 55vw, 100vw" width="1600" height="1200" alt="Trädäck med solfjädersmönster byggt av VDL Bygg" loading="lazy">
-        <div class="about__stat"><b data-count="2019" data-from="2000">2019</b><span>Grundat i Göteborg</span></div>
         <div class="about__proof">
           <span class="about__faces" aria-hidden="true"><img src="assets/img/google-recensent-1.webp" width="48" height="48" alt="" loading="lazy"><img src="assets/img/google-recensent-2.webp" width="48" height="48" alt="" loading="lazy"><img src="assets/img/google-recensent-3.webp" width="48" height="48" alt="" loading="lazy"></span>
           <span class="about__ptxt"><span class="stars" aria-hidden="true">★★★★★</span><span>5,0 från 28 omdömen på Google</span></span>
@@ -216,10 +214,10 @@
   <!-- 6. Projekt -->
   <section class="projects" id="projekt" aria-labelledby="proj-title">
     <div class="wrap">
-      <div class="projects__head">
+      <div class="sec-head">
         <div><span class="eyebrow">Projekt</span>
         <h2 class="h-xl" id="proj-title">Senaste projekten</h2></div>
-        <a class="link" href="https://maps.google.com/?cid=16488155733214490986" target="_blank" rel="noopener">Se alla 56 bilder på Google</a>
+        <p class="muted">Ett urval av våra jobb. <a class="link" href="https://maps.google.com/?cid=16488155733214490986" target="_blank" rel="noopener">Se alla 56 bilder på Google</a></p>
       </div>
       <div class="pgrid">
         <figure class="pfig pfig--big">
@@ -253,10 +251,10 @@
   </section>
   <!-- 7. Vanliga frågor -->
   <section class="faq" id="fragor" aria-labelledby="faq-title">
-    <div class="wrap faq__in">
-      <div class="faq__head">
-        <span class="eyebrow">Vanliga frågor</span>
-        <h2 class="h-xl" id="faq-title">Bra att veta innan ni hör av er</h2>
+    <div class="wrap">
+      <div class="sec-head">
+        <div><span class="eyebrow">Vanliga frågor</span>
+        <h2 class="h-xl" id="faq-title">Bra att veta innan ni hör av er</h2></div>
         <p class="muted">Hittar ni inte svaret? Ring oss på <a class="link nw" href="tel:+46724474747">072-447 47 47</a>.</p>
       </div>
       <div class="faq__box" data-faq>
@@ -346,6 +344,6 @@
   <div class="wrap foot__bottom"><span>© 2026 VDL Bygg AB</span><span>Karta: © OpenStreetMap-bidragsgivare. Skogsfoto: Unsplash</span></div>
 </footer>
 
-<script src="assets/js/site.js?v=17" defer></script>
+<script src="assets/js/site.js?v=18" defer></script>
 </body>
 </html>
