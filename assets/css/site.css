@@ -73,20 +73,23 @@ ul,ol{margin:0;padding:0;list-style:none}
 .hero__cta{display:flex;align-items:center;gap:var(--s-1);margin-top:var(--s-3)}
 
 /* ---------- Kartband ---------- */
-.mapband{padding-block:var(--s-10)}
-.sec-head{display:grid;gap:var(--s-4);margin-bottom:var(--s-7)}
+.mapband{position:relative;padding-block:var(--s-10) var(--s-9);background:var(--c-forest-2) url('../img/karta-goteborg-mork-1200.webp') 62% 50%/cover no-repeat;color:var(--c-on-dark);isolation:isolate}
+.mapband::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(11,30,26,.72) 0%,rgba(11,30,26,.25) 45%,rgba(11,30,26,.7) 100%)}
+@media (min-width:1200px){.mapband{background-image:url('../img/karta-goteborg-mork-2000.webp');min-height:min(92vh,900px);display:flex;align-items:center}.mapband>.wrap{width:100%}}
+.sec-head{display:grid;gap:var(--s-4)}
 .sec-head .h-xl{margin-top:var(--s-2)}
 .sec-head .muted{max-width:52ch}
 @media (min-width:900px){.sec-head{grid-template-columns:1.1fr 1fr;align-items:end;gap:var(--s-8)}}
-.mapcard{display:grid;gap:var(--s-7);padding:var(--s-8) var(--s-5) var(--s-6);border-radius:var(--r-card);background:var(--c-forest) url('../img/karta-goteborg-mork-1200.webp') 62% 50%/cover no-repeat;color:var(--c-on-dark)}
-@media (min-width:768px){.mapcard{padding:var(--s-8) var(--s-7) var(--s-7)}}
-@media (min-width:1200px){.mapcard{background-image:url('../img/karta-goteborg-mork-2000.webp')}}
+.mapband .eyebrow{color:var(--c-mint)}
+.mapband .h-xl{color:var(--c-white)}
+.mapband .muted{color:var(--c-on-dark-muted)}
+.mapcard{display:grid;gap:var(--s-8);margin-top:var(--s-9)}
 .mapcard__foot{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:var(--s-5);padding-top:var(--s-6);border-top:1px solid var(--c-line-dark)}
 .mapcard__q{max-width:40ch;font-size:var(--fs-md);line-height:1.4;color:var(--c-white)}
 .mapcard__cta{display:flex;flex-wrap:wrap;gap:var(--s-3)}
 .pill--ghost{background:transparent;color:var(--c-white);box-shadow:inset 0 0 0 1px rgba(255,255,255,.4)}
 .pill--ghost:hover{background:var(--c-white);color:var(--c-ink)}
-.mapcard .stat dd{color:var(--c-white)}
+.mapcard .stat dd{color:var(--c-white);font-size:clamp(3.5rem,2rem + 5.4vw,8rem)}
 .mapcard .stat dt{color:var(--c-mint)}
 .mapcard .stat + .stat::before{background:rgba(255,255,255,.18)}
 .stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));row-gap:var(--s-6);margin:0;width:100%}
